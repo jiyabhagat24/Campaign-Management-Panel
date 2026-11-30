@@ -1991,6 +1991,7 @@ function ShortlistCreatorRow({
         value={creator.language}
         options={INDIAN_LANGUAGES}
         placeholder="Select language…"
+        otherOption
         editable={!isClientView && (canOperateShortlist(role) || superAdmin)}
         onSave={(v) => withRefresh(updateCreatorShortlist(creator.id, { language: v }))}
       />
@@ -2954,6 +2955,7 @@ function OnboardingCreatorRow({
         value={creator.language}
         options={INDIAN_LANGUAGES}
         placeholder="Select language…"
+        otherOption
         editable={false}
         onSave={(v) => withRefresh(updateCreatorShortlist(creator.id, { language: v }))}
       />
@@ -3689,6 +3691,7 @@ function TagDropdownCell({
   editable,
   onSave,
   multiple,
+  otherOption,
 }: {
   value: string | null | undefined;
   options: readonly string[];
@@ -3696,10 +3699,15 @@ function TagDropdownCell({
   editable: boolean;
   onSave: (value: string | null) => void | Promise<any>;
   multiple?: boolean;
+  // Dropdown of the options plus an "Other…" entry that opens a text box
+  // for typing a value that isn't in the list (used for Language).
+  otherOption?: boolean;
 }) {
   const router = useRouter();
   const listId = useId();
   const current = value ?? "";
+  const isCustom = current !== "" && !options.includes(current);
+  const [typingOther, setTypingOther] = useState(isCustom);
 
   if (!editable) {
     return (
@@ -3733,6 +3741,51 @@ function TagDropdownCell({
           placeholder={placeholder}
           className="w-28 truncate rounded-lg border border-slate-200 px-2 py-1 text-left text-xs font-medium focus:border-indigo-500 focus:outline-none dark:border-slate-700 dark:bg-slate-950 dark:text-slate-200"
         />
+      </td>
+    );
+  }
+
+  if (otherOption) {
+    const cls = "w-28 rounded-lg border border-slate-200 px-2 py-1 text-xs font-medium focus:border-indigo-500 focus:outline-none dark:border-slate-700 dark:bg-slate-950 dark:text-slate-200";
+    return (
+      <td className="border-b border-slate-100 px-5 py-4 dark:border-slate-800">
+        <div className="flex flex-col gap-1">
+          <select
+            key={current}
+            defaultValue={typingOther ? "__other__" : current}
+            onChange={(e) => {
+              const v = e.target.value;
+              if (v === "__other__") {
+                setTypingOther(true);
+                return;
+              }
+              setTypingOther(false);
+              save(v);
+            }}
+            className={cls}
+          >
+            <option value="">{placeholder}</option>
+            {options.map((o) => (
+              <option key={o} value={o}>{o}</option>
+            ))}
+            <option value="__other__">Other…</option>
+          </select>
+          {typingOther && (
+            <input
+              autoFocus={!isCustom}
+              defaultValue={isCustom ? current : ""}
+              placeholder="Type language…"
+              onBlur={(e) => {
+                const next = e.target.value.trim();
+                if (next && next !== current) save(next);
+              }}
+              onKeyDown={(e) => {
+                if (e.key === "Enter") (e.target as HTMLInputElement).blur();
+              }}
+              className={cls}
+            />
+          )}
+        </div>
       </td>
     );
   }
