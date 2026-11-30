@@ -239,6 +239,8 @@ const CLIENT_HIDDEN_FIELDS = [
   // Creator phone/email from the Shortlist: TBM-internal, never client-facing.
   "contactPhone",
   "contactEmail",
+  // Which IR Executive added the creator: internal team only.
+  "sourcedBy",
 ] as const;
 
 export function serializeCreatorForClient<T extends { internalCost: number | null }>(

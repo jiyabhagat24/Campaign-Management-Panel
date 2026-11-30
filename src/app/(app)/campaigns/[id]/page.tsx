@@ -32,6 +32,7 @@ export default async function CampaignDetailPage({ params }: { params: Promise<{
             deliverables: true,
             shortlistDeliverables: { orderBy: { createdAt: "asc" } },
             poc: { select: { id: true, name: true } },
+            sourcedBy: { select: { id: true, name: true } },
           },
           orderBy: { createdAt: "desc" },
         },

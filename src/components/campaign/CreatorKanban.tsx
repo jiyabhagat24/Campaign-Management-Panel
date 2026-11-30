@@ -221,6 +221,10 @@ export type Creator = {
   goLiveDeadline: string | Date | null;
   pocUserId: string | null;
   poc: { id: string; name: string } | null;
+  // Who added this creator to the shortlist (the IR Executive / Intern who
+  // sourced it, Creator.sourcedByUserId). Internal only: stripped from
+  // client payloads server-side (CLIENT_HIDDEN_FIELDS).
+  sourcedBy?: { id: string; name: string } | null;
   // Shortlist contact details. Internal only: stripped from client payloads
   // server-side (CLIENT_HIDDEN_FIELDS), and the columns aren't rendered for
   // a client view either.
@@ -557,6 +561,7 @@ export default function CreatorKanban({
                           client's data server-side). */}
                       {!isClientView && (
                         <>
+                          <th className="sticky top-0 z-30 w-[170px] whitespace-nowrap border-b border-slate-200 bg-slate-50 px-5 py-3.5 dark:border-slate-700 dark:bg-slate-800">Added By (IR)</th>
                           <th className="sticky top-0 z-30 w-[160px] whitespace-nowrap border-b border-slate-200 bg-slate-50 px-5 py-3.5 dark:border-slate-700 dark:bg-slate-800">POC</th>
                           <th className="sticky top-0 z-30 w-[170px] whitespace-nowrap border-b border-slate-200 bg-slate-50 px-5 py-3.5 dark:border-slate-700 dark:bg-slate-800">Phone</th>
                           <th className="sticky top-0 z-30 w-[220px] whitespace-nowrap border-b border-slate-200 bg-slate-50 px-5 py-3.5 dark:border-slate-700 dark:bg-slate-800">Email</th>
@@ -602,7 +607,7 @@ export default function CreatorKanban({
                     ))}
                     {shortlist.length === 0 && (
                       <tr>
-                        <td colSpan={(canSeeCost ? 19 : 18) + (isClientView ? 0 : 3)} className="px-5 py-12 text-center text-slate-400 dark:text-slate-500">
+                        <td colSpan={(canSeeCost ? 19 : 18) + (isClientView ? 0 : 4)} className="px-5 py-12 text-center text-slate-400 dark:text-slate-500">
                           <Users className="mx-auto h-8 w-8 text-slate-300 dark:text-slate-600 mb-2" />
                           <p className="text-sm font-medium">No influencers shortlisted yet.</p>
                         </td>
@@ -2010,6 +2015,12 @@ function ShortlistCreatorRow({
           contact details are editable by any internal role. */}
       {!isClientView && (
         <>
+          {/* Added By: the IR Executive (or Intern) who put this creator on
+              the shortlist. Read-only, so the Campaign Manager can see whose
+              row it is. */}
+          <td className="border-b border-slate-100 px-5 py-4 dark:border-slate-800">
+            <span className="text-xs font-semibold text-slate-700 dark:text-slate-300">{creator.sourcedBy?.name ?? "—"}</span>
+          </td>
           <td className="border-b border-slate-100 px-5 py-4 dark:border-slate-800">
             {canAssignCreatorPOC(role) || superAdmin ? (
               <select
