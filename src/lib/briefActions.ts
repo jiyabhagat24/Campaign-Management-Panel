@@ -211,6 +211,69 @@ export async function setBriefOutcome(briefId: string, outcome: "ON_HOLD" | "LOS
   return {};
 }
 
+// Brand Solutions edits the brief they were given (added 2026-11-30). Only the
+// assigned Brand Solutions owner (or a super admin) can change the brief's
+// fields, and only while it is still open. Who gave it, who it went to,
+// status and received time are untouched. The change is written to the
+// brief's history and the author is told.
+const BRIEF_EDIT_LABELS: Record<string, string> = {
+  title: "title", brand: "brand", objective: "objective", category: "category", productUrl: "product link",
+  budget: "budget", creatorQty: "creators", deliverableQty: "deliverables", platformPlan: "platform plan",
+  languages: "languages", regions: "regions", expectedCpv: "expected CPV", timelineStart: "timeline start",
+  timelineEnd: "timeline end", notes: "notes",
+};
+
+export async function updateBrief(briefId: string, input: {
+  title: string; brand: string; objective?: string | null; category?: string | null; productUrl?: string | null;
+  budget?: number | null; creatorQty?: number | null; deliverableQty?: number | null; platformPlan?: string | null;
+  languages?: string | null; regions?: string | null; expectedCpv?: number | null; timelineStart?: Date | null;
+  timelineEnd?: Date | null; notes?: string | null;
+}): Promise<Result> {
+  const user = await requireUser();
+  const b = (await db.brief.findUnique({ where: { id: briefId } })) as Record<string, any> | null;
+  if (!b) return { error: "Brief not found." };
+  const isAssignedBs = user.role === "BRAND_SOLUTIONS" && b.ownerId === user.id;
+  if (!isAssignedBs && !isSuperAdmin(user.id)) return { error: "Only the Brand Solutions person this brief was given to can edit it." };
+  if (b.status === "FULFILLED" || b.status === "LOST") return { error: "This brief is closed." };
+  if (!input.title?.trim() || !input.brand?.trim()) return { error: "Title and brand are required." };
+  if (input.productUrl && !/^https?:\/\//i.test(input.productUrl)) return { error: "Product link must start with http:// or https://" };
+  for (const [k, v] of [["Budget", input.budget], ["Expected CPV", input.expectedCpv], ["Creators", input.creatorQty], ["Deliverables", input.deliverableQty]] as const) {
+    if (v != null && v < 0) return { error: `${k} can't be negative.` };
+  }
+  if (input.timelineStart && input.timelineEnd && input.timelineEnd < input.timelineStart) return { error: "Timeline end is before its start." };
+
+  const data: Record<string, unknown> = {
+    title: input.title.trim(),
+    brand: input.brand.trim(),
+    objective: input.objective ?? null,
+    category: input.category ?? null,
+    productUrl: input.productUrl ?? null,
+    budget: input.budget ?? null,
+    creatorQty: input.creatorQty != null ? Math.round(input.creatorQty) : null,
+    deliverableQty: input.deliverableQty != null ? Math.round(input.deliverableQty) : null,
+    platformPlan: input.platformPlan ?? null,
+    languages: input.languages ?? null,
+    regions: input.regions ?? null,
+    expectedCpv: input.expectedCpv ?? null,
+    timelineStart: input.timelineStart ?? null,
+    timelineEnd: input.timelineEnd ?? null,
+    notes: input.notes ?? null,
+  };
+  const norm = (v: unknown) => (v instanceof Date ? v.toISOString().slice(0, 10) : v ?? null);
+  const changed = Object.keys(data).filter((k) => norm(data[k]) !== norm(b[k]));
+  if (!changed.length) return {};
+
+  await db.brief.update({ where: { id: briefId }, data });
+  const what = changed.map((k) => BRIEF_EDIT_LABELS[k] ?? k).join(", ");
+  await db.briefMessage.create({ data: { briefId, authorId: user.id, authorName: user.name, kind: "NOTE", body: `Edited the brief: ${what}` } });
+  if (b.createdById && b.createdById !== user.id) {
+    await notifyUsers([b.createdById], `Brief edited: ${data.brand}`, `${user.name} updated "${data.title}" (${what}).`, briefId, null);
+  }
+  revalidatePath("/briefs");
+  revalidatePath(`/briefs/${briefId}`);
+  return {};
+}
+
 // ---------- form wrappers (pages post plain forms; errors come back as ?error=) ----------
 
 function back(path: string, r: Result) {
@@ -253,4 +316,24 @@ export async function linkBriefCampaignForm(fd: FormData) {
 export async function setBriefOutcomeForm(fd: FormData) {
   const id = String(fd.get("briefId"));
   back(`/briefs/${id}`, await setBriefOutcome(id, String(fd.get("outcome")) as "ON_HOLD" | "LOST" | "IN_PROGRESS", String(fd.get("note") ?? "")));
+}
+export async function updateBriefForm(fd: FormData) {
+  const id = String(fd.get("briefId"));
+  back(`/briefs/${id}`, await updateBrief(id, {
+    title: String(fd.get("title") ?? ""),
+    brand: String(fd.get("brand") ?? ""),
+    objective: str(fd.get("objective")),
+    category: str(fd.get("category")),
+    productUrl: str(fd.get("productUrl")),
+    budget: num(fd.get("budget")),
+    creatorQty: num(fd.get("creatorQty")),
+    deliverableQty: num(fd.get("deliverableQty")),
+    platformPlan: str(fd.get("platformPlan")),
+    languages: str(fd.get("languages")),
+    regions: str(fd.get("regions")),
+    expectedCpv: num(fd.get("expectedCpv")),
+    timelineStart: date(fd.get("timelineStart")),
+    timelineEnd: date(fd.get("timelineEnd")),
+    notes: str(fd.get("notes")),
+  }));
 }

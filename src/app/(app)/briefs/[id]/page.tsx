@@ -7,7 +7,7 @@ import { formatCompactINR } from "@/lib/format";
 import { PageHeadline, SandboxCard } from "@/components/finance/SandboxUi";
 import { DbNotice, ErrorBanner, Pill, fmtDate, fmtDateTime, inputClass, labelClass, primaryBtn, secondaryBtn } from "@/components/gaps/Ui";
 import { STATUS_TEXT, STATUS_TONE } from "@/components/gaps/briefStatus";
-import { linkBriefCampaignForm, postBriefMessageForm, setBriefOutcomeForm, startBriefForm } from "@/lib/briefActions";
+import { linkBriefCampaignForm, postBriefMessageForm, setBriefOutcomeForm, startBriefForm, updateBriefForm } from "@/lib/briefActions";
 import { formatHours, workingHoursBetween } from "@/lib/workingHours";
 
 export default async function BriefDetailPage({ params, searchParams }: { params: Promise<{ id: string }>; searchParams: Promise<{ error?: string }> }) {
@@ -35,6 +35,9 @@ export default async function BriefDetailPage({ params, searchParams }: { params
   const isOwner = b.ownerId === user.id;
   const isAuthor = b.createdById === user.id;
   const closed = b.status === "FULFILLED" || b.status === "LOST";
+  // The Brand Solutions person the brief was given to can edit it while open.
+  const canEdit = !closed && ((user.role === "BRAND_SOLUTIONS" && isOwner) || isSuperAdmin(user.id));
+  const dateVal = (d: any) => (d ? new Date(d).toISOString().slice(0, 10) : "");
   const linkable = isOwner && !closed
     ? await prisma.campaign.findMany({ where: { ...campaignVisibilityWhere(user), status: { not: "CANCELLED" } }, select: { id: true, name: true, brand: true }, orderBy: { createdAt: "desc" }, take: 50 })
     : [];
@@ -87,6 +90,30 @@ export default async function BriefDetailPage({ params, searchParams }: { params
                 {b.productUrl && <a href={b.productUrl} target="_blank" rel="noreferrer" className="block truncate text-indigo-600 hover:underline dark:text-indigo-400">{b.productUrl}</a>}
                 {b.notes && <p className="text-slate-600 dark:text-slate-300">{b.notes}</p>}
               </div>
+            )}
+            {canEdit && (
+              <details className="border-t border-slate-100 dark:border-slate-800">
+                <summary className="cursor-pointer list-none px-5 py-3 text-sm font-semibold text-indigo-600 hover:underline dark:text-indigo-400">Edit brief</summary>
+                <form action={updateBriefForm} className="grid grid-cols-1 gap-4 border-t border-slate-100 px-5 py-5 sm:grid-cols-2 dark:border-slate-800">
+                  <input type="hidden" name="briefId" value={b.id} />
+                  <div><label className={labelClass}>Brief title *</label><input name="title" required defaultValue={b.title} className={inputClass} /></div>
+                  <div><label className={labelClass}>Brand *</label><input name="brand" required defaultValue={b.brand} className={inputClass} /></div>
+                  <div><label className={labelClass}>Objective</label><input name="objective" defaultValue={b.objective ?? ""} className={inputClass} /></div>
+                  <div><label className={labelClass}>Category</label><input name="category" defaultValue={b.category ?? ""} className={inputClass} /></div>
+                  <div className="sm:col-span-2"><label className={labelClass}>Product link</label><input name="productUrl" type="url" defaultValue={b.productUrl ?? ""} className={inputClass} placeholder="https://" /></div>
+                  <div><label className={labelClass}>Budget (₹)</label><input name="budget" inputMode="decimal" defaultValue={b.budget ?? ""} className={inputClass} /></div>
+                  <div><label className={labelClass}>Expected CPV (₹)</label><input name="expectedCpv" inputMode="decimal" defaultValue={b.expectedCpv ?? ""} className={inputClass} /></div>
+                  <div><label className={labelClass}>Creators</label><input name="creatorQty" inputMode="numeric" defaultValue={b.creatorQty ?? ""} className={inputClass} /></div>
+                  <div><label className={labelClass}>Deliverables</label><input name="deliverableQty" inputMode="numeric" defaultValue={b.deliverableQty ?? ""} className={inputClass} /></div>
+                  <div className="sm:col-span-2"><label className={labelClass}>Platform plan</label><input name="platformPlan" defaultValue={b.platformPlan ?? ""} className={inputClass} /></div>
+                  <div><label className={labelClass}>Languages</label><input name="languages" defaultValue={b.languages ?? ""} className={inputClass} /></div>
+                  <div><label className={labelClass}>Regions</label><input name="regions" defaultValue={b.regions ?? ""} className={inputClass} /></div>
+                  <div><label className={labelClass}>Timeline start</label><input name="timelineStart" type="date" defaultValue={dateVal(b.timelineStart)} className={inputClass} /></div>
+                  <div><label className={labelClass}>Timeline end</label><input name="timelineEnd" type="date" defaultValue={dateVal(b.timelineEnd)} className={inputClass} /></div>
+                  <div className="sm:col-span-2"><label className={labelClass}>Notes</label><textarea name="notes" rows={3} defaultValue={b.notes ?? ""} className={inputClass} /></div>
+                  <div className="sm:col-span-2"><button className={primaryBtn}>Save changes</button></div>
+                </form>
+              </details>
             )}
           </SandboxCard>
 
