@@ -201,17 +201,22 @@ export function canDeleteCampaign(role: Role) {
 // sees every row — this only narrows the two sourcing roles. Pass the
 // campaign's own IR_INTERN team-member user ids (from CampaignTeamMember),
 // not a global lookup, since scope is per-campaign like everything else here.
-export function filterCreatorsForShortlistScope<T extends { sourcedByUserId: string | null }>(
+// A creator's assigned POC always sees that creator too, even if someone
+// else sourced it (or it came from the historical import, which has no
+// sourcedByUserId) — otherwise the POC couldn't see the onboarded creators
+// they're responsible for executing.
+export function filterCreatorsForShortlistScope<T extends { sourcedByUserId: string | null; pocUserId?: string | null }>(
   user: { id: string; role: Role },
   creators: T[],
   campaignInternUserIds: string[]
 ): T[] {
+  const isMyPoc = (c: T) => Boolean(c.pocUserId && c.pocUserId === user.id);
   if (user.role === "IR_INTERN") {
-    return creators.filter((c) => c.sourcedByUserId === user.id);
+    return creators.filter((c) => c.sourcedByUserId === user.id || isMyPoc(c));
   }
   if (user.role === "IR_EXECUTIVE") {
     const internIds = new Set(campaignInternUserIds);
-    return creators.filter((c) => c.sourcedByUserId === user.id || (c.sourcedByUserId !== null && internIds.has(c.sourcedByUserId)));
+    return creators.filter((c) => c.sourcedByUserId === user.id || (c.sourcedByUserId !== null && internIds.has(c.sourcedByUserId)) || isMyPoc(c));
   }
   return creators;
 }
