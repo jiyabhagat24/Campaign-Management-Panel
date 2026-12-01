@@ -164,6 +164,16 @@ export function canManageClients(role: Role) {
   return role === "CXO" || role === "BRAND_SOLUTIONS";
 }
 
+// Who can open the Clients page to add a client login and grant/revoke
+// which campaigns a client sees. canManageClients plus Campaign Managers
+// (added 2026-12-01 at the user's request). CMs are scoped to campaigns
+// they're on (campaignVisibilityWhere + a server-side check in
+// setClientCampaignAccess). Deleting a client login and Client Cash stay
+// on canManageClients.
+export function canManageClientAccess(role: Role) {
+  return canManageClients(role) || role === "CAMPAIGN_MANAGER";
+}
+
 // Who can create a new campaign — spec: Brand Solutions exclusively ("Brief
 // intake" is their step 1, and Page Permissions gives them "Create and
 // edit, own clients" on Campaigns while CXO gets only "View, all"; Read Me

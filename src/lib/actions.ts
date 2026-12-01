@@ -8,7 +8,7 @@ import bcrypt from "bcryptjs";
 import { requireUser } from "@/lib/auth";
 import { logActivity } from "@/lib/activity";
 import { notify } from "@/lib/notify";
-import { canApproveCommercialEdit, canSetCommercials, canSeeInternalCost, canManageTeam, canManageClients, canCreateCampaign, canStartNewCampaign, canDeleteCampaign, canOperateShortlist, isCreatorPOC, isClient, isSuperAdmin, hasCampaignOverride, campaignVisibilityWhere, canViewCampaign, canAssignCreatorPOC } from "@/lib/rbac";
+import { canApproveCommercialEdit, canSetCommercials, canSeeInternalCost, canManageTeam, canManageClients, canManageClientAccess, canCreateCampaign, canStartNewCampaign, canDeleteCampaign, canOperateShortlist, isCreatorPOC, isClient, isSuperAdmin, hasCampaignOverride, campaignVisibilityWhere, canViewCampaign, canAssignCreatorPOC } from "@/lib/rbac";
 import {
   DEFAULT_SLA,
   type Stage,
@@ -899,7 +899,15 @@ export async function removeClientAccess(clientAccessId: string, campaignId: str
 // campaign's own page and usable by an existing client, not just a CXO.
 export async function setClientCampaignAccess(clientId: string, campaignId: string, hasAccess: boolean) {
   const user = await requireUser();
-  if (!canManageClients(user.role)) throw new Error("Only a CXO or Brand Solutions can manage client campaign access.");
+  if (!canManageClientAccess(user.role)) throw new Error("Only a CXO, Brand Solutions or Campaign Manager can manage client campaign access.");
+  if (!canManageClients(user.role) && !isSuperAdmin(user.id)) {
+    // Campaign Managers: only campaigns they're on.
+    const campaign = await prisma.campaign.findUnique({
+      where: { id: campaignId },
+      select: { teamMembers: { select: { userId: true } }, clientAccess: { select: { clientId: true } } },
+    });
+    if (!campaign || !canViewCampaign(user, campaign)) throw new Error("You can only manage client access on campaigns you're on.");
+  }
 
   if (hasAccess) {
     await prisma.campaignClientAccess.upsert({
@@ -4086,7 +4094,7 @@ export async function signUpClient(input: {
 
 export async function createClientAccount(input: { name: string; email: string; password: string }) {
   const actor = await requireUser();
-  if (!canManageClients(actor.role)) throw new Error("Only a CXO or Brand Solutions can add clients.");
+  if (!canManageClientAccess(actor.role)) throw new Error("Only a CXO, Brand Solutions or Campaign Manager can add clients.");
 
   const name = input.name.trim();
   const email = input.email.trim().toLowerCase();
@@ -4114,7 +4122,7 @@ export async function createClientAccount(input: { name: string; email: string; 
 
 export async function updateClientAccount(clientId: string, input: { name?: string; password?: string }) {
   const actor = await requireUser();
-  if (!canManageClients(actor.role)) throw new Error("Only a CXO or Brand Solutions can edit a client.");
+  if (!canManageClientAccess(actor.role)) throw new Error("Only a CXO, Brand Solutions or Campaign Manager can edit a client.");
 
   const data: { name?: string; passwordHash?: string } = {};
   if (input.name !== undefined) {

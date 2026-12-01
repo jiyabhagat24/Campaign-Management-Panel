@@ -2,7 +2,7 @@ import { redirect } from "next/navigation";
 import { PageHeadline, pageClass } from "@/components/finance/SandboxUi";
 import { currentUser } from "@/lib/auth";
 import { prisma } from "@/lib/prisma";
-import { canManageClients, campaignVisibilityWhere } from "@/lib/rbac";
+import { canManageClientAccess, campaignVisibilityWhere } from "@/lib/rbac";
 import ClientAccessManager, { type ClientRow, type CampaignOption } from "@/components/team/ClientAccessManager";
 
 // CXO + Brand Solutions — where a signed-up (or manually added) client
@@ -29,7 +29,7 @@ import ClientAccessManager, { type ClientRow, type CampaignOption } from "@/comp
 export default async function ClientsAccessPage() {
   const user = await currentUser();
   if (!user) redirect("/login");
-  if (!canManageClients(user.role)) redirect("/dashboard");
+  if (!canManageClientAccess(user.role)) redirect("/dashboard");
 
   const campaignScope = campaignVisibilityWhere(user);
 

@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import type { Role } from "@/lib/constants";
-import { canManageTeam, canManageClients, canViewTimeAnalytics, canViewTeamTurnaround, canViewMoneyExposure, canViewFinanceLedger, canViewLeadershipHome, canViewIrManagerHome, canViewRoleHome, canViewCreatorBoard, canViewBriefs, canViewCampaignGates, isClient, isSuperAdmin } from "@/lib/rbac";
+import { canManageTeam, canManageClients, canManageClientAccess, canViewTimeAnalytics, canViewTeamTurnaround, canViewMoneyExposure, canViewFinanceLedger, canViewLeadershipHome, canViewIrManagerHome, canViewRoleHome, canViewCreatorBoard, canViewBriefs, canViewCampaignGates, isClient, isSuperAdmin } from "@/lib/rbac";
 import ThemeToggle from "@/components/ThemeToggle";
 import NotificationBell, { type NotificationItem } from "@/components/NotificationBell";
 import {
@@ -74,7 +74,7 @@ const NAV = [
   // CXO + Brand Solutions — client login management (reset password/
   // remove) plus grant/revoke which campaigns each client can see.
   // Separate flag from teamOnly (Team page / Month Lock stay CXO-only).
-  { group: "Admin", href: "/clients", label: "Clients", icon: UserCheck, clientsOnly: true },
+  { group: "Admin", href: "/clients", label: "Clients", icon: UserCheck, clientAccessOnly: true },
   // Same gate as Clients — Step 28's Client Cash invoicing worklist.
   { group: "Money", href: "/client-cash", label: "Client Cash", icon: Wallet, clientsOnly: true },
   // CXO-only — month lock (task #17 / spec Gate G12).
@@ -105,6 +105,8 @@ export default function Sidebar({ role, roleLabel, name, notifications, userId }
     if (role === "CLIENT" && (item.href === "/pipeline" || item.href === "/dashboard")) return false;
     if ("teamOnly" in item && item.teamOnly && !canManageTeam(role)) return false;
     if ("clientsOnly" in item && item.clientsOnly && !canManageClients(role)) return false;
+    // Clients page: also Campaign Managers (canManageClientAccess).
+    if ("clientAccessOnly" in item && item.clientAccessOnly && !canManageClientAccess(role)) return false;
     if ("internalOnly" in item && item.internalOnly && isClient(role)) return false;
     if ("actionTrackerBlocked" in item && item.actionTrackerBlocked && role === "CXO") return false;
     if ("timeAnalyticsOnly" in item && item.timeAnalyticsOnly && !canViewTimeAnalytics(role)) return false;
