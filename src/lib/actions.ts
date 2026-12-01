@@ -932,9 +932,24 @@ export async function setClientCampaignAccess(clientId: string, campaignId: stri
 // assignment is written by the IR Manager exclusively — this is the access
 // control key (assignment grants row-level visibility), so it's not left
 // open to Brand Solutions/CXO/Campaign Manager the way it was before.
+async function isCampaignManagerOnCampaign(userId: string, campaignId: string) {
+  const row = await prisma.campaignTeamMember.findFirst({ where: { campaignId, userId }, select: { id: true } });
+  return !!row;
+}
+
 export async function assignTeamMember(campaignId: string, userId: string, roleOnCampaign: string) {
   const user = await requireUser();
-  if (user.role !== "IR_MANAGER" && user.role !== "BRAND_SOLUTIONS" && !hasCampaignOverride(user)) throw new Error("Only the IR Manager or Brand Solutions can assign the campaign team.");
+  // A Campaign Manager on this campaign may add IR Executives (only that
+  // role); everyone else keeps the IR Manager / Brand Solutions gate.
+  if (user.role !== "IR_MANAGER" && user.role !== "BRAND_SOLUTIONS" && !hasCampaignOverride(user)) {
+    if (!(user.role === "CAMPAIGN_MANAGER" && roleOnCampaign === "IR_EXECUTIVE" && (await isCampaignManagerOnCampaign(user.id, campaignId)))) {
+      throw new Error("Only the IR Manager or Brand Solutions can assign the campaign team.");
+    }
+  }
+  if (roleOnCampaign === "IR_EXECUTIVE" && user.role === "CAMPAIGN_MANAGER") {
+    const target = await prisma.user.findUnique({ where: { id: userId }, select: { role: true } });
+    if (target?.role !== "IR_EXECUTIVE") throw new Error("Campaign Managers can only add IR Executives.");
+  }
 
   const existing = await prisma.campaignTeamMember.findUnique({
     where: { campaignId_userId_roleOnCampaign: { campaignId, userId, roleOnCampaign } },
@@ -994,7 +1009,16 @@ export async function assignTeamMember(campaignId: string, userId: string, roleO
 
 export async function removeTeamMember(teamMemberId: string, campaignId: string) {
   const user = await requireUser();
-  if (user.role !== "IR_MANAGER" && user.role !== "BRAND_SOLUTIONS" && !hasCampaignOverride(user)) throw new Error("Only the IR Manager or Brand Solutions can change the campaign team.");
+  if (user.role !== "IR_MANAGER" && user.role !== "BRAND_SOLUTIONS" && !hasCampaignOverride(user)) {
+    // A Campaign Manager on this campaign may take off IR Executives they can add.
+    const member = await prisma.campaignTeamMember.findUnique({ where: { id: teamMemberId }, select: { campaignId: true, roleOnCampaign: true } });
+    const cmAllowed =
+      user.role === "CAMPAIGN_MANAGER" &&
+      member?.campaignId === campaignId &&
+      member.roleOnCampaign === "IR_EXECUTIVE" &&
+      (await isCampaignManagerOnCampaign(user.id, campaignId));
+    if (!cmAllowed) throw new Error("Only the IR Manager or Brand Solutions can change the campaign team.");
+  }
 
   await prisma.campaignTeamMember.delete({ where: { id: teamMemberId } });
   revalidatePath(`/campaigns/${campaignId}`);

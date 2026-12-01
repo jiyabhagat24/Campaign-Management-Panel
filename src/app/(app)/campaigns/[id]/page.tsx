@@ -101,6 +101,9 @@ export default async function CampaignDetailPage({ params }: { params: Promise<{
 
   const canSeeCost = canSeeInternalCost(user.role);
 
+  // A Campaign Manager on this campaign can add IR Executives to its team.
+  const cmCanAddIrExecutives = user.role === "CAMPAIGN_MANAGER" && campaign.teamMembers.some((t) => t.userId === user.id);
+
   // serializeCreatorsForClient itself now filters out un-priced/rejected
   // rows (Gate G1) — see rbac.ts. Task #19: row-level Shortlisting scope for
   // IR Intern/Executive is applied on top, internal-side only (a client's
@@ -239,7 +242,8 @@ export default async function CampaignDetailPage({ params }: { params: Promise<{
             campaignId={campaign.id}
             teamMembers={campaign.teamMembers}
             internalUsers={internalUsers}
-            canEdit={user.role === "IR_MANAGER" || user.role === "BRAND_SOLUTIONS" || hasCampaignOverride(user)}
+            canEdit={user.role === "IR_MANAGER" || user.role === "BRAND_SOLUTIONS" || hasCampaignOverride(user) || cmCanAddIrExecutives}
+            allowedRoles={user.role === "IR_MANAGER" || user.role === "BRAND_SOLUTIONS" || hasCampaignOverride(user) ? undefined : ["IR_EXECUTIVE"]}
           />
         </div>
 

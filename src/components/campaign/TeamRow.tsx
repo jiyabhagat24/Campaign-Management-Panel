@@ -24,15 +24,21 @@ export default function TeamRow({
   teamMembers,
   internalUsers,
   canEdit,
+  allowedRoles,
 }: {
   campaignId: string;
   teamMembers: TeamMember[];
   internalUsers: InternalUser[];
   canEdit: boolean;
+  // When set, the person can only add/remove these roles (e.g. a Campaign
+  // Manager adding IR Executives). Left unset = every internal role.
+  allowedRoles?: string[];
 }) {
   const [adding, setAdding] = useState(false);
   const [userId, setUserId] = useState("");
   const [role, setRole] = useState<string>("IR_EXECUTIVE");
+  const roleOptions = ROLES.filter((r) => r !== "CLIENT" && (!allowedRoles || allowedRoles.includes(r)));
+  const canRemove = (roleOnCampaign: string) => canEdit && (!allowedRoles || allowedRoles.includes(roleOnCampaign));
 
   return (
     <div className="flex flex-wrap items-center gap-2">
@@ -40,7 +46,7 @@ export default function TeamRow({
         <span key={m.id} className="group inline-flex items-center gap-1.5 rounded-full border border-slate-200 bg-white px-3 py-1 text-xs dark:border-slate-700 dark:bg-slate-900">
           <span className="text-slate-400 dark:text-slate-500">{ROLE_LABEL[m.roleOnCampaign] ?? m.roleOnCampaign}:</span>
           <span className="font-medium text-ink dark:text-white">{m.user.name}</span>
-          {canEdit && (
+          {canRemove(m.roleOnCampaign) && (
             <button
               onClick={() => removeTeamMember(m.id, campaignId)}
               className="ml-0.5 text-slate-300 opacity-0 hover:text-red-500 group-hover:opacity-100 dark:text-slate-600"
@@ -71,7 +77,7 @@ export default function TeamRow({
               className="flex items-center gap-1.5"
             >
               <select value={role} onChange={(e) => { setRole(e.target.value); setUserId(""); }} className="rounded-lg border border-slate-300 px-2 py-1 text-xs dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200">
-                {ROLES.filter((r) => r !== "CLIENT").map((r) => (
+                {roleOptions.map((r) => (
                   <option key={r} value={r}>{ROLE_LABEL[r]}</option>
                 ))}
               </select>
