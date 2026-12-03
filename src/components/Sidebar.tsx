@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import type { Role } from "@/lib/constants";
-import { canManageTeam, canManageClients, canManageClientAccess, canViewTimeAnalytics, canViewTeamTurnaround, canViewMoneyExposure, canViewFinanceLedger, canViewLeadershipHome, canViewIrManagerHome, canViewRoleHome, canViewCreatorBoard, canViewBriefs, canViewCampaignGates, isClient, isSuperAdmin } from "@/lib/rbac";
+import { canManageTeam, canManageClients, canManageClientAccess, canViewTimeAnalytics, canViewTeamTurnaround, canViewMoneyExposure, canViewFinanceLedger, canViewLeadershipHome, canViewIrManagerHome, canViewRoleHome, canViewCreatorBoard, canViewBriefs, canViewCampaignGates, canSeePricingQueueLink, isClient, isSuperAdmin } from "@/lib/rbac";
 import ThemeToggle from "@/components/ThemeToggle";
 import NotificationBell, { type NotificationItem } from "@/components/NotificationBell";
 import {
@@ -28,6 +28,7 @@ import {
   ListChecks,
   Bell,
   MessageSquare,
+  BadgeIndianRupee,
 } from "lucide-react";
 
 // Sidebar sections, in display order. Each NAV item names its section;
@@ -47,6 +48,8 @@ const NAV = [
   // Gap build: briefs inbox, campaign gates, cross-campaign reporting.
   { group: "Campaigns & creators", href: "/briefs", label: "Briefs & Strategy", icon: Inbox, briefsOnly: true },
   { group: "Campaigns & creators", href: "/campaign-gates", label: "Campaign Gates", icon: ShieldCheck, gatesOnly: true },
+  // Role wireframes (2026-12-03): Pricing Queue for Campaign Manager + IR Manager.
+  { group: "Campaigns & creators", href: "/pricing-queue", label: "Pricing Queue", icon: BadgeIndianRupee, pricingQueueOnly: true },
   { group: "Campaigns & creators", href: "/reporting", label: "Reporting", icon: BarChart3 },
   { group: "Follow-ups", href: "/my-actions", label: "My Actions", icon: ListChecks },
   { group: "Follow-ups", href: "/activity", label: "Activity", icon: Bell },
@@ -118,6 +121,7 @@ export default function Sidebar({ role, roleLabel, name, notifications, userId }
     if ("roleHomeOnly" in item && item.roleHomeOnly && !canViewRoleHome(role)) return false;
     if ("creatorBoardOnly" in item && item.creatorBoardOnly && !canViewCreatorBoard(role)) return false;
     if ("briefsOnly" in item && item.briefsOnly && !canViewBriefs(role)) return false;
+    if ("pricingQueueOnly" in item && item.pricingQueueOnly && !canSeePricingQueueLink(role)) return false;
     if ("gatesOnly" in item && item.gatesOnly && !canViewCampaignGates(role)) return false;
     return true;
   });

@@ -96,6 +96,14 @@ export function canViewPricingQueue(role: Role) {
   return canSetCommercials(role) || role === "IR_MANAGER" || role === "BRAND_SOLUTIONS" || role === "CXO";
 }
 
+// Sidebar link to /pricing-queue (added 2026-12-03 from the role wireframes):
+// shown only to the Campaign Manager (who prices) and the IR Manager (who
+// watches the backlog). Brand Solutions and CXO keep page access by URL
+// (canViewPricingQueue) but get no link, as in the wireframes.
+export function canSeePricingQueueLink(role: Role) {
+  return role === "CAMPAIGN_MANAGER" || role === "IR_MANAGER";
+}
+
 // Step 7's Time Analytics page — stage-duration reporting (pricing wait,
 // time to onboard, time to go live). Same audience as Pricing Queue (which
 // already includes CXO) plus IR Executive, since this is oversight/
