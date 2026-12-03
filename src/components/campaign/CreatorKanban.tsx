@@ -624,7 +624,7 @@ export default function CreatorKanban({
           <div className="space-y-4">
             <OnboardingSummaryStrip creators={onboarding} activityLogs={activityLogs} />
             <div className="overflow-hidden rounded-2xl border border-slate-200/80 bg-white shadow-card dark:border-slate-800 dark:bg-slate-900">
-            <div className="max-h-[70vh] overflow-auto scrollbar-x-hidden">
+            <div className="max-h-[70vh] overflow-auto scrollbar-x-visible">
               <table className="w-full table-fixed border-separate border-spacing-0 text-left text-sm">
                 <thead className="bg-slate-50 text-[11px] font-semibold uppercase tracking-wide text-slate-500 dark:bg-slate-800 dark:text-slate-400">
                   <tr>

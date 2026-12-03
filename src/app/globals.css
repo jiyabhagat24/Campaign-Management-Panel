@@ -123,6 +123,56 @@ h4 {
   background: #141414 !important;
 }
 
+/* Visible, thin scrollbar for wide tables whose last columns must be
+   reachable with a mouse (e.g. the Onboarded tab's Live Link column).
+   scrollbar-x-hidden left mouse users with no way to scroll right. Colours
+   come from the panel palette: slate-300 thumb on slate-100 track in light
+   mode, slate-700 on slate-900 in dark mode, gold (indigo-500) on hover. */
+.scrollbar-x-visible {
+  scrollbar-width: thin;
+  scrollbar-color: #D6C9B0 #FAF7F0;
+}
+
+.scrollbar-x-visible::-webkit-scrollbar {
+  height: 10px;
+  width: 10px;
+}
+
+.scrollbar-x-visible::-webkit-scrollbar-track {
+  background: #FAF7F0;
+}
+
+.scrollbar-x-visible::-webkit-scrollbar-thumb {
+  background: #D6C9B0;
+  border-radius: 9999px;
+  border: 2px solid #FAF7F0;
+}
+
+.scrollbar-x-visible::-webkit-scrollbar-thumb:hover {
+  background: #D9A015;
+}
+
+.scrollbar-x-visible::-webkit-scrollbar-corner {
+  background: transparent;
+}
+
+.dark .scrollbar-x-visible {
+  scrollbar-color: #333333 #141414;
+}
+
+.dark .scrollbar-x-visible::-webkit-scrollbar-track {
+  background: #141414;
+}
+
+.dark .scrollbar-x-visible::-webkit-scrollbar-thumb {
+  background: #333333;
+  border-color: #141414;
+}
+
+.dark .scrollbar-x-visible::-webkit-scrollbar-thumb:hover {
+  background: #D9A015;
+}
+
 /* Remove the browser's built-in up/down spinner on every number input
    app-wide (cost fields, followers, engagement rate, etc.) — applied
    globally here rather than per-input so it covers every cost/number field
