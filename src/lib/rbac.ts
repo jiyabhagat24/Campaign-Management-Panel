@@ -72,6 +72,13 @@ export function canOperateShortlist(role: Role) {
   return role === "IR_EXECUTIVE" || role === "IR_INTERN";
 }
 
+// Adding a creator to a shortlist (addCreator): the IR team plus CXO, who
+// asked to add straight from All Creators. Editing shortlist rows stays
+// canOperateShortlist only.
+export function canAddToShortlist(role: Role) {
+  return canOperateShortlist(role) || role === "CXO";
+}
+
 // Campaign Manager exclusively sets/edits Campaign Commercials and Pricing —
 // not CXO, Brand Solutions, or IR Manager, even though they can view it (see
 // canSeeInternalCost). Narrowed from the earlier 4-role set per spec.

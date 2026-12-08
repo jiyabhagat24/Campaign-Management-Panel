@@ -8,7 +8,7 @@ import bcrypt from "bcryptjs";
 import { requireUser } from "@/lib/auth";
 import { logActivity } from "@/lib/activity";
 import { notify } from "@/lib/notify";
-import { canApproveCommercialEdit, canSetCommercials, canSeeInternalCost, canManageTeam, canManageClients, canManageClientAccess, canCreateCampaign, canStartNewCampaign, canDeleteCampaign, canOperateShortlist, isCreatorPOC, isClient, isSuperAdmin, hasCampaignOverride, campaignVisibilityWhere, canViewCampaign, canAssignCreatorPOC } from "@/lib/rbac";
+import { canApproveCommercialEdit, canSetCommercials, canSeeInternalCost, canManageTeam, canManageClients, canManageClientAccess, canCreateCampaign, canStartNewCampaign, canDeleteCampaign, canOperateShortlist, canAddToShortlist, isCreatorPOC, isClient, isSuperAdmin, hasCampaignOverride, campaignVisibilityWhere, canViewCampaign, canAssignCreatorPOC } from "@/lib/rbac";
 import {
   DEFAULT_SLA,
   type Stage,
@@ -1088,7 +1088,7 @@ async function syncCreatorStaticProfileToCache(creator: {
 
 export async function addCreator(campaignId: string, formData: FormData, force = false) {
   const user = await requireUser();
-  if (!canOperateShortlist(user.role) && !hasCampaignOverride(user)) throw new Error("Not authorized to add creators to the shortlist.");
+  if (!canAddToShortlist(user.role) && !hasCampaignOverride(user)) throw new Error("Not authorized to add creators to the shortlist.");
 
   const name = String(formData.get("name") ?? "").trim();
   const channelHandle = String(formData.get("channelHandle") ?? "").trim();
