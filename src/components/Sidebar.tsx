@@ -43,6 +43,8 @@ const NAV = [
   // Sandbox audit, Phase 3 — role homes, client overview, compact creator board.
   { group: "Home", href: "/home", label: "My Home", icon: Gauge, roleHomeOnly: true },
   { group: "Campaigns & creators", href: "/creator-board", label: "Creator Board", icon: Rows3, creatorBoardOnly: true },
+  // TBM Creator Database (external API via /api/creators proxy). Internal only.
+  { group: "Campaigns & creators", href: "/all-creators", label: "All Creators", icon: UserCheck, internalOnly: true },
   { group: "Campaigns & creators", href: "/campaigns", label: "Campaigns", icon: FolderKanban },
   { group: "Campaigns & creators", href: "/pipeline", label: "Pipeline", icon: GitMerge },
   // Gap build: briefs inbox, campaign gates, cross-campaign reporting.
