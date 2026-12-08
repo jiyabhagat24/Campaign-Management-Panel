@@ -2,7 +2,7 @@ import Link from "next/link";
 import { notFound, redirect } from "next/navigation";
 import { currentUser } from "@/lib/auth";
 import { prisma } from "@/lib/prisma";
-import { canCreateCampaign, canSeeInternalCost, canSetCommercials, canViewCampaign, isClient, serializeCreatorsForClient, filterCreatorsForShortlistScope, isSuperAdmin, hasCampaignOverride } from "@/lib/rbac";
+import { canCreateCampaign, canSeeInternalCost, canSetCommercials, canViewCampaign, isClient, serializeCreatorsForClient, filterCreatorsForShortlistScope, isSuperAdmin, hasCampaignOverride, isAiLogin } from "@/lib/rbac";
 import CampaignHeaderEditor from "@/components/campaign/CampaignHeaderEditor";
 import TeamRow from "@/components/campaign/TeamRow";
 import ClientRow from "@/components/campaign/ClientRow";
@@ -298,6 +298,7 @@ export default async function CampaignDetailPage({ params }: { params: Promise<{
       {/* Creator Kanban Workspace */}
       <CreatorKanban
         campaignId={campaign.id}
+        aiLogin={isAiLogin(user)}
         campaignName={campaign.name}
         campaignBrand={campaign.brand}
         campaignStartDate={campaign.startDate}

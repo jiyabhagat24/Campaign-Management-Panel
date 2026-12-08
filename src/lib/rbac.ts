@@ -72,11 +72,11 @@ export function canOperateShortlist(role: Role) {
   return role === "IR_EXECUTIVE" || role === "IR_INTERN";
 }
 
-// Adding a creator to a shortlist (addCreator): the IR team plus CXO, who
-// asked to add straight from All Creators. Editing shortlist rows stays
-// canOperateShortlist only.
-export function canAddToShortlist(role: Role) {
-  return canOperateShortlist(role) || role === "CXO";
+// AI-team logins carry role "CXO" in the session (auth.ts maps AI -> CXO)
+// but keep realRole "AI". They get the IR team's shortlist rights on top of
+// the CXO view; real CXOs don't.
+export function isAiLogin(user: unknown): boolean {
+  return (user as { realRole?: string } | null)?.realRole === "AI";
 }
 
 // Campaign Manager exclusively sets/edits Campaign Commercials and Pricing —

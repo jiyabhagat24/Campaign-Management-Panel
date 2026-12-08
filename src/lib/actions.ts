@@ -8,7 +8,7 @@ import bcrypt from "bcryptjs";
 import { requireUser } from "@/lib/auth";
 import { logActivity } from "@/lib/activity";
 import { notify } from "@/lib/notify";
-import { canApproveCommercialEdit, canSetCommercials, canSeeInternalCost, canManageTeam, canManageClients, canManageClientAccess, canCreateCampaign, canStartNewCampaign, canDeleteCampaign, canOperateShortlist, canAddToShortlist, isCreatorPOC, isClient, isSuperAdmin, hasCampaignOverride, campaignVisibilityWhere, canViewCampaign, canAssignCreatorPOC } from "@/lib/rbac";
+import { canApproveCommercialEdit, canSetCommercials, canSeeInternalCost, canManageTeam, canManageClients, canManageClientAccess, canCreateCampaign, canStartNewCampaign, canDeleteCampaign, canOperateShortlist, isAiLogin, isCreatorPOC, isClient, isSuperAdmin, hasCampaignOverride, campaignVisibilityWhere, canViewCampaign, canAssignCreatorPOC } from "@/lib/rbac";
 import {
   DEFAULT_SLA,
   type Stage,
@@ -1117,7 +1117,7 @@ async function pushCreatorToTbm(c: { name: string; profileUrl: string | null; lo
 
 export async function addCreator(campaignId: string, formData: FormData, force = false) {
   const user = await requireUser();
-  if (!canAddToShortlist(user.role) && !hasCampaignOverride(user)) throw new Error("Not authorized to add creators to the shortlist.");
+  if (!canOperateShortlist(user.role) && !isAiLogin(user) && !hasCampaignOverride(user)) throw new Error("Not authorized to add creators to the shortlist.");
 
   const name = String(formData.get("name") ?? "").trim();
   const channelHandle = String(formData.get("channelHandle") ?? "").trim();
@@ -1347,7 +1347,7 @@ export async function updateCreatorShortlist(
   if (hasCommercialField && !canSetCommercials(user.role) && !hasCampaignOverride(user)) {
     return { error: "Only a Campaign Manager can change the Quoted Cost or Final Quoted Cost." };
   }
-  if (hasGeneralField && !canOperateShortlist(user.role) && !hasCampaignOverride(user)) {
+  if (hasGeneralField && !canOperateShortlist(user.role) && !isAiLogin(user) && !hasCampaignOverride(user)) {
     return { error: "Not authorized to edit shortlist details." };
   }
 
@@ -1821,7 +1821,7 @@ export async function rejectCreator(creatorId: string, reason: string) {
   // Two distinct spec flows land on this one action: IR Executive/Intern
   // correcting a row before it's submitted, and Campaign Manager's formal
   // Pricing Queue rejection (In Pricing → Rejected). Both allowed here.
-  if (!canOperateShortlist(user.role) && !canSetCommercials(user.role) && !hasCampaignOverride(user)) {
+  if (!canOperateShortlist(user.role) && !isAiLogin(user) && !canSetCommercials(user.role) && !hasCampaignOverride(user)) {
     throw new Error("Not authorized to remove creators from the shortlist.");
   }
   const creator = await prisma.creator.update({

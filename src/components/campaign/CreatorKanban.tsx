@@ -259,6 +259,7 @@ export default function CreatorKanban({
   creators,
   role,
   currentUserId,
+  aiLogin = false,
   canSeeCost,
   isClientView,
   internalUsers,
@@ -281,6 +282,7 @@ export default function CreatorKanban({
   creators: Creator[];
   role: Role;
   currentUserId?: string;
+  aiLogin?: boolean;
   canSeeCost: boolean;
   isClientView: boolean;
   internalUsers: { id: string; name: string; role: string }[];
@@ -521,7 +523,7 @@ export default function CreatorKanban({
             {/* Only IR Executive/IR Intern add creators to Shortlisting per
                 spec — not Campaign Manager, Brand Solutions, or CXO (see
                 rbac.ts canOperateShortlist). */}
-            {(canOperateShortlist(role) || superAdmin) && (
+            {(canOperateShortlist(role) || superAdmin || aiLogin) && (
               <div>
                 {!addingCreator ? (
                   <button
@@ -586,7 +588,7 @@ export default function CreatorKanban({
                       <th className="sticky top-0 z-30 w-[220px] whitespace-nowrap border-b border-slate-200 bg-slate-50 px-5 py-3.5 dark:border-slate-700 dark:bg-slate-800">Client&apos;s Remark</th>
                       <th className="sticky top-0 z-30 w-[190px] whitespace-nowrap border-b border-slate-200 bg-slate-50 px-5 py-3.5 dark:border-slate-700 dark:bg-slate-800">Final Quoted Cost</th>
                       <th className="sticky top-0 z-30 w-[220px] whitespace-nowrap border-b border-slate-200 bg-slate-50 px-5 py-3.5 dark:border-slate-700 dark:bg-slate-800">Client&apos;s Final Intent</th>
-                      {canOperateShortlist(role) || canSetCommercials(role) || superAdmin ? (
+                      {canOperateShortlist(role) || canSetCommercials(role) || superAdmin || aiLogin ? (
                         <th className="sticky top-0 z-30 w-[100px] whitespace-nowrap border-b border-slate-200 bg-slate-50 px-5 py-3.5 dark:border-slate-700 dark:bg-slate-800">Remove</th>
                       ) : (
                         <th className="sticky top-0 z-30 w-6 border-b border-slate-200 bg-slate-50 dark:border-slate-700 dark:bg-slate-800" aria-hidden />
@@ -602,6 +604,7 @@ export default function CreatorKanban({
                         isClientView={isClientView}
                         role={role}
                         superAdmin={superAdmin}
+                        aiLogin={aiLogin}
                         onRemove={handleCreatorRemoved}
                         internalUsers={internalUsers}
                       />
@@ -1616,6 +1619,7 @@ function ShortlistCreatorRow({
   isClientView,
   role,
   superAdmin = false,
+  aiLogin = false,
   onRemove,
   internalUsers = [],
 }: {
@@ -1624,6 +1628,7 @@ function ShortlistCreatorRow({
   isClientView: boolean;
   role: Role;
   superAdmin?: boolean;
+  aiLogin?: boolean;
   onRemove?: (id: string) => void;
   internalUsers?: { id: string; name: string; role: string }[];
 }) {
@@ -2001,21 +2006,21 @@ function ShortlistCreatorRow({
         options={INDIAN_LANGUAGES}
         placeholder="Select language…"
         otherOption
-        editable={!isClientView && (canOperateShortlist(role) || superAdmin)}
+        editable={!isClientView && (canOperateShortlist(role) || superAdmin || aiLogin)}
         onSave={(v) => withRefresh(updateCreatorShortlist(creator.id, { language: v }))}
       />
       <TagDropdownCell
         value={creator.location}
         options={MAJOR_INDIAN_CITIES}
         placeholder="Select location…"
-        editable={!isClientView && (canOperateShortlist(role) || superAdmin)}
+        editable={!isClientView && (canOperateShortlist(role) || superAdmin || aiLogin)}
         onSave={(v) => withRefresh(updateCreatorShortlist(creator.id, { location: v }))}
       />
       <TagDropdownCell
         value={creator.category}
         options={CONTENT_CATEGORIES}
         placeholder="Select category…"
-        editable={!isClientView && (canOperateShortlist(role) || superAdmin)}
+        editable={!isClientView && (canOperateShortlist(role) || superAdmin || aiLogin)}
         onSave={(v) => withRefresh(updateCreatorShortlist(creator.id, { category: v }))}
         multiple
       />
@@ -2072,7 +2077,7 @@ function ShortlistCreatorRow({
         <EditableNumberCell
           value={creator.internalCost ?? null}
           prefix="₹"
-          editable={canOperateShortlist(role) || superAdmin}
+          editable={canOperateShortlist(role) || superAdmin || aiLogin}
           onSave={(v) => withRefresh(updateCreatorShortlist(creator.id, { internalCost: v }))}
           textClassName="text-indigo-600 dark:text-indigo-400"
         />
@@ -2183,7 +2188,7 @@ function ShortlistCreatorRow({
           <StatusBadge status={creator.clientFinalIntent ?? "PENDING"} />
         )}
       </td>
-      {(canOperateShortlist(role) || canSetCommercials(role) || superAdmin) && (
+      {(canOperateShortlist(role) || canSetCommercials(role) || superAdmin || aiLogin) && (
         <td className="whitespace-nowrap border-b border-slate-100 px-5 py-4 dark:border-slate-800">
           <button
             type="button"
