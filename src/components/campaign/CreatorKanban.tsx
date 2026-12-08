@@ -21,6 +21,7 @@ import ClientInvoicesPanel from "@/components/campaign/ClientInvoicesPanel";
 import CreatorPayoutsTable, { type PayoutCreatorRow } from "@/components/finance/CreatorPayoutsTable";
 import { INDIAN_LANGUAGES, CONTENT_CATEGORIES, MAJOR_INDIAN_CITIES } from "@/components/campaign/PlatformBriefsEditor";
 import MultiSelectBox from "@/components/campaign/MultiSelectBox";
+import TbmCreatorSearch from "@/components/campaign/TbmCreatorSearch";
 import {
   addCreator,
   addDeliverable,
@@ -1206,6 +1207,14 @@ function AddCreatorForm({
             <X className="h-4 w-4" />
           </button>
         </div>
+
+        <TbmCreatorSearch
+          campaignId={campaignId}
+          onAdded={(created) => {
+            created.forEach((c) => onCreatorAdded?.(c as Creator));
+            router.refresh();
+          }}
+        />
 
         <form
           ref={formRef}
