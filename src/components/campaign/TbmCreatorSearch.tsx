@@ -13,7 +13,7 @@ type TbmCreator = Record<string, any>;
 const handleOf = (c: TbmCreator) => String(c.handle ?? c.username ?? "").replace(/^@/, "");
 const compact = (v: any) => (Number(v) ? Intl.NumberFormat("en-IN", { notation: "compact" }).format(Number(v)) : "—");
 
-function toFormData(c: TbmCreator) {
+export function toShortlistFormData(c: TbmCreator) {
   const handle = handleOf(c);
   const fd = new FormData();
   fd.set("name", c.fullName || c.name || handle);
@@ -63,7 +63,7 @@ export default function TbmCreatorSearch({ campaignId, onAdded }: { campaignId: 
     const failed: string[] = [];
     for (const c of list) {
       try {
-        const r = await addCreator(campaignId, toFormData(c));
+        const r = await addCreator(campaignId, toShortlistFormData(c));
         if (r && "duplicate" in r && r.duplicate) skipped.push(`@${handleOf(c)}`);
         else created.push(r);
       } catch {

@@ -2,6 +2,8 @@
 
 import { useCallback, useEffect, useState } from "react";
 import { Download, Plus, RefreshCw, Search, Upload, X } from "lucide-react";
+import { addCreator } from "@/lib/actions";
+import { toShortlistFormData } from "@/components/campaign/TbmCreatorSearch";
 
 // Shapes checked against the live API on 2026-12-08: list/export return
 // { total, creators }, single returns { creator }, facets return
@@ -234,7 +236,7 @@ function BatchImport({ onDone }: { onDone: (msg: string) => void }) {
   );
 }
 
-export default function AllCreatorsClient() {
+export default function AllCreatorsClient({ campaigns }: { campaigns: { id: string; name: string; brand: string | null }[] }) {
   const [facets, setFacets] = useState<any>(null);
   const [rows, setRows] = useState<Creator[]>([]);
   const [total, setTotal] = useState(0);
@@ -249,6 +251,36 @@ export default function AllCreatorsClient() {
   const [offset, setOffset] = useState(0);
   const [open, setOpen] = useState<string | null>(null);
   const [modal, setModal] = useState<"add" | "batch" | null>(null);
+  const [picked, setPicked] = useState<Record<string, Creator>>({});
+  const [campaignId, setCampaignId] = useState("");
+  const [adding, setAdding] = useState(false);
+  const canShortlist = campaigns.length > 0;
+
+  async function addToShortlist() {
+    const list = Object.values(picked);
+    if (!campaignId || !list.length) return;
+    setAdding(true);
+    setErr("");
+    let added = 0;
+    const skipped: string[] = [];
+    const failed: string[] = [];
+    for (const c of list) {
+      try {
+        const r = await addCreator(campaignId, toShortlistFormData(c));
+        if (r && "duplicate" in r && r.duplicate) skipped.push(`@${handleOf(c)}`);
+        else added++;
+      } catch {
+        failed.push(`@${handleOf(c)}`);
+      }
+    }
+    setAdding(false);
+    setPicked({});
+    const camp = campaigns.find((x) => x.id === campaignId)?.name ?? "the campaign";
+    const parts = [`Added ${added} to ${camp}'s shortlist. Fill in any missing details there.`];
+    if (skipped.length) parts.push(`Already on shortlist: ${skipped.join(", ")}.`);
+    if (failed.length) parts.push(`Failed: ${failed.join(", ")}.`);
+    setNotice(parts.join(" "));
+  }
 
   const qs = new URLSearchParams({
     ...(search.trim() && { search: search.trim() }),
@@ -326,12 +358,27 @@ export default function AllCreatorsClient() {
         </label>
       </div>
 
+      {canShortlist && (
+        <div className="flex flex-wrap items-center gap-2 rounded-2xl border border-slate-200/80 bg-white p-3 shadow-card dark:border-slate-800 dark:bg-slate-900">
+          <span className="text-xs font-semibold text-slate-600 dark:text-slate-300">{Object.keys(picked).length} selected</span>
+          <select className={`${INPUT} max-w-xs`} value={campaignId} onChange={(e) => setCampaignId(e.target.value)}>
+            <option value="">Choose campaign…</option>
+            {campaigns.map((x) => <option key={x.id} value={x.id}>{x.brand ? `${x.brand} · ${x.name}` : x.name}</option>)}
+          </select>
+          <button type="button" className={PRIMARY} disabled={adding || !campaignId || !Object.keys(picked).length} onClick={addToShortlist}>
+            {adding ? "Adding…" : "Add to shortlist"}
+          </button>
+          {campaignId && <a href={`/campaigns/${campaignId}`} className="text-xs font-semibold text-indigo-600 hover:underline dark:text-indigo-400">Open campaign</a>}
+        </div>
+      )}
+
       {err && <p className="rounded-lg bg-rose-50 px-3 py-2 text-xs text-rose-700 dark:bg-rose-950/40 dark:text-rose-300">Couldn&apos;t load creators: {err}</p>}
 
       <div className="overflow-x-auto rounded-2xl border border-slate-200/80 bg-white shadow-card dark:border-slate-800 dark:bg-slate-900">
         <table className="w-full text-sm">
           <thead className="border-b border-slate-200 text-left text-[11px] uppercase tracking-wide text-slate-500 dark:border-slate-800 dark:text-slate-400">
             <tr>
+              {canShortlist && <th className="w-10 px-4 py-3" />}
               <th className="px-4 py-3">Creator</th>
               <th className="px-4 py-3">Reach</th>
               <th className="px-4 py-3">Niche, language & city</th>
@@ -340,10 +387,20 @@ export default function AllCreatorsClient() {
             </tr>
           </thead>
           <tbody className="divide-y divide-slate-100 dark:divide-slate-800">
-            {loading && <tr><td colSpan={5} className="px-4 py-8 text-center text-xs text-slate-400">Loading…</td></tr>}
-            {!loading && !rows.length && <tr><td colSpan={5} className="px-4 py-8 text-center text-xs text-slate-400">No creators match these filters.</td></tr>}
+            {loading && <tr><td colSpan={canShortlist ? 6 : 5} className="px-4 py-8 text-center text-xs text-slate-400">Loading…</td></tr>}
+            {!loading && !rows.length && <tr><td colSpan={canShortlist ? 6 : 5} className="px-4 py-8 text-center text-xs text-slate-400">No creators match these filters.</td></tr>}
             {!loading && rows.map((c) => (
               <tr key={keyOf(c)} onClick={() => setOpen(handleOf(c) || String(c.id))} className="cursor-pointer hover:bg-slate-50 dark:hover:bg-slate-800/50">
+                {canShortlist && (
+                  <td className="px-4 py-3" onClick={(e) => e.stopPropagation()}>
+                    <input
+                      type="checkbox"
+                      aria-label={`Select @${handleOf(c)}`}
+                      checked={!!picked[keyOf(c)]}
+                      onChange={(e) => setPicked((p) => { const n = { ...p }; if (e.target.checked) n[keyOf(c)] = c; else delete n[keyOf(c)]; return n; })}
+                    />
+                  </td>
+                )}
                 <td className="px-4 py-3">
                   <p className="font-semibold text-slate-900 dark:text-white">{name(c)}</p>
                   <p className="text-xs text-indigo-600 dark:text-indigo-400">@{handleOf(c)}</p>

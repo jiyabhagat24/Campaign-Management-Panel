@@ -1,6 +1,7 @@
 import { redirect } from "next/navigation";
 import { currentUser } from "@/lib/auth";
-import { isClient } from "@/lib/rbac";
+import { prisma } from "@/lib/prisma";
+import { campaignVisibilityWhere, canOperateShortlist, hasCampaignOverride, isClient } from "@/lib/rbac";
 import AllCreatorsClient from "./all-creators-client";
 
 // TBM Creator Database. Data comes from the external Creator API through
@@ -10,9 +11,15 @@ export default async function AllCreatorsPage() {
   if (!user) redirect("/login");
   if (isClient(user.role)) redirect("/dashboard");
 
+  // Campaigns this user may shortlist into: same role rule as the campaign
+  // page's "Add Influencer" button, same visibility as the campaigns list.
+  const campaigns = canOperateShortlist(user.role) || hasCampaignOverride(user)
+    ? await prisma.campaign.findMany({ where: { ...campaignVisibilityWhere(user), status: { notIn: ["CANCELLED", "CLOSED"] } }, select: { id: true, name: true, brand: true }, orderBy: { createdAt: "desc" } })
+    : [];
+
   return (
     <div className="mx-auto max-w-7xl p-6 lg:p-8">
-      <AllCreatorsClient />
+      <AllCreatorsClient campaigns={campaigns} />
     </div>
   );
 }
