@@ -1086,6 +1086,35 @@ async function syncCreatorStaticProfileToCache(creator: {
   }
 }
 
+// Every creator shortlisted by hand also lands in the shared TBM creator
+// database (All Creators). POST / on the TBM API merges into an existing
+// record for the same handle instead of duplicating it, so re-adding a
+// creator that came from All Creators is harmless. Instagram profiles
+// only: that's what the TBM database keys on. Best-effort, never blocks
+// the shortlist save.
+async function pushCreatorToTbm(c: { name: string; profileUrl: string | null; location: string | null; category: string | null; language: string | null }, actorEmail: string) {
+  const base = process.env.TBM_CREATOR_API_URL;
+  const key = process.env.TBM_CREATOR_API_KEY;
+  const username = c.profileUrl ? extractInstagramUsername(c.profileUrl) : null;
+  if (!base || !key || !username) return;
+  try {
+    await fetch(`${base.replace(/\/$/, "")}/`, {
+      method: "POST",
+      headers: { "X-API-Key": key, "X-Source-App": "campaign_panel", "X-Actor-Email": actorEmail, "Content-Type": "application/json" },
+      body: JSON.stringify({
+        handle: `@${username}`,
+        fullName: c.name,
+        ...(c.location ? { city: c.location } : {}),
+        ...(c.category ? { category: c.category } : {}),
+        ...(c.language ? { languages: [c.language] } : {}),
+      }),
+      signal: AbortSignal.timeout(5000),
+    });
+  } catch {
+    // Best-effort, same as syncCreatorStaticProfileToCache.
+  }
+}
+
 export async function addCreator(campaignId: string, formData: FormData, force = false) {
   const user = await requireUser();
   if (!canAddToShortlist(user.role) && !hasCampaignOverride(user)) throw new Error("Not authorized to add creators to the shortlist.");
@@ -1266,6 +1295,7 @@ export async function addCreator(campaignId: string, formData: FormData, force =
   // dropdown by hand.
   await autoActivateCampaign(campaignId, user.id, user.name);
   await syncCreatorStaticProfileToCache(creator);
+  await pushCreatorToTbm({ name, profileUrl, location, category, language }, user.email);
 
   revalidatePath(`/campaigns/${campaignId}`);
   return creator;
