@@ -343,7 +343,7 @@ export default function AllCreatorsClient() {
             {loading && <tr><td colSpan={5} className="px-4 py-8 text-center text-xs text-slate-400">Loading…</td></tr>}
             {!loading && !rows.length && <tr><td colSpan={5} className="px-4 py-8 text-center text-xs text-slate-400">No creators match these filters.</td></tr>}
             {!loading && rows.map((c) => (
-              <tr key={keyOf(c)} onClick={() => setOpen(keyOf(c))} className="cursor-pointer hover:bg-slate-50 dark:hover:bg-slate-800/50">
+              <tr key={keyOf(c)} onClick={() => setOpen(handleOf(c) || String(c.id))} className="cursor-pointer hover:bg-slate-50 dark:hover:bg-slate-800/50">
                 <td className="px-4 py-3">
                   <p className="font-semibold text-slate-900 dark:text-white">{name(c)}</p>
                   <p className="text-xs text-indigo-600 dark:text-indigo-400">@{handleOf(c)}</p>
