@@ -232,12 +232,21 @@ function BatchImport({ onDone }: { onDone: (msg: string) => void }) {
   const [busy, setBusy] = useState(false);
   const [err, setErr] = useState("");
   const [progress, setProgress] = useState("");
-  const handles = Array.from(new Set(text.split(/[\n,]+/).map(toHandle).filter(Boolean)));
+  const lines = text.split(/[\n,]+/).map((l) => l.trim()).filter(Boolean);
+  // The creator database is keyed by Instagram handle, so links to any other
+  // site (YouTube etc.) can't be imported here; they're listed, not sent.
+  const notInstagram = lines.filter((l) => /^(https?:\/\/|www\.)/i.test(l) && !/instagram\.com\//i.test(l));
+  const handles = Array.from(new Set(lines.filter((l) => !notInstagram.includes(l)).map(toHandle).filter(Boolean)));
   return (
     <div className="space-y-3">
       <p className="text-xs text-slate-500">One @handle or Instagram URL per line. Sent in groups of 50; existing creators are merged, not duplicated.</p>
       <textarea className={`${INPUT} h-48 font-mono`} value={text} onChange={(e) => setText(e.target.value)} placeholder={"@creator_one\nhttps://www.instagram.com/creator_two/"} />
       {progress && <p className="text-xs text-slate-500">{progress}</p>}
+      {notInstagram.length > 0 && (
+        <p className="text-xs text-amber-700 dark:text-amber-400">
+          Only Instagram handles or links can be imported. Skipping {notInstagram.length} other link{notInstagram.length > 1 ? "s" : ""}: {notInstagram.slice(0, 3).join(", ")}{notInstagram.length > 3 ? "…" : ""}
+        </p>
+      )}
       {err && <p className="text-xs text-rose-600">{err}</p>}
       <button
         type="button"
@@ -278,7 +287,7 @@ function BatchImport({ onDone }: { onDone: (msg: string) => void }) {
               }
             }
             if (tally.failed && !tally.added && !tally.merged) {
-              setErr(`Nothing imported. ${firstError ? `Batch error: ${firstError}. ` : ""}${failedHandles.slice(0, 5).join(", ")}`);
+              setErr(`Nothing imported. ${firstError ? `Batch error: ${firstError}. ` : ""}${failedHandles.length ? failedHandles.slice(0, 5).join(", ") : "The creator database turned these handles down. Check they are real Instagram usernames."}`);
               return;
             }
             const parts = [`Added ${tally.added}`];
