@@ -674,7 +674,7 @@ export default function CreatorKanban({
                       isClientView={isClientView}
                       internalUsers={internalUsers}
                       activityLogs={activityLogs}
-                      canApproveCost={canApproveCommercialEdit(role) || superAdmin}
+                      canApproveCost={canApproveCommercialEdit(role) || superAdmin || aiLogin}
                       canSetCost={canSetCommercials(role) || superAdmin}
                       canSeeCost={canSeeCost}
                       role={role}

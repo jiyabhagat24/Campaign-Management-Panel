@@ -2660,7 +2660,8 @@ export async function requestFinalCostEdit(creatorId: string, newFinalQuotedCost
 
 export async function approveFinalCostEditRequest(creatorId: string) {
   const user = await requireUser();
-  if (!canApproveCommercialEdit(user.role) && !hasCampaignOverride(user)) throw new Error("Only Brand Solutions can approve a final cost change.");
+  // AI-team logins (e.g. Jiya) can also clear a pending final cost change.
+  if (!canApproveCommercialEdit(user.role) && !isAiLogin(user) && !hasCampaignOverride(user)) throw new Error("Only Brand Solutions or the AI team can approve a final cost change.");
   const creator = await prisma.creator.findUniqueOrThrow({ where: { id: creatorId } });
   const c = creator as any;
   if (c.pendingFinalCostEdit === null || c.pendingFinalCostEdit === undefined) throw new Error("There's no pending final cost request on this creator.");
@@ -2699,7 +2700,8 @@ export async function approveFinalCostEditRequest(creatorId: string) {
 
 export async function rejectFinalCostEditRequest(creatorId: string, note: string) {
   const user = await requireUser();
-  if (!canApproveCommercialEdit(user.role) && !hasCampaignOverride(user)) throw new Error("Only Brand Solutions can reject a final cost change.");
+  // AI-team logins (e.g. Jiya) can also clear a pending final cost change.
+  if (!canApproveCommercialEdit(user.role) && !isAiLogin(user) && !hasCampaignOverride(user)) throw new Error("Only Brand Solutions or the AI team can reject a final cost change.");
   const creator = await prisma.creator.findUniqueOrThrow({ where: { id: creatorId } });
   const c = creator as any;
   if (c.pendingFinalCostEdit === null || c.pendingFinalCostEdit === undefined) throw new Error("There's no pending final cost request on this creator.");
