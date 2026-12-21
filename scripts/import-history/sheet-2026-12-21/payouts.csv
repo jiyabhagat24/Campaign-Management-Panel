@@ -1,0 +1,99 @@
+Filled by IR TEAM. Same columns as the panel's Creator Payouts table (Finance). One row per onboarded creator.
+Campaign Code *,Username *,Deliverables (auto),Payout Amount *,Invoice Raised,Invoice Received,Payment Status *,Advance,Remark
+Must match a code on the New Campaign tab,Creator's username exactly as on the Shortlist tab,Don't type here. Copied from Shortlist for this creator,₹ payable to the creator,,,,"e.g. Rs 20,000 paid"
+SAMPLE-1,@techburner,"Reel , Yt Shorts","80,000",Yes,Yes,Paid
+C001,BornCreator,"Yt dedicated, 2 yt shorts","415,000",Yes,Yes,Paid
+C001,BornCreator,"Yt dedicated, 2 yt shorts","50,000",Yes,Yes,Paid
+C002,soniyasolosign,Collab Reel,"260,000",Yes,Yes,Paid
+C002,anmolsachar,Collab Reel,"260,000",Yes,Yes,Not started
+C004,Techie Feed Tamil,"Yt dedicated, yt shorts","30,000",Yes,Yes,Paid
+C004,LoudOliTech,"Yt dedicated, yt shorts","600,000",Yes,Yes,Paid
+C004,Budget Gadget Tamil ,"Yt dedicated, yt shorts","15,000",Yes,Yes,Paid
+C004,Tamil Today Tech,"Yt dedicated, yt shorts","90,000",Yes,Yes,Paid
+C004,Buying Facts,"Yt dedicated, yt shorts","350,000",Yes,Yes,Paid
+C005,natashaagandhi,Collab Reel,"390,000",Yes,Yes,Paid
+C008,TechTherapy7,"Yt dedicated, yt shorts","35,000",Yes,Yes,Not started
+C008,clearbuy1,"Yt dedicated, yt shorts","35,000",Yes,Yes,Not started
+C015,biggnerds,"Reel, yt shorts","250,000",Yes,Yes,Paid
+C015,arjunpandeyhere,Reel,"400,000",Yes,Yes,Paid
+C016,LoudOliTech,Yt dedicated,"250,000",Yes,Yes,Paid
+C016,tooharshdhaka,Yt Integrated,"310,000",Yes,Yes,Paid
+C017,BornCreator,"Yt dedicated, yt shorts","380,000",Yes,Yes,Paid
+C018,geekytamizha,Yt dedicated,"75,000",Yes,Yes,Not started
+C019,clearbuy1,Yt dedicated,"35,000",Yes,Yes,Paid
+C020,BornCreator,Yt shorts,"80,000",Yes,Yes,Paid
+C021,swe_subramani,Reel,"13,000",Yes,Yes,Paid
+C021,leemarose10,Reel,"25,000",Yes,Yes,Paid
+C022,srideviashok_official,"Collab Reel, Ytshorts","100,000",Yes,Yes,Not started
+C023,akankshatembe,Collab Reel,"22,000",Yes,Yes,Not started
+C023,akankshahahahaha_,Collab Reel,"40,000",Yes,Yes,Not started
+C001,AmanDhingraYT,"YT Dedicated , YT Shorts","140,000",Yes,Yes,Not started
+C001,GadgetGig,"YT Dedicated , YT Shorts","140,000",Yes,Yes,Paid
+C004,ADOPIX,"YT Dedicated , YT Shorts","90,000",Yes,Yes,Paid
+C004,computermobiletips,"YT Dedicated , YT Shorts","70,000",Yes,Yes,Paid
+C004,MalayalamTechOfficial,"YT Dedicated , YT Shorts","40,000",Yes,Yes,Paid
+C004,GadgetOneMalyalam,"YT Dedicated , YT Shorts","50,000",Yes,Yes,Paid
+C004,iamNoel,"YT Dedicated , YT Shorts","85,000",Yes,Yes,Paid
+C026,childbyheart11,Reel,"23,000",Yes,Yes,Paid
+C026,simrat_khetarpal,Reel,"11,000",Yes,Yes,Paid
+C016,JayarajGNath,,"100,000",Yes,Yes,Paid
+C003,iamNoel,"YT Dedicated , YT Shorts","70,000",Yes,Yes,Paid
+C003,ADOPIX,"YT Dedicated , YT Shorts","90,000",Yes,Yes,Paid
+C024,wloveshahaana,Reel,"18,000",Yes,Yes,Paid
+C024,sreya__rajesh,Reel,"13,000",Yes,Yes,Paid
+C024,adi._laa,Reel,"9,000",Yes,Yes,Paid
+C024,alfiya_eqbal,Reel,"31,000",Yes,Yes,Paid
+C024,rafna_rafeeq__,Reel,"40,000",Yes,Yes,Paid
+C025,ashitoshtalreja,Reel,"18,000",Yes,Yes,Paid
+C025,thenikhilgram6,Reel,"65,000",Yes,Yes,Paid
+C025,shharshharma,Reel,"15,000",Yes,Yes,Paid
+C006,theririjournal,Reel,"65,000",Yes,Yes,Paid
+C006,saloniigavde,Reel,"38,000",Yes,Yes,Paid
+C006,chartered.couple,Reel,"35,000",Yes,Yes,Paid
+C006,aswinonfinance,Reel,"70,000",Yes,Yes,Paid
+C006,ajmal.zakk,Reel,"48,000",Yes,Yes,Paid
+C006,aswinmadappally,Reel,"60,000",Yes,Yes,Paid
+C006,aswinonfinance,Reel,"70,000",Yes,Yes,Paid
+C019,TechYouRL,"YT Dedicated , YT Shorts , Reel","38,000",Yes,Yes,Paid
+C019,MrSanjoy,YT Dedicated ,"15,000",Yes,Yes,Paid
+C019,techyimran,YT Dedicated ,"30,000",Yes,Yes,Paid
+C019,vpadvices,YT Dedicated ,"10,000",Yes,Yes,Paid
+C023,abhinav_thul,Reel,"24,000",Yes,Yes,Paid
+C016,tooharshdhaka,Yt Integrated,"310,000",Yes,Yes,Paid
+C004,AmanDhingraYT,"YT Dedicated , YT Shorts","90,000",Yes,Yes,Paid
+C004,GadgetGig,"YT Dedicated , YT Shorts","90,000",Yes,Yes,Paid
+C005,Urban Rasoi,"YT Integrated , YT Shorts","80,000",Yes,Yes,Paid
+C003,Urban Rasoi,"YT Dedicated , YT Shorts","80,000",Yes,Yes,Paid
+C008,SumitYPF,"YT Dedicated , YT Shorts","25,000",Yes,Yes,Not started
+C019,Invention Destroy,YT Dedicated ,"230,000",Yes,Yes,Paid
+C001,Solar Claps,"YT Dedicated , YT Shorts","100,000",Yes,Yes,Paid
+C001,Breakless Unboxing,"YT Dedicated , YT Shorts","90,000",Yes,Yes,Paid
+C001,Ansh Nakwal,"YT Dedicated , YT Shorts",215000,Yes,Yes,Paid
+C011,Khyati Khetia,Ugc,"50,000",Yes,Yes,Paid
+C023,akankshatembe,Collab Reel,"22,000",Yes,Yes,Not started
+C018,Techoob,YT Dedicated ,"220,000",Yes,Yes,Advance paid
+C021,@varshaminnu_08,Reel ,"7,000",Yes,Yes,Paid
+C021,@vamshika_aa,Reel ,"4,500",Yes,Yes,Paid
+C021,@deekshakodiganti,Reel ,"20,000",Yes,Yes,Paid
+C026,@ siriyo06,Reel ,"20,000",Yes,Yes,Paid
+C016,ashtrixx,YT Dedicated ,"150,000",Yes,Yes,Paid
+C004,Telugu TechWorld,"YT Dedicated , YT Shorts","240,000",Yes,Yes,Paid
+C004,TeluguTech Tuts,"YT Dedicated , YT Shorts","90,000",Yes,Yes,Paid
+C004,ezighar,"YT Dedicated , YT Shorts","140,000",Yes,Yes,Paid
+C004,VaasuTechVlogs,"YT Dedicated , YT Shorts","230,000",Yes,Yes,Paid
+C004,TharunTeluguTech,"YT Dedicated , YT Shorts","115,000",Yes,Yes,Paid
+C017,Naatu Tech ,"YT Dedicated , YT Shorts","260,000",Yes,Yes,Paid
+C017,Satya Tech Telugu,YT Dedicated ,"9,000",Yes,Yes,Paid
+C017,Tech 24 ,YT Dedicated ,"20,000",Yes,Yes,Paid
+C001,TechRJ,"YT Dedicated , 2YT Shorts , 2Reel","260,000",Yes,Yes,Paid
+C019,TeluguTech Tuts,YT Dedicated ,"125,000",Yes,Yes,Paid
+C007,kaccha.limboo,Reel ,"95,000",Yes,Yes,Paid
+C019,itlumilikhita,"YT Dedicated , YT Shorts","15,000",Yes,Yes,Paid
+C020,swaysserenespace,YT Shorts,,Yes,Yes,Paid
+C020,TeluguTech Tuts,YT Shorts,,Yes,Yes,Paid
+C020, Tech Report Telugu ,YT Shorts,,Yes,Yes,Paid
+C014,Akhildstech," YT Dedicated , YT Shorts",,Yes,Yes,Paid
+C013,aswinonfinance,Reel,"70,000",Yes,Yes,Not started
+C013,prettymuchbusiness,Reel,"75,000",Yes,Yes,Not started
+C006,aryanxpansion,Reel,,Yes,Yes,Paid
+C005,rajputprashant,YT Dedicated/YT Shorts

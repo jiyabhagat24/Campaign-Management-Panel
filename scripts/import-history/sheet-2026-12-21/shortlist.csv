@@ -1,0 +1,325 @@
+F
+Campaign Code *,Username *,Socials *,Deliverables *,Rights of Usage,Audience Size,Median Views,Median ER%,Insights,Language,Location,Category,Phone,Email,Internal Cost,POC,Quoted Cost,Publish,Client's Intent,Client's Counter Cost,Client's Remark,Final Quoted Cost,Client's Final Intent,Onboarding rows (auto)
+Must match a code on the New Campaign tab,@handle,Instagram or YouTube profile link,"The only cell that takes several values: Reel, Collab Reel, YT Dedicated, YT Integrated, YT Conceptual, YT Shorts, comma separated. Each one becomes its own row on Onboarding","Days of usage, blank if none","Optional, panel can auto-fill","Optional, panel can auto-fill",e.g. 4.2,"Screenshot links, comma separated",,,,,,What TBM pays the creator (₹),TBM person handling this creator (panel login email),Price quoted to client (₹),Was it shown to the client?,,₹,,Final agreed price (₹),Onboard = creator moves to Onboarding,"Don't type here. For onboarded creators, checks that Onboarding has one row for each deliverable listed in this row's Deliverables"
+SAMPLE-1,@techburner,https://instagram.com/techburner,"Reel , Yt Shorts",30,"1,200,000","450,000",4.2,,Hindi,Delhi,Tech,,,"80,000",priya@theboredmonkey.in,"100,000",Yes,Negotiating,"90,000",,"95,000",Onboard,⚠ 0 of 2 rows on Onboarding
+C001,AmanDhingraYT,https://www.youtube.com/@AmanDhingraYT/videos,"YT Dedicated , YT Shorts",0,,,,,Hindi,Delhi,Tech,,amandhingraYT@gamil.com,"140,000",bini.aji@theboredmonkey.in,"160,000",Yes,Onboard,,,"160,000",Onboard,⚠ 3 of 2 rows on Onboarding
+C001,GadgetGig,https://www.youtube.com/@GadgetGig,"YT Dedicated , YT Shorts",0,,,,,Hindi,Delhi,Tech,,,"140,000",bini.aji@theboredmonkey.in,"160,000",Yes,Onboard,,,"160,000",Onboard,⚠ 3 of 2 rows on Onboarding
+C004,ADOPIX,https://www.youtube.com/c/adopix/featured,"YT Dedicated , YT Shorts",0,,,,,Malayalam,Kerala,Tech,,,"90,000",bini.aji@theboredmonkey.in,"225,000",Yes,Onboard,,,"225,000",Onboard,✓ 2 rows
+C004,computermobiletips,https://www.youtube.com/@computermobiletips,"YT Dedicated , YT Shorts",0,,,,,Malayalam,Kerala,Tech,,,"70,000",bini.aji@theboredmonkey.in,"125,000",Yes,Onboard,,,"125,000",Onboard,✓ 2 rows
+C004,MalayalamTechOfficial,https://www.youtube.com/@MalayalamTechOfficial/videos,"YT Dedicated , YT Shorts",0,,,,,Malayalam,Kerala,Tech,,,"40,000",bini.aji@theboredmonkey.in,"55,000",Yes,Onboard,,,"55,000",Onboard,✓ 2 rows
+C004,GadgetOneMalyalam,https://www.youtube.com/@GADGETSONEMALAYALAMTECHTIPS,"YT Dedicated , YT Shorts",0,,,,,Malayalam,Kerala,Tech,,,"50,000",bini.aji@theboredmonkey.in,"85,000",Yes,Onboard,,,"85,000",Onboard,✓ 2 rows
+C004,iamNoel,https://www.youtube.com/@iamNoelshorts/shorts,"YT Dedicated , YT Shorts",0,,,,,Malayalam,Kerala,Tech,,,"85,000",bini.aji@theboredmonkey.in,"95,000",Yes,Onboard,,,"95,000",Onboard,✓ 2 rows
+C026,childbyheart11,https://www.instagram.com/childbyheart11/reels/,Reel,0,,,,,Hindi,NA,Home Recipe,,,"23,000",bini.aji@theboredmonkey.in,"50,000",Yes,Onboard,,,"50,000",Onboard,✓ 1 rows
+C026,simrat_khetarpal,https://www.instagram.com/simrat_khetarpal?igsh=Nms0NmxtbjIzMWdu,Reel,0,,,,,Hindi,Punjab,Lifestyle,,,"11,000",bini.aji@theboredmonkey.in,"15,000",Yes,Onboard,,,"15,000",Onboard,✓ 1 rows
+C017,JayarajGNath,https://youtube.com/c/JayarajGNath,YT Dedicated ,0,,,,,Malayalam,Kerala,Tech,,,"100,000",bini.aji@theboredmonkey.in,"100,000",Yes,Onboard,,,"100,000",Onboard,✓ 1 rows
+C003,iamNoel,https://www.youtube.com/@iamNoelshorts/shorts,"YT Dedicated , YT Shorts",0,,,,,Malayalam,Kerala,Tech,,,"70,000",bini.aji@theboredmonkey.in,"85,000",Yes,Onboard,,,"85,000",Onboard,✓ 2 rows
+C003,ADOPIX,https://www.youtube.com/c/adopix/featured,"YT Dedicated , YT Shorts",0,,,,,Malayalam,Kerala,Tech,,,"90,000",bini.aji@theboredmonkey.in,"110,000",Yes,Onboard,,,"110,000",Onboard,✓ 2 rows
+C024,wloveshahaana,https://www.instagram.com/wloveshahaana,Reel,30,,,,,Malayalam,Kerala,Skincare,,,"18,000",bini.aji@theboredmonkey.com,"25,000",Yes,Onboard,,,"25,000",Onboard,✓ 1 rows
+C024,sreya__rajesh,https://www.instagram.com/sreya__rajesh,Reel,30,,,,,Malayalam,Kerala,Skincare,,,"13,000",bini.aji@theboredmonkey.com,"20,000",Yes,Onboard,,,"20,000",Onboard,✓ 1 rows
+C024,adi._laa,https://www.instagram.com/adi._laa,Reel,30,,,,,Malayalam,Kerala,Skincare,,,"9,000",bini.aji@theboredmonkey.com,"15,000",Yes,Onboard,,,"15,000",Onboard,✓ 1 rows
+C024,alfiya_eqbal,https://www.instagram.com/alfiya_eqbal/,Reel,30,,,,,Malayalam,Kerala,Skincare,,,"31,000",bini.aji@theboredmonkey.com,"40,000",Yes,Onboard,,,"40,000",Onboard,✓ 1 rows
+C024,rafna_rafeeq__,https://www.instagram.com/rafna_rafeeq__,Reel,30,,,,,Malayalam,Kerala,Skincare,,,"40,000",bini.aji@theboredmonkey.com,"47,000",Yes,Onboard,,,"47,000",Onboard,✓ 1 rows
+C025,ashitoshtalreja,https://www.instagram.com/ashitoshtalreja?utm_source=ig_web_button_share_sheet&igsi=ZDNlZDc0MzIxNw==,Reel,0,,,,,Hindi,Mumbai,Comic,,,"18,000",bini.aji@theboredmonkey.com,"25,000",Yes,Onboard,,,"25,000",Onboard,✓ 1 rows
+C025,thenikhilgram6,https://www.instagram.com/thenikhilgram6?stkn=bDNoOTRoMjRpa2V5,Reel,0,,,,,Hindi,Mumbai,Comic,,,"65,000",bini.aji@theboredmonkey.com,"80,000",Yes,Onboard,,,"80,000",Onboard,✓ 1 rows
+C025,shharshharma,https://www.instagram.com/shharshharma/,Reel,0,,,,,Hindi,Mumbai,Comic,,,"15,000",bini.aji@theboredmonkey.com,"27,000",Yes,Onboard,,,"27,000",Onboard,✓ 1 rows
+C001,BornCreator,https://www.youtube.com/@BornCreator,"Yt dedicated, 2 yt shorts",0,,,,,Hindi,Delhi,Tech,870 008 5481,borncreator@hotmail.com,"415,000",priyanka.naidu@theboredmonkey.com,"430,000",Yes,Onboard,,,"430,000",Onboard,⚠ 3 of 2 rows on Onboarding
+C001,Crazyy Unboxing,https://www.youtube.com/c/SolarClap/videos,"Yt dedicate, 2 yt shorts",,,,,,Hindi,Uttar Pradesh,Tech,92897 92242,crazyunboxing.work@gmail.com,"50,000",priyanka.naidu@theboredmonkey.com,"65,000",Yes,Onboard,,,"65,000",Onboard,⚠ 3 of 2 rows on Onboarding
+C002,anmolsachar,https://www.instagram.com/anmolsachar/,Collab Reel,31,,,,,Hindi,,Comic,86970 55090,shreyaa.agarwal@pocketaces.in,"260,000",priyanka.naidu@theboredmonkey.com,"280,000",Yes,Onboard,,,"280,000",Onboard,✓ 1 rows
+C002,soniyasolosign,https://www.instagram.com/soniyasolosign/reels/?hl=en,Collab Reel,31,,,,,Tamil,Chennai,Comic,97911 83303,soniya@rumorr.co,"260,000",priyanka.naidu@theboredmonkey.com,"280,000",Yes,Onboard,,,"280,000",Onboard,✓ 1 rows
+C004,LoudOliTech,https://www.youtube.com/@LoudOliTech/videos,"Yt dedicated, yt shorts",,,,,,Tamil,Chennai,Tech,93196 85131,"	
+nikhita@museww.com","600,000",priyanka.naidu@theboredmonkey.com,"770,000",Yes,Onboard,,,"770,000",Onboard,⚠ 0 of 2 rows on Onboarding
+C004,Budget Gadget Tamil ,https://www.youtube.com/@BudgetGadgetTamil/videos,"Yt dedicated, yt shorts",,,,,,Tamil,Chennai,Tech,8072 652 704,budgetgadgettamil@gmail.com ,"15,000",priyanka.naidu@theboredmonkey.com,"45,000",Yes,Onboard,,,"45,000",Onboard,⚠ 0 of 2 rows on Onboarding
+C004,Techie Feed Tamil,https://www.youtube.com/c/TechieFeedTamil,"Yt dedicated, yt shorts",,,,,,Tamil,Chennai,Tech, 98435 30829,Techiefeedchannel@gmail.com,"30,000",priyanka.naidu@theboredmonkey.com,"60,000",Yes,Onboard,,,"60,000",Onboard,⚠ 0 of 2 rows on Onboarding
+C004,Buying Facts,https://www.youtube.com/@buyingfacts/featured,"Yt dedicated, yt shorts",,,,,,Tamil,Chennai,Tech,98404 08344,query.ef@gmail.com,"350,000",priyanka.naidu@theboredmonkey.com,"410,000",Yes,Onboard,,,"410,000",Onboard,✓ 2 rows
+C004,Tamil Today Tech,https://www.youtube.com/c/TamilTodayTech/featured,"Yt dedicated, yt shorts",,,,,,Tamil,Chennai,Tech,72002 37200,contact@tamiltodaytech.com,"90,000",priyanka.naidu@theboredmonkey.com,"150,000",Yes,Onboard,,,"150,000",Onboard,⚠ 0 of 2 rows on Onboarding
+C005,natashaagandhi,https://www.instagram.com/natashaagandhi/,Collab Reel,31,,,,,Hindi,Mumbai,Chef, 98332 14899,"	
+Rashmi@btgworks.in","390,000",priyanka.naidu@theboredmonkey.com,"400,000",Yes,Onboard,,,"400,000",Onboard,✓ 1 rows
+C008,TechTherapy7,https://www.youtube.com/@TechTherapy7/videos,"Yt dedicated, yt shorts",,,,,,Hindi,,Tech,92122 59286,business.techtherapy7@gmail.com,"35,000",priyanka.naidu@theboredmonkey.com,"55,000",Yes,Onboard,,,"55,000",Onboard,✓ 2 rows
+C008,clearbuy1,https://www.youtube.com/@clearbuy1,"Yt dedicated, yt shorts",,,,,,English,,Tech, 76709 75025,clearbuy26@gmail.com,"35,000",priyanka.naidu@theboredmonkey.com,"45,000",Yes,Onboard,,,"45,000",Onboard,✓ 2 rows
+C015,biggnerds,https://www.youtube.com/@biggnerds/videos,"Reel, yt shorts",31,,,,,Hindi,Mumbai,Comic,70127 08859,"	
+rakshita.gowda@pocketaces.in","250,000",priyanka.naidu@theboredmonkey.com,"260,000",Yes,Onboard,,,"260,000",Onboard,✓ 2 rows
+C015,arjunpandeyhere,https://www.instagram.com/arjunpandeyhere/reels/,Reel,31,,,,,Hindi,Mumbai,Comic,70127 08859,"	
+rakshita.gowda@pocketaces.in","400,000",priyanka.naidu@theboredmonkey.com,"490,000",Yes,Onboard,,,"490,000",Onboard,✓ 1 rows
+C006,theririjournal,https://www.instagram.com/theririjournal/,Reel,0,,,,,Hindi,NA,Finance,,,"65,000",bini.aji@theboredmonkey.com,"73,000",Yes,Onboard,,,"73,000",Onboard,✓ 1 rows
+C006,saloniigavde,https://www.instagram.com/saloniigavde/reels/,Reel,0,,,,,Hindi,NA,Finance,,,"38,000",bini.aji@theboredmonkey.com,"45,000",Yes,Onboard,,,"45,000",Onboard,✓ 1 rows
+C006,chartered.couple,https://www.instagram.com/chartered.couple?igsh=ejQwbXRhZnk4cDZx,Reel,0,,,,,Hindi,NA,Finance,,,"35,000",bini.aji@theboredmonkey.com,"43,000",Yes,Onboard,,,"43,000",Onboard,✓ 1 rows
+C006,aswinonfinance,https://www.instagram.com/aswinonfinance?igsi=eGlieXR4M2JqNW9r,Reel,0,,,,,Malayalam,Kerala,Finance,,,"70,000",bini.aji@theboredmonkey.com,"75,000",Yes,Onboard,,,"75,000",Onboard,⚠ 2 of 1 rows on Onboarding
+C006,ajmal.zakk,https://www.instagram.com/ajmal.zakk?igsi=ZWxsZG01bmRiZnlo,Reel,0,,,,,Malayalam,Kerala,Finance,,,"48,000",bini.aji@theboredmonkey.com,"55,000",Yes,Onboard,,,"55,000",Onboard,✓ 1 rows
+C006,aswinmadappally,https://www.instagram.com/aswinmadappally?igsi=ZjVkMmp1ZWZ5NmZ0,Reel,0,,,,,Malayalam,Kerala,Finance,,,"60,000",bini.aji@theboredmonkey.com,"73,000",Yes,Onboard,,,"73,000",Onboard,✓ 1 rows
+C006,aswinonfinance,https://www.instagram.com/aswinonfinance?igsi=eGlieXR4M2JqNW9rr,Reel,0,,,,,Malayalam,Kerala,Finance,,,"70,000",bini.aji@theboredmonkey.com,"75,000",Yes,Onboard,,,"75,000",Onboard,⚠ 2 of 1 rows on Onboarding
+C025,ayyy_aadi,https://www.instagram.com/ayyy_aadi/,Non collab reel,0,,,,,Hindi,Mumbai,Comic, 88791 52863‬,,"5,000",Samiksha,"22,000",Yes,Onboard,,,"22,000",Onboard,✓ 1 rows
+C025,realsandeepshetty,https://www.instagram.com/realsandeepshetty/,Non collab reel,0,,,,,Hindi,Mumbai,Comic,8828031506,,"35,000",Samiksha,"35,000",Yes,Onboard,,,"35,000",Onboard,✓ 1 rows
+C025,upasana_ahah,https://www.instagram.com/upasana_ahah/,Non collab reel,0,,,,,Hindi,Mumbai,Comic, 79776 32600‬,,"18,000",Samiksha,"25,000",Yes,Onboard,,,"25,000",Onboard,✓ 1 rows
+C025,risshhh.explores,https://www.instagram.com/risshhh.explores?igsh=aTBwdXBzYjJub3Bj,Non collab reel,0,,,,,Hindi,Mumbai,Alchol info,9867611780,,"8,000",Samiksha,"10,000",Yes,Onboard,,,"10,000",Onboard,✓ 1 rows
+C025,guneetsharmavlogs,https://www.instagram.com/guneetsharmavlogs?igsh=OTRjOG85bXBkZzBz,Non collab reel,0,,,,,Hindi,Mumbai,Lifestyle,‪77158 90977‬,,"25,000",Aalya,"35,000",Yes,Onboard,,,"35,000",Onboard,✓ 1 rows
+C025,swativatssa,https://www.instagram.com/swativatssa?igsh=ZG93b2JudXg0Y3M5,Non collab reel,0,,,,,Hindi,Mumbai,Lifestyle,98289 12942,,"85,000",Aalya,"95,000",Yes,Onboard,,,"95,000",Onboard,✓ 1 rows
+C025,vivekvbup,https://www.instagram.com/vivekvbup/?utm_source=ig_web_button_share_sheet,Non collab reel,0,,,,,Hindi,Mumbai,Comic, 74980 58834,,"12,000",meenakshi.nair@theboredmonkey.com,"15,000",Yes,Onboard,,,"15,000",Onboard,✓ 1 rows
+C025,karangupta,https://www.instagram.com/karanguptaofficial,Non collab reel,0,,,,,Hindi,Mumbai,Comic,70384 84102,,"30,000",meenakshi.nair@theboredmonkey.com,"50,000",Yes,Onboard,,,"50,000",Onboard,✓ 1 rows
+C025,liquid_logic,https://www.instagram.com/liquid_logic?igsi=MW81djA3OWJza3owYw==,Non collab reel,0,,,,,Hindi,Mumbai,Mixer,‪96199 55650‬,,"4,000",meenakshi.nair@theboredmonkey.com,"10,000",Yes,Onboard,,,"10,000",Onboard,✓ 1 rows
+C026,paik_didi_,https://www.instagram.com/paik_didi_?igsh=cmRoenp6NW84NWww,Collab Reel,0,,,,,Bengali,Kolkata ,Comic,6291 752 057,,"27,000",Samiksha,"40,000",Yes,Onboard,,,"40,000",Onboard,✓ 1 rows
+C026,bhaukal_macha_do,https://www.instagram.com/bhaukal_macha_do/,Collab Reel,0,,,,,Hindi,Bihar,Comic,79090 79799,,"17,000",Samiksha,"25,000",Yes,Onboard,,,"25,000",Onboard,✓ 1 rows
+C026,amisharajput_official,https://www.instagram.com/amisharajput_official,Collab Reel,0,,,,,Hindi,Delhi,Comic,6397555140,,"8,000",meenakshi.nair@theboredmonkey.com,"15,000",Yes,Onboard,,,"15,000",Onboard,✓ 1 rows
+C026,mahekk_kukrejaa,https://www.instagram.com/mahekk_kukrejaa?igsh=Mm13NmNlcjRpOTM2,Collab Reel,0,,,,,Hindi,Mumbai,Comic,9769156763,,"7,000",meenakshi.nair@theboredmonkey.com,"15,000",Yes,Onboard,,,"15,000",Onboard,✓ 1 rows
+C024,miit_shah,https://www.instagram.com/miit_shah?igsh=MTM0YTRqMmp3OTNqZw==,Non collab reel,30,,,,,Hindi,Mumbai,Comic,9834244341,,"16,800",meenakshi.nair@theboredmonkey.com,"30,000",Yes,Onboard,,,"30,000",Onboard,✓ 1 rows
+C024,simrat_khetarpal,https://www.instagram.com/simrat_khetarpal?igsh=Nms0NmxtbjIzMWdu,Non collab reel,30,,,,,Hindi,Punjab,Comic,7986976781,,"13,500",meenakshi.nair@theboredmonkey.com,"35,000",Yes,Onboard,,,"35,000",Onboard,✓ 1 rows
+C024,amisharajput_official,https://www.instagram.com/amisharajput_official,Non collab reel,30,,,,,Hindi,Delhi,Comic,6397555140,,"13,000",meenakshi.nair@theboredmonkey.com,"14,000",Yes,Onboard,,,"14,000",Onboard,✓ 1 rows
+C024,filmyhardik,https://www.instagram.com/filmyhardik?igsh=dndwNDN6MDZicHd1,Non collab reel,30,,,,,Hindi,Surat,Comic,9266791861,,"35,000",meenakshi.nair@theboredmonkey.com,"40,000",Yes,Onboard,,,"40,000",Onboard,✓ 1 rows
+C019,TechYouRL,https://www.youtube.com/@TechYouRL/shorts,"YT Dedicated , YT Shorts , Reel",0,,,,,Hindi,NA,Tech,,,"38,000",bini.aji@theboredmonkey.in,"40,000",Yes,Onboard,,,"40,000",Onboard,✓ 3 rows
+C019,MrSanjoy,https://www.youtube.com/@MrSanjoy/videos,YT Dedicated ,0,,,,,Hindi,NA,Tech,,,"15,000",bini.aji@theboredmonkey.in,"20,000",Yes,Onboard,,,"20,000",Onboard,✓ 1 rows
+C019,techyimran,https://www.youtube.com/@techyimran,YT Dedicated ,0,,,,,Hindi,NA,Tech,,,"30,000",bini.aji@theboredmonkey.in,"32,000",Yes,Onboard,,,"32,000",Onboard,✓ 1 rows
+C019,vpadvices,https://www.youtube.com/@vpadvices/videos,YT Dedicated ,0,,,,,Hindi,NA,Tech,,,"10,000",bini.aji@theboredmonkey.in,,Yes,Onboard,,,"15,000",Onboard,✓ 1 rows
+C023,abhinav_thul,https://www.instagram.com/abhinav_thul?xtok=N29hc2Z5Y3Jibjlw,Reel,0,,,,,Hindi,NA,Comic,,,"24,000",bini.aji@theboredmonkey.in,,Yes,Onboard,,,"32,000",Onboard,✓ 1 rows
+C018,Techoob,https://www.youtube.com/@Techoob/featured,YT Dedicated ,0,,,,,Hindi,Delhi,Tech,,,"220,000",bini.aji@theboredmonkey.in,,Yes,Onboard,,,"270,000",Onboard,✓ 1 rows
+C021, dr._nisarga_ms_gowda, https://www.instagram.com/dr._nisarga_ms_gowda/reels/, Reel ,,,,,,English,Banglore,Lifestyle,,,"6,000",abhishek.malghe@theboredmonkey.com,"9,000",Yes,Onboard,"9,000",,"9,000",Onboard,✓ 1 rows
+C021, sinchna,https://www.instagram.com/reel/DcQGNZEJq25/?igsi=MXAwcW9weDFnbnc0Mg==, Reel ,0,,,,,English,Banglore,Lifestyle,,,"14,000",abhishek.malghe@theboredmonkey.com
+C023,shivani_divkar, https://www.instagram.com/shivani_divkar/reels/, Collab Reel,60,,,,, Hindi, Goa, Lifestyle/ Mom,,,"30,000",bini.aji@theboredmonkey.in,"30,000",Yes,Onboard,,,"30,000",Onboard,✓ 1 rows
+
+
+
+
+
+
+
+,,,,,,,,,,,,,,0,pavani.dantala@theboredmonkey.com
+,,,,,,,,,,,,,,0,pavani.dantala@theboredmonkey.com
+,,,,,,,,,,,,,,0,pavani.dantala@theboredmonkey.com
+,,,,,,,,,,,,,,0,pavani.dantala@theboredmonkey.com
+,,,,,,,,,,,,,,0,pavani.dantala@theboredmonkey.com
+
+C004,AmanDhingraYT,https://www.youtube.com/@AmanDhingraYT/videos,"YT Dedicated , YT Shorts",0,,,,,Hindi,Delhi,Tech,,,"90,000",Vrushti Upadhyay,"135,000",Yes,Onboard,,,"135,000",Onboard,✓ 2 rows
+C004,GadgetGig,https://www.youtube.com/@GadgetGig,"YT Dedicated , YT Shorts",0,,,,,Hindi,Delhi,Tech,,,"90,000",Vrushti Upadhyay,"160,000",Yes,Onboard,,,"160,000",Onboard,✓ 2 rows
+C005,Urban Rasoi,https://www.youtube.com/@UrbanRasoi/featured,"YT Integrated , YT Shorts",31,,,,,Hindi,Mumbai,Product Review,,,"80,000",Vrushti Upadhyay,"80,000",Yes,Onboard,,,"80,000",Onboard,✓ 2 rows
+C003,Urban Rasoi,https://www.youtube.com/@UrbanRasoi/featured,"YT Dedicated , YT Shorts",0,,,,,Hindi,Mumbai,Product Review,,,"80,000",Vrushti Upadhyay,"90,000",Yes,Onboard,,,"90,000",Onboard,✓ 2 rows
+C008,SumitYPF,https://www.youtube.com/@SumitYPF/videos,"YT Dedicated , YT Shorts",0,,,,,Hindi,,Tech,,,"25,000",Vrushti Upadhyay,"35,000",Yes,Onboard,,,"35,000",Onboard,✓ 2 rows
+C019,Invention Destroy,https://www.youtube.com/@InventionDestroy,YT Dedicated ,0,,,,,Hindi,,Tech,,,"230,000",Vrushti Upadhyay,"230,000",Yes,Onboard,,,"250,000",Onboard,✓ 1 rows
+C001,Solar Claps,https://www.youtube.com/c/SolarClap/videos,"YT Dedicated , YT Shorts",0,,,,,Hindi,,Tech,,,"100,000",Vrushti Upadhyay,"120,000",Yes,Onboard,,,"120,000",Onboard,⚠ 3 of 2 rows on Onboarding
+C001,Breakless Unboxing,https://www.youtube.com/@BreaklessUnboxing,"YT Dedicated , YT Shorts",0,,,,,Hindi,,Tech,,,"90,000",Vrushti Upadhyay,"110,000",Yes,Onboard,,,"110,000",Onboard,⚠ 3 of 2 rows on Onboarding
+C001,Ansh Nakwal,https://www.youtube.com/c/NashNakwal/featured,"YT Dedicated , YT Shorts",0,,,,,Hindi,,Tech,,,"215,000",Vrushti Upadhyay,"220,000",Yes,Onboard,,,"220,000",Onboard,⚠ 3 of 2 rows on Onboarding
+C011,Khyati Khetia,https://www.instagram.com/kokocolaaa/reels/?hl=en,Ugc,0,,,,,English,Mumbai,Lifestyle,,,"50,000",Vrushti Upadhyay,"55,000",Yes,Onboard,,,"80,000",Onboard,✓ 1 rows
+C021,@varshaminnu_08,https://www.instagram.com/varshaminnu_08/,Reel ,0,,,,,Telugu,Hyderabad,Lifestyle,,,"7,000",pavani.dantala@theboredmonkey.com,"9,000",Yes,Onboard,"9,000",,"9,000",Onboard,✓ 1 rows
+C021,@vamshika_aa,https://www.instagram.com/vamshika_aa/,Reel ,0,,,,,Telugu,Hyderabad,Lifestyle,,,"4,500",pavani.dantala@theboredmonkey.com,"7,000",Yes,Onboard,"7,000",,"7,000",Onboard,✓ 1 rows
+C021,@deekshakodiganti,https://www.instagram.com/deekshakodiganti/?hl=en,Reel ,0,,,,,Telugu,Hyderabad,Lifestyle,,,"20,000",pavani.dantala@theboredmonkey.com,"26,000",Yes,Onboard,"26,000",,"26,000",Onboard,✓ 1 rows
+C026,@ siriyo06,https://www.instagram.com/siriyo06?igsh=OWhhdTlycDBodnFk,Reel ,0,,,,,Telugu,Hyderabad,Lifestyle/Vlogger,,,"20,000",pavani.dantala@theboredmonkey.com,"27,000",Yes,Onboard,"27,000",,"27,000",Onboard,✓ 1 rows
+C016,ashtrixx,https://youtube.com/@ashtrixx?si=rjTCzl6vpjXno8xV,YT Dedicated ,0,,,,,Telugu,Hyderabad,Lifestyle,,,"150,000",pavani.dantala@theboredmonkey.com,"190,000",Yes,Onboard,"190,000",,"190,000",Onboard,⚠ 0 of 1 rows on Onboarding
+C004,Telugu TechWorld,https://www.youtube.com/@Telugutechworld/videos,"YT Dedicated , YT Shorts",0,,,,,Telugu,Kurnool,Tech,,,"240,000",pavani.dantala@theboredmonkey.com,"220,000",Yes,Onboard,"220,000",,"220,000",Onboard,✓ 2 rows
+C004,TeluguTech Tuts,https://www.youtube.com/c/hafiztime/videos,"YT Dedicated , YT Shorts",0,,,,,Telugu,,Tech,,,"90,000",pavani.dantala@theboredmonkey.com,"235,000",Yes,Onboard,"235,000",,"235,000",Onboard,✓ 2 rows
+C004,ezighar,https://www.youtube.com/@ezighar/videos,"YT Dedicated , YT Shorts",0,,,,,Telugu,,Tech,,,"140,000",pavani.dantala@theboredmonkey.com,"180,000",Yes,Onboard,"180,000",,"180,000",Onboard,✓ 2 rows
+C004,VaasuTechVlogs,https://www.youtube.com/c/VaasuTechVlogs/featured,"YT Dedicated , YT Shorts",0,,,,,Telugu,,Tech,,,"230,000",pavani.dantala@theboredmonkey.com,"388,000",Yes,Onboard,"388,000",,"388,000",Onboard,✓ 2 rows
+C004,TharunTeluguTech,https://www.youtube.com/@TharunTeluguTech,"YT Dedicated , YT Shorts",0,,,,,Telugu,,Tech,,,"115,000",pavani.dantala@theboredmonkey.com,"170,000",Yes,Onboard,"170,000",,"170,000",Onboard,✓ 2 rows
+C017,Naatu Tech ,https://www.youtube.com/@naatutechofficial/videos,"YT Dedicated , YT Shorts",0,,,,,Telugu,,Tech,,,"260,000",pavani.dantala@theboredmonkey.com,"320,000",Yes,Onboard,"320,000",,"320,000",Onboard,✓ 2 rows
+C017,Satya Tech Telugu,https://www.youtube.com/@satyatechtelugu/videos,YT Dedicated ,0,,,,,Telugu,,Tech,,,"9,000",pavani.dantala@theboredmonkey.com,"10,000",Yes,Onboard,"10,000",,"10,000",Onboard,✓ 1 rows
+C017,Tech 24 ,https://www.youtube.com/c/TechknowledgeTelugu/featured,YT Dedicated ,0,,,,,Telugu,,Tech,,,"20,000",pavani.dantala@theboredmonkey.com,"22,000",Yes,Onboard,"22,000",,"22,000",Onboard,✓ 1 rows
+C001,TechRJ,https://www.youtube.com/@TechRJ/videos-,"YT Dedicated , 2YT Shorts , 2Reel",0,,,,,Hindi,,Tech,,,"260,000",pavani.dantala@theboredmonkey.com,"280,000",Yes,Onboard,"280,000",,"280,000",Onboard,⚠ 5 of 3 rows on Onboarding
+C019,TeluguTech Tuts,https://www.youtube.com/c/hafiztime/videos,YT Dedicated ,0,,,,,Telugu,,Tech,,,"125,000",pavani.dantala@theboredmonkey.com,"140,000",Yes,Onboard,"140,000",,"140,000",Onboard,⚠ 0 of 1 rows on Onboarding
+C007,kaccha.limboo,https://www.instagram.com/kaccha.limboo/,Reel ,0,,,,,Hindi,,Comic,,,"95,000",pavani.dantala@theboredmonkey.com,"125,000",Yes,Onboard,"125,000",,"125,000",Onboard,✓ 1 rows
+C019,itlumilikhita,https://youtube.com/@itlumilikhita?si=Py7jwvDJvXrR7vNZ,"YT Dedicated , YT Shorts",0,,,,,Telugu,,Tech,,,"15,000",pavani.dantala@theboredmonkey.com,"2,500",Yes,Onboard,"2,500",,"2,500",Onboard,✓ 2 rows
+C027,siriyo06/,https://www.instagram.com/siriyo06/,Reel ,0,,,,,Telugu,Hyderbad ,Lifestyle,,,0,pavani.dantala@theboredmonkey.com,"2,500",Yes,Onboard,"2,500",,"2,500",Onboard,✓ 1 rows
+C027,varsha_balani_,https://www.instagram.com/varsha_balani_?igsh=MW5lemF6OWtoM2dycw==,Reel ,0,,,,,English ,Mumbai ,Lifestyle,,,0,pavani.dantala@theboredmonkey.com,"2,500",Yes,Onboard,"2,500",,"2,500",Onboard,✓ 1 rows
+C027,taleszoya__,https://www.instagram.com/taleszoya__/,Reel ,0,,,,,English ,Hyderbad ,Lifestyle,,,0,pavani.dantala@theboredmonkey.com,"2,500",Yes,Onboard,"2,500",,"2,500",Onboard,✓ 1 rows
+C027,telugutechworld,https://www.instagram.com/telugutechworld/,Reel ,0,,,,,Telugu,Hyderbad ,Tech,,,0,pavani.dantala@theboredmonkey.com,"2,500",Yes,Onboard,"2,500",,"2,500",Onboard,✓ 1 rows
+C027,chaukhat__,https://www.instagram.com/chaukhat__/reels/,Reel ,0,,,,,English,Hyderbad ,Home decor,,,0,pavani.dantala@theboredmonkey.com,"2,500",Yes,Onboard,"2,500",,"2,500",Onboard,✓ 1 rows
+C027,natasha_shrotri,https://www.instagram.com/natasha_shrotri/,Reel ,0,,,,,English,Pune,Lifestyle,,,0,pavani.dantala@theboredmonkey.com,"2,500",Yes,Onboard,"2,500",,"2,500",Onboard,✓ 1 rows
+C027,nilaksheesarma,https://www.instagram.com/nilaksheesarma/,Reel ,0,,,,,Hinglish,Mumbai ,Home decor,,,0,pavani.dantala@theboredmonkey.com,"2,500",Yes,Onboard,"2,500",,"2,500",Onboard,✓ 1 rows
+C027,_akankshaa_rai,https://www.instagram.com/_akankshaa_rai/,Reel ,0,,,,,English,Hyderbad ,Lifestyle,,,0,pavani.dantala@theboredmonkey.com,"2,500",Yes,Onboard,"2,500",,"2,500",Onboard,✓ 1 rows
+C027,sunshine_smyles,https://www.instagram.com/sunshine_smyles/,Reel ,0,,,,,Telugu,Hyderbad ,Lifestyle,,,0,pavani.dantala@theboredmonkey.com,"2,500",Yes,Onboard,"2,500",,"2,500",Onboard,✓ 1 rows
+C027,thegulabigirl,https://www.instagram.com/thegulabigirl/,Reel ,0,,,,,English,Pune,Lifestyle,,,0,pavani.dantala@theboredmonkey.com,"2,500",Yes,Onboard,"2,500",,"2,500",Onboard,✓ 1 rows
+C027,vaidehi.sarda,https://www.instagram.com/vaidehi.sarda/reels/,Reel ,0,,,,,English,Pune,Lifestyle,,,0,pavani.dantala@theboredmonkey.com,"2,500",Yes,Onboard,"2,500",,"2,500",Onboard,✓ 1 rows
+C027,_thezeroo,https://www.instagram.com/_thezeroo/,Reel ,0,,,,,Telugu,Hyderbad ,Infotainment,,,,,"2,500",Yes,Onboard,"2,500",,"2,500",Onboard,✓ 1 rows
+C027,aayush_guptaa,https://www.instagram.com/aayush_guptaa/reels/?ref=post,Reel ,0,,,,,English,Mumbai ,Lifestyle,,,,,"2,500",Yes,Onboard,"2,500",,"2,500",Onboard,✓ 1 rows
+C027,techsravan,https://www.instagram.com/techsravan/reels/,Reel ,0,,,,,Telugu,Hyderbad ,Tech,,,,,"2,500",Yes,Onboard,"2,500",,"2,500",Onboard,✓ 1 rows
+C027,prakashmahajan,https://instagram.com/prakashmahajan,Reel ,0,,,,,Marathi,Pune,Lifestyle,,,,,"2,500",Yes,Onboard,"2,500",,"2,500",Onboard,✓ 1 rows
+C027,rushabh.yt,https://www.instagram.com/rushabh.yt/reels/,Reel ,0,,,,,Hinglish,Mumbai ,Lifestyle,,,,,"2,500",Yes,Onboard,"2,500",,"2,500",Onboard,✓ 1 rows
+C027,techwithmahi07,https://www.instagram.com/techwithmahi07/,Reel ,0,,,,,Telugu,Hyderbad ,Tech,,,0,pavani.dantala@theboredmonkey.com,"2,500",Yes,Onboard,"2,500",,"2,500",Onboard,✓ 1 rows
+C027,mrvamshitech,https://www.instagram.com/mrvamshitech/,Reel ,0,,,,,Telugu,Hyderbad ,Tech,,,0,pavani.dantala@theboredmonkey.com,"2,500",Yes,Onboard,"2,500",,"2,500",Onboard,✓ 1 rows
+C027,himansh_1019,https://www.instagram.com/himansh_1019?igsh=MWdvN3M2d3Bqa2t4aw==,Reel ,0,,,,,English,,Lifestyle,,,0,pavani.dantala@theboredmonkey.com,"2,500",Yes,Onboard,"2,500",,"2,500",Onboard,✓ 1 rows
+C027,tasvra_tech,https://www.instagram.com/tasvra_tech/,Reel ,0,,,,,Hinglish,,Tech,,,0,pavani.dantala@theboredmonkey.com,"2,500",Yes,Onboard,"2,500",,"2,500",Onboard,✓ 1 rows
+C027,rajive.dhavn,https://www.instagram.com/rajive.dhavn/reels/,Reel ,0,,,,,English,,Infotainment,,,0,pavani.dantala@theboredmonkey.com,"2,500",Yes,Onboard,"2,500",,"2,500",Onboard,✓ 1 rows
+C027,kartikkkk.verma,https://www.instagram.com/kartikkkk.verma/reels/,Reel ,0,,,,,Hindi,,Infotainment,,,0,pavani.dantala@theboredmonkey.com,"2,500",Yes,Onboard,"2,500",,"2,500",Onboard,✓ 1 rows
+C027,the_akv_verse,https://www.instagram.com/the_akv_verse/,Reel ,0,,,,,English,,Infotainment,,,0,pavani.dantala@theboredmonkey.com,"2,500",Yes,Onboard,"2,500",,"2,500",Onboard,✓ 1 rows
+C027,kshitijexplains,https://www.instagram.com/kshitijexplains/,Reel ,0,,,,,English,,Infotainment,,,0,pavani.dantala@theboredmonkey.com,"2,500",Yes,Onboard,"2,500",,"2,500",Onboard,✓ 1 rows
+C027,simpleadornment,https://www.instagram.com/simpleadornment/,Reel ,0,,,,,Hinglish,Pune,Lifestyle,,,0,pavani.dantala@theboredmonkey.com,"2,500",Yes,Onboard,"2,500",,"2,500",Onboard,✓ 1 rows
+C027,khushisanghavi_28,https://www.instagram.com/khushisanghavi_28/,Reel ,0,,,,,English,Mumbai,Lifestyle,,,0,pavani.dantala@theboredmonkey.com,"2,500",Yes,Onboard,"2,500",,"2,500",Onboard,✓ 1 rows
+C027,kusumapenumudi,https://www.instagram.com/kusumapenumudi/,Reel ,0,,,,,English,Hyderabad,Lifestyle,,,0,pavani.dantala@theboredmonkey.com,"2,500",Yes,Onboard,"2,500",,"2,500",Onboard,✓ 1 rows
+C027,karthikeyan_selvaraj_official,https://www.instagram.com/karthikeyan_selvaraj_official/,Reel ,0,,,,,English,,Infotainment ,,,0,pavani.dantala@theboredmonkey.com,"2,500",Yes,Onboard,"2,500",,"2,500",Onboard,✓ 1 rows
+C027,anurag_jakhad,https://www.instagram.com/anurag_jakhad?igsh=eXIzdGJ4Ym4zeW1k,Reel ,0,,,,,Hindi,,Infotainment,,,0,pavani.dantala@theboredmonkey.com,"2,500",Yes,Onboard,"2,500",,"2,500",Onboard,✓ 1 rows
+C027,datbonggal,https://www.instagram.com/datbonggal?igsh=NmM3MWthOTZjZzl3,Reel ,0,,,,,Hinglish,Mumbai,Lifestyle,,,0,pavani.dantala@theboredmonkey.com,"2,500",Yes,Onboard,"2,500",,"2,500",Onboard,✓ 1 rows
+C027,Anupam Dev,https://youtube.com/@anupamdevofficial,YT Shorts,0,,,,,Hindi,Hyderabad,Tech,,,0,pavani.dantala@theboredmonkey.com,"2,500",Yes,Onboard,"2,500",,"2,500",Onboard,✓ 1 rows
+C027,VishwaKethan,https://youtube.com/@vishwakethan?si=jHsi3Jmq1SUTWTQA,YT Shorts,0,,,,,Telugu,Hyderabad,Tech,,,0,pavani.dantala@theboredmonkey.com,"2,500",Yes,Onboard,"2,500",,"2,500",Onboard,✓ 1 rows
+C027,SumasriMadira,https://www.youtube.com/@SumasriMadira/shorts,YT Shorts,0,,,,,Telugu,Hyderabad,Comic,,,0,pavani.dantala@theboredmonkey.com,"2,500",Yes,Onboard,"2,500",,"2,500",Onboard,✓ 1 rows
+C027,PriyankaPrakashh,https://youtube.com/@PriyankaPrakashh?si=3FB0ZV7bmmVQmK1_,YT Shorts,0,,,,,Marathi,Mumbai,Lifestyle,,,0,pavani.dantala@theboredmonkey.com,"2,500",Yes,Onboard,"2,500",,"2,500",Onboard,✓ 1 rows
+C027,VaishnaviKedar8817,https://www.youtube.com/@VaishnaviKedar8817/shorts,YT Shorts,0,,,,,Marathi,Mumbai,Comic,,,0,pavani.dantala@theboredmonkey.com,"2,500",Yes,Onboard,"2,500",,"2,500",Onboard,✓ 1 rows
+C027,Satya Tech Telugu,https://www.youtube.com/@satyatechtelugu/videos,YT Shorts,0,,,,,Telugu,Hyderabad,Tech,,,0,pavani.dantala@theboredmonkey.com,"2,500",Yes,Onboard,"2,500",,"2,500",Onboard,✓ 1 rows
+C027,Shruthi Bavisetti,https://www.youtube.com/@ShruthiBavisetti/shorts,YT Shorts,0,,,,,Telugu,Hyderabad,Lifestyle,,,0,pavani.dantala@theboredmonkey.com,"2,500",Yes,Onboard,"2,500",,"2,500",Onboard,✓ 1 rows
+C027,CyberStructor,https://www.youtube.com/@CyberStructor,YT Shorts,0,,,,,Hindi ,,Tech,,,0,pavani.dantala@theboredmonkey.com,"2,500",Yes,Onboard,"2,500",,"2,500",Onboard,✓ 1 rows
+C027,technoteen2.0,https://www.youtube.com/@technoteen2.093,YT Shorts,0,,,,,Hindi ,,Tech,,,0,pavani.dantala@theboredmonkey.com,"2,500",Yes,Onboard,"2,500",,"2,500",Onboard,✓ 1 rows
+C027,GadgetBhaiOfficial,https://www.youtube.com/@GadgetBhaiOfficial,YT Shorts,0,,,,,Hindi ,,Tech,,,0,pavani.dantala@theboredmonkey.com,"2,500",Yes,Onboard,"2,500",,"2,500",Onboard,✓ 1 rows
+C027,techdot5,https://www.youtube.com/@techdot5,YT Shorts,0,,,,,Hindi ,,Tech,,,0,pavani.dantala@theboredmonkey.com,"2,500",Yes,Onboard,"2,500",,"2,500",Onboard,✓ 1 rows
+C027,DipakMahajan10,https://www.youtube.com/@DipakMahajan10/shorts,YT Shorts,0,,,,,Marathi,Pune,Lifestyle,,,0,pavani.dantala@theboredmonkey.com,"2,500",Yes,Onboard,"2,500",,"2,500",Onboard,✓ 1 rows
+C027,Shobha Shetty ,https://www.youtube.com/@shobhashettyofficial,YT Shorts,0,,,,,Telugu,Hyderabad,Lifestyle,,,0,pavani.dantala@theboredmonkey.com,"2,500",Yes,Onboard,"2,500",,"2,500",Onboard,✓ 1 rows
+C027,techswami,https://youtube.com/@techswami?si=F87FGJm7lwAPh5cs,YT Shorts,0,,,,,Hindi ,,Tech,,,0,pavani.dantala@theboredmonkey.com,"2,500",Yes,Onboard,"2,500",,"2,500",Onboard,✓ 1 rows
+C027,Walloftech,https://www.youtube.com/@Walloftech/shorts,YT Shorts,0,,,,,Telugu,,Tech,,,0,pavani.dantala@theboredmonkey.com,"2,500",Yes,Onboard,"2,500",,"2,500",Onboard,✓ 1 rows
+C027,techstreetoriginal,https://youtube.com/@techstreetoriginal?si=ixipqZKVeY0u9X36,YT Shorts,0,,,,,Hindi,,Tech,,,0,pavani.dantala@theboredmonkey.com,"2,500",Yes,Onboard,"2,500",,"2,500",Onboard,✓ 1 rows
+C027,Shaikhafraaz,https://youtube.com/@Shaikhafraaz,YT Shorts,0,,,,,Hindi,,Tech,,,0,pavani.dantala@theboredmonkey.com,"2,500",Yes,Onboard,"2,500",,"2,500",Onboard,✓ 1 rows
+C027,CPSAINIOFFICIAL,https://www.youtube.com/@CPSAINIOFFICIAL,YT Shorts,0,,,,,Hindi,,Tech,,,0,pavani.dantala@theboredmonkey.com,"2,500",Yes,Onboard,"2,500",,"2,500",Onboard,✓ 1 rows
+C027,Justcreativerush,https://www.youtube.com/@Justcreativerushshorts/shorts,YT Shorts,0,,,,,Hindi,,Tech,,,0,pavani.dantala@theboredmonkey.com,"2,500",Yes,Onboard,"2,500",,"2,500",Onboard,✓ 1 rows
+C027,TechRadiattor,https://www.youtube.com/@TechRadiattor,YT Shorts,0,,,,,Hindi,Noida,Tech,,,0,pavani.dantala@theboredmonkey.com,"2,500",Yes,Onboard,"2,500",,"2,500",Onboard,✓ 1 rows
+C017, mrtechpedia, https://www.youtube.com/@mrtechpedia/videos, YT Dedicated ,0,,,,,,,,,,"450,000", Samiksha,"450,000",Yes,Onboard,"450,000",,"450,000",Onboard,✓ 1 rows
+C017, techbites_co, https://www.youtube.com/@techbites_co," YT Dedicated , YT Shorts",0,,,,, Hindi,, Tech,,,"90,000", Samiksha,"110,000",Yes,Onboard,"110,000",,"110,000",Onboard,✓ 2 rows
+C018,  Beebom, https://www.youtube.com/@beebomco," YT Dedicated , YT Shorts",0,,,,, Hindi,, Tech,,,"1,350,000", Disha,"1,350,000",Yes,Onboard,"1,350,000",,"1,350,000",Onboard,✓ 2 rows
+C020,swaysserenespace,https://youtube.com/@swaysserenespace?si=zJ89h-OBHQJW9IOJ,YT Shorts,0,,,,,Telugu,Hyderabad,Vlogger,,,"25,000",pavani.dantala@theboredmonkey.com,"28,000",Yes,Onboard,"28,000",,"28,000",Onboard,✓ 1 rows
+C020,TeluguTech Tuts,https://www.youtube.com/c/hafiztime/videos,YT Shorts,0,,,,,Telugu,, Tech,,,"45,000",pavani.dantala@theboredmonkey.com,"53,000",Yes,Onboard,"53,000",,"53,000",Onboard,✓ 1 rows
+C020, Tech Report Telugu ,https://www.youtube.com/@TechReportTelugu,YT Shorts,0,,,,,Telugu,, Tech,,,"45,000",pavani.dantala@theboredmonkey.com,"48,000",Yes,Onboard,"48,000",,"48,000",Onboard,✓ 1 rows
+C014,Akhildstech,https://www.youtube.com/@Akhildstech," YT Dedicated , YT Shorts",0,,,,,Telugu,Hyderabad, Tech,,,"45,000",pavani.dantala@theboredmonkey.com,"55,000",Yes,Onboard,"55,000",,"55,000",Onboard,✓ 2 rows
+
+
+
+
+
+
+
+
+
+
+
+
+C016,LoudOliTech,https://www.youtube.com/@LoudOliTech,Yt dedicated,,,,,,Tamil,Chennai,Tech,93196 85131,"	
+nikhita@museww.com","250,000",priyanka.naidu@theboredmonkey.com,"270,000",Yes,Onboard,,,"270,000",Onboard,✓ 1 rows
+C016,tooharshdhaka,https://www.youtube.com/@tooharshdhaka,Yt Integrated,,,,,,Hindi,,Infotainment, 8076 066 837,vaibhav.s@creatorsmela.com,"310,000",priyanka.naidu@theboredmonkey.com,"320,000",Yes,Onboard,,,"320,000",Onboard,✓ 1 rows
+C017,BornCreator,https://www.youtube.com/@BornCreator,"Yt dedicated, yt shorts",,,,,,Hindi,Delhi,Tech,870 008 5481,borncreator@hotmail.com,"380,000",priyanka.naidu@theboredmonkey.com,"450,000",Yes,Onboard,,,"450,000",Onboard,✓ 2 rows
+C018,geekytamizha,https://youtube.com/@geekytamizha?si=wdC3it1oCAAmZ6Dj,Yt dedicated,,,,,,Tamil,Chennai,Tech, 91761 25652,directrixreviews@gmail.com,"75,000",priyanka.naidu@theboredmonkey.com,"80,000",Yes,Onboard,,,"80,000",Onboard,✓ 1 rows
+C019,clearbuy1,https://www.youtube.com/@clearbuy1,Yt dedicated,,,,,,English,,Tech, 76709 75025,clearbuy26@gmail.com,"35,000",priyanka.naidu@theboredmonkey.com,"45,000",Yes,Onboard,,,"45,000",Onboard,✓ 1 rows
+C020,BornCreator,https://www.youtube.com/@BornCreator,Yt shorts,,,,,,Hindi,Delhi,Tech,870 008 5481,borncreator@hotmail.com,"80,000",priyanka.naidu@theboredmonkey.com,"90,000",Yes,Onboard,,,"90,000",Onboard,✓ 1 rows
+C021,swe_subramani,https://www.instagram.com/swe_subramani/reels/,Reel,,,,,,Tamil,Chennai,Lifestyle, 99443 19216,Sweathaswe761@gmail.com,"13,000",priyanka.naidu@theboredmonkey.com,"22,500",Yes,Onboard,,,"22,500",Onboard,✓ 1 rows
+C021,leemarose10,https://www.instagram.com/leemarose10,Reel,,,,,,Tamil,Chennai,Lifestyle/ Fashion,93614 96494,khushichoudhary@blubox.media,"25,000",priyanka.naidu@theboredmonkey.com,"30,000",Yes,Onboard,,,"30,000",Onboard,✓ 1 rows
+C022,srideviashok_official,https://www.instagram.com/srideviashok_official?mdxt=aGxraG41amdxcXdr,"Collab Reel, Ytshorts",15,,,,,Tamil,Chennai,Mom,93818 42030,Srideviashok09@gmail.com,"100,000",priyanka.naidu@theboredmonkey.com,"150,000",Yes,Onboard,,,"150,000",Onboard,✓ 2 rows
+C023,akankshatembe,https://www.instagram.com/akankshatembe/,Collab Reel,62,,,,,English,Mumbai,Fitness, 99208 68015,akankshatembe@gmail.com,"22,000",priyanka.naidu@theboredmonkey.com,"27,000",Yes,Onboard,,,"27,000",Onboard,✓ 1 rows
+C023,akankshahahahaha_,https://www.instagram.com/akankshahahahaha_?igsh=NnBlc3FlZWZxa2Rq,Collab Reel,62,,,,,Marathi,Pune,Comic,97672 43452,"
+Akankshadeshmukh2512@gmail.com","40,000",priyanka.naidu@theboredmonkey.com,"45,000",Yes,Onboard,,,"45,000",Onboard,✓ 1 rows
+
+
+,,,,,,,,,,,,, 
+C001,UtsavTechie,https://www.youtube.com/@UtsavTechie,"YT Dedicated,YT Shorts",,,,,,Hindi,Delhi,Tech,836 851 0288,,"240,000",abhishek.malghe@theboredmonkey.com,"300,000",Yes,Onboard,"300,000",,"300,000",Onboard,⚠ 3 of 2 rows on Onboarding
+
+C001,Prashant Rajput,https://www.youtube.com/@rajputprashant,"YT Dedicated,YT Shorts",,,,,,Hindi,Mumbai,Home Appliances,788 788 9868,,"30,400",abhishek.malghe@theboredmonkey.com,"35,000",Yes,Onboard,"35,000",,"300,000",Onboard,✓ 2 rows
+
+C007,varunthemohan,https://www.instagram.com/varunthemohan/reels/,Collab Reel,30,,,,,English,Hyderabad,Comic,91239 72388,,"₹105,000",abhishek.malghe@theboredmonkey.com,,Yes,Onboard,,,"120,000",Onboard,✓ 1 rows
+C007,realsandeepshetty,https://www.instagram.com/realsandeepshetty/,Collab Reel,30,,,,,Hindi,Mumbai,Comic, 88280 31506,,"₹40,000",abhishek.malghe@theboredmonkey.com,,Yes,Onboard,,,"60,000",Onboard,✓ 1 rows
+C007,Ritik Dubey,https://www.instagram.com/corporateritik?stkn=MXU3cHB1MWQzM292cA%3D%3D,Collab Reel,30,,,,,Hindi,Delhi,Comic,81098 07704,,"₹55,000",abhishek.malghe@theboredmonkey.com,,Yes,Onboard,,,"80,000",Onboard,✓ 1 rows
+C007,anshuffle,https://www.instagram.com/anshuffle?xtok=MXNkOTRzYmRybGVtNg==,Collab Reel,30,,,,,Hinglish,Mumbai,Infotainment,80974 37402,,"₹85,000",abhishek.malghe@theboredmonkey.com,,Yes,Onboard,,,"85,000",Onboard,✓ 1 rows
+C007,indoriexplorertech,https://www.instagram.com/indoriexplorertech/reels/,Collab Reel,30,,,,,Hindi,Indore,Tech,84352 32661,,"₹50,000",abhishek.malghe@theboredmonkey.com,,Yes,Onboard,,,"70,000",Onboard,✓ 1 rows
+C007,pranavdesigns,https://www.instagram.com/pranavdesigns/,Collab Reel,30,,,,,Hindi,Patna,Tech,70799 02582,,"₹35,000",abhishek.malghe@theboredmonkey.com,,Yes,Onboard,,,"55,000",Onboard,✓ 1 rows
+C008,Ankur Gulati,https://www.youtube.com/@ankur.gulati/featured,"YT Dedicated,YT Shorts",,,,,,Hindi,Gurgaon,Tech,81303 99400,,"₹90,000",abhishek.malghe@theboredmonkey.com,,Yes,Onboard,,,"100,000",Onboard,✓ 2 rows
+
+C008,Solar Claps,https://www.youtube.com/c/SolarClap/videos,"YT Dedicated,YT Shorts",,,,,,Hindi,Kolkatta,Home Appliances, 99688 87730,,"₹100,000",abhishek.malghe@theboredmonkey.com,,Yes,Onboard,,,"110,000",Onboard,✓ 2 rows
+
+C008,kyakharide94,https://www.youtube.com/@kyakharide94,"YT Dedicated,YT Shorts",,,,,,Hindi,Mumbai,Home Appliances,79848 83134,,"₹55,000",abhishek.malghe@theboredmonkey.com,,Yes,Onboard,,,"90,000",Onboard,✓ 2 rows
+
+C015,thecuriouscobra,https://youtube.com/@thecuriouscobra?si=eZQW1qyHGUp6RCuG,YT Dedicated,,,,,,Hindi,Jaipur,Infotainment,96809 81551,,"₹70,000",abhishek.malghe@theboredmonkey.com,,Yes,Onboard,,,"80,000",Onboard,✓ 1 rows
+
+C015,Thinketh,https://www.instagram.com/thinketh_/reels/,,,,,,,Hindi,Nagpur,Infotainment, 81031 60156,,"65,000",abhishek.malghe@theboredmonkey.com,"75,000",Yes,Onboard,,,"75,000",Onboard,⚠ 2 of 1 rows on Onboarding
+C015,ibhaveshmanglani,https://www.instagram.com/ibhaveshmanglani/reels/,Reel,,,,,,Hindi,Surat,Comic,94169 62339,,"₹220,000",abhishek.malghe@theboredmonkey.com,,Yes,Onboard,,,"250,000",Onboard,✓ 1 rows
+C017,Buying Facts,https://www.youtube.com/@buyingfacts/featured,"YT Dedicated,YT Shorts",,,,,,Tamil,Chennai,Tech, 98404 08344,,"175,000",abhishek.malghe@theboredmonkey.com,"175,000",Yes,Onboard,,,"175,000",Onboard,✓ 2 rows
+,,,,,,,,,,,,,,,,,,,,,"175,000",Onboard
+C017,d4utamil,https://www.youtube.com/@d4utamil/featured,YT Dedicated,,,,,,Tamil,Coimbatore,Tech, 861 044 4244,,"30,000",abhishek.malghe@theboredmonkey.com,"45,000",Yes,Onboard,,,"45,000",Onboard,⚠ 0 of 1 rows on Onboarding
+C017,RohitRajGupta,https://www.youtube.com/@RohitRajGupta,YT Dedicated,,,,,,Hindi,Patna,Tech, 70048 42438,,"250,000",abhishek.malghe@theboredmonkey.com,"250,000",Yes,Onboard,,,"250,000",Onboard,✓ 1 rows
+C017,UtsavTechie,https://www.youtube.com/@UtsavTechie,YT Dedicated,,,,,,Hindi,Delhi,Tech,836 851 0288,,"150,000",abhishek.malghe@theboredmonkey.com,"200,000",Yes,Onboard,,,"200,000",Onboard,✓ 1 rows
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+C025,vibewithshrushti,https://www.instagram.com/vibewithshrushti/,Reel,,,,,,English,Nagpur,Lifestyle,87678 48057,,"2,500",abhishek.malghe@theboredmonkey.com,,Yes,Onboard
+C025,saniaaaaa18_,https://www.instagram.com/saniaaaaa18_/,Reel,,,,,,Marathi,Mumbai,Lifestyle,96258 36055,,"20,000",abhishek.malghe@theboredmonkey.com,,Yes,Onboard
+C025,sip_alchemy_,https://www.instagram.com/sip_alchemy_?igsh=dGlzaWl4ZXNjNWxj,Reel,,,,,,English,Mumbai,Lifestyle,98205 39083,,"6,000",abhishek.malghe@theboredmonkey.com,,Yes,Onboard
+C025,dhanshribodhe_,https://www.instagram.com/dhanshribodhe_/,Reel,,,,,,English,Mumbai,Lifestyle,79 7210 6199,,"7,000",abhishek.malghe@theboredmonkey.com,,Yes,Onboard
+C021,dr._nisarga_ms_gowda,https://www.instagram.com/dr._nisarga_ms_gowda/reels/,Reel,,,,,,Kannada,Banglore,Lifestyle,,,"6,000",abhishek.malghe@theboredmonkey.com,,Yes,Onboard,,,9000,Onboard,✓ 1 rows
+C021,sinchna,https://www.instagram.com/sinchna?igsh=MWk4bXc5bXo5M2JoMw==,Reel,,,,,,Kannada,Banglore,Lifestyle,,,"14,000",abhishek.malghe@theboredmonkey.com,,Yes,Onboard,,,18000,Onboard,✓ 1 rows
+C020,V4 VIDEOS,https://www.youtube.com/@V4VIDEOS,YT Shorts,,,,,,Hindi,Lucknow,Home Appliances,,,"35,000",abhishek.malghe@theboredmonkey.com,,Yes,Onboard,,,56000,Onboard,✓ 1 rows
+C015,BornCreator,https://www.youtube.com/@BornCreator, YTD + 3 YTS + 3 IGR,,,,,, Hindi,, Tech,,,480000,Ritesh,"500,000",Yes,Onboard,,,"500,000",Onboard,⚠ 7 of 1 rows on Onboarding
+C015, Jayant Mundhra, https://youtube.com/@marketswithjayant?si=H2IwVjb6niIxfpsJ, IGR + YTS,,,,,, Hindi,, Infotainment,,,"350,000",Ritesh,"350,000",Yes,Onboard,,,"350,000",Onboard,⚠ 2 of 1 rows on Onboarding
+C015,Urban Rasoi,https://www.youtube.com/@UrbanRasoi/featured,YT Dedicated,,,,,, Hindi,, Home Appliances,,,"60,000", Samiksha,"80,000",Yes,Onboard,,,"80,000",Onboard,⚠ 0 of 1 rows on Onboarding
+C015, ElectronicsVala, https://www.youtube.com/@ElectronicsVala," Yt dedicated, yt shorts",,,,,, Hindi,, Home Appliances,,,30000, Samiksha,50000,Yes,Onboard,,,50000,Onboard,⚠ 0 of 2 rows on Onboarding
+,Review Mart,https://www.youtube.com/@ReviewMart/videos,Yt dedicated,,,,,, Hindi,, Home Appliances,,,40000,abhishek.malghe@theboredmonkey.com,50000,Yes,Onboard,,,50000,Onboard
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+C001,SwankyAbhi,https://www.youtube.com/@SwankyAbhi/featured,YT Dedicated/YT Shorts,,,,,,Hindi,New Delhi,Tech,73034 75993,,100000,rajdeep.more@theboredmonkey.com,120000,Yes,Onboard,,,120000,Onboard,⚠ 3 of 1 rows on Onboarding
+C002,jigisha_j,https://www.instagram.com/jigisha_j/,Reel,,,,,,Hindi,New Delhi,Comic,91098 33975,,240000,rajdeep.more@theboredmonkey.com,240000,Yes,Onboard,,,240000,Onboard,✓ 1 rows
+C002,anshikakaurs,https://www.instagram.com/anshikakaurs/reels/,Reel,,,,,,Hindi,New Delhi,Lifestyle,91098 33975,,90000,rajdeep.more@theboredmonkey.com,90000,Yes,Onboard,,,90000,Onboard,✓ 1 rows
+C002,rizaaali_,https://www.instagram.com/rizaaali_/reels/,Reel,,,,,,Hindi,New Delhi,Lifestyle,81263 93039,,50000,rajdeep.more@theboredmonkey.com,70000,Yes,Onboard,,,70000,Onboard,✓ 1 rows
+C003,mohitbalani,https://youtube.com/@mohitbalani?si=d7ObC7DGTGAOTYPk,Reel,,,,,,Hindi,New Delhi,Tech,99811 37349,,150000,rajdeep.more@theboredmonkey.com,150000,Yes,Onboard,,,150000,Onboard,✓ 1 rows
+C004,VimalChintapatla,https://www.youtube.com/@VimalChintapatlaTR,YT Dedicated/YT Shorts,,,,,,English, Secunderabad,Tech,9705919950,,100000,rajdeep.more@theboredmonkey.com,185000,Yes,Onboard,,,185000,Onboard,⚠ 2 of 1 rows on Onboarding
+C004,The Grapevine,https://www.youtube.com/@TheGrapevineIndia/videos,YT Dedicated/YT Shorts,,,,,,English, Bangalore,Tech,88616 52558,,160000,rajdeep.more@theboredmonkey.com,195000,Yes,Onboard,,,195000,Onboard,⚠ 2 of 1 rows on Onboarding
+C004,Tech Singh,https://www.youtube.com/@TechSingh/videos,YT Dedicated/YT Shorts,,,,,,English,Mumbai,Tech, 98203 58383,,120000,rajdeep.more@theboredmonkey.com,160000,Yes,Onboard,,,160000,Onboard,⚠ 2 of 1 rows on Onboarding
+C004,Tech Dreams,https://www.youtube.com/techdreamsindia,YT Dedicated/YT Shorts,,,,,,Hindi,Faridabad ,Tech,88603 75850,,350000,rajdeep.more@theboredmonkey.com,350000,Yes,Onboard,,,350000,Onboard,⚠ 2 of 1 rows on Onboarding
+C016,Dealfixkaro,https://www.youtube.com/@Dealfixkaro,YT Dedicated/YT Shorts,,,,,,Hindi,Jaipur,Tech,96441 82555,,28000,rajdeep.more@theboredmonkey.com,30000,Yes,Onboard,,,30000,Onboard,✓ 1 rows
+C016,TechUnboxing007,https://www.youtube.com/@TechUnboxing007,YT Dedicated/YT Shorts,,,,,,Hindi,Mumbai,Tech,877 900 5009,,150000,rajdeep.more@theboredmonkey.com,150000,Yes,Onboard,,,150000,Onboard,✓ 1 rows
+C025,tannoob,https://www.instagram.com/tannoob?igsh=MWllMW9rc3B2enZndg==,Reel,,,,,,Marathi,Mumbai,Comic,78208 17785,,20000,rajdeep.more@theboredmonkey.com,24000,Yes,Onboard,,,24000,Onboard,✓ 1 rows
+C025,tanmay_chavan46,https://www.instagram.com/tanmay_chavan46?utm_source=ig_web_button_share_sheet&igsi=ZDNlZDc0MzIxNw==,Reel,,,,,,Marathi,Mumbai,Comic,79 7757 3524,,25000,rajdeep.more@theboredmonkey.com,30000,Yes,Onboard,,,30000,Onboard,✓ 1 rows
+C025,maheshhhh_gite,https://www.instagram.com/maheshhhh_gite?igsi=NmgwY2IwaHN5NnJ6,Reel,,,,,,Marathi,Mumbai,Comic,79 7757 3524,,20000,rajdeep.more@theboredmonkey.com,30000,Yes,Onboard,,,30000,Onboard,✓ 1 rows
+C026,smilewithvaibhav,https://www.instagram.com/smilewithvaibhav?igsh=MXVuZXRocTA1bGNjMQ==,Reel,,,,,,Hindi,Mumbai,Comic,99109 11862,,3000,rajdeep.more@theboredmonkey.com,10000,Yes,Onboard,,,10000,Onboard,✓ 1 rows
+C026,official.incredibleduo,https://www.instagram.com/official.incredibleduo?igsh=c2F2YnJvYjE1bmY5,Reel,,,,,,Hindi,Jaipur,Comic,72299 55213,,15000,rajdeep.more@theboredmonkey.com,35000,Yes,Onboard,,,35000,Onboard,✓ 1 rows
+C003,SimplifyYourSpace,https://www.youtube.com/@SimplifyYourSpace/featured,YT Shorts,,,,,,Hindi,Mumbai,Home Appliances,99622 86916,,250000,rajdeep.more@theboredmonkey.com,280000,Yes,Onboard,,,280000,Onboard,✓ 1 rows
+C013,aswinonfinance,https://www.instagram.com/aswinonfinance?igsi=eGlieXR4M2JqNW9r,Reel,,,,,,Malayalam,Kerala,Finance,,,"70,000",bini.aji@theboredmonkey.in,"75,000",Yes,Onboard,,,"75,000",Onboard,✓ 1 rows
+C013,prettymuchbusiness,https://www.instagram.com/prettymuchbusiness/reels/,Reel,,,,,,Kannada,Banglore,Finance,,,"75,000",bini.aji@theboredmonkey.in,"85,000",Yes,Onboard,,,"85,000",Onboard,✓ 1 rows
+C006,aryanxpansion,https://www.instagram.com/aryanxpansion/,Reel,,,,,,Hindi,Mumbai,Finance,,,"70,000",bini.aji@theboredmonkey.in,"85,000",Yes,Onboard,,,"85,000",Onboard,✓ 1 rows
+C005,rajputprashant,https://www.youtube.com/@rajputprashant,YT Dedicated/YT Shorts,,,,,,Hindi,Mumbai,Tech,,,35000,bini.aji@theboredmonkey.in,45000,Yes,Onboard,,,45000,Onboard,⚠ 2 of 1 rows on Onboarding

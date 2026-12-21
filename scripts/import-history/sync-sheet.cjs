@@ -5,7 +5,8 @@
 //   node scripts/import-history/sync-sheet.cjs <csvDir>           -> dry run: writes sync-plan.md + sync-ops.json
 //   node scripts/import-history/sync-sheet.cjs <csvDir> --apply   -> runs the ops, logs created ids and old values
 //   node scripts/import-history/sync-sheet.cjs --rollback          -> undoes the logged run
-// <csvDir> holds the tabs exported as CSV: newcampaign, briefs, shortlist, onboarding, team, payouts.
+// <csvDir> holds the tabs exported as CSV: newcampaign, briefs, shortlist, onboarding, team, payouts, invoices (optional).
+// 2026-12-21: rows missing the sheet's required (*) cells are skipped and listed under "Skipped (not filled in)".
 const path = require("path");
 const fs = require("fs");
 const { PrismaClient } = require(path.join(process.cwd(), "node_modules/@prisma/client"));
@@ -39,9 +40,26 @@ const enumOf = (s, opts) => { const k = norm(s); return opts.find((o) => norm(o)
 const DTYPE = { reel: "REEL", collabreel: "COLLAB_REEL", ytdedicated: "YT_DEDICATED", ytintegrated: "YT_INTEGRATED", ytconceptual: "YT_CONCEPTUAL", ytshorts: "YT_SHORTS" };
 const EXEC = { REEL: "INSTAGRAM_REEL", COLLAB_REEL: "INSTAGRAM_REEL", YT_DEDICATED: "YOUTUBE_LONG", YT_INTEGRATED: "YOUTUBE_LONG", YT_CONCEPTUAL: "YOUTUBE_LONG", YT_SHORTS: "YOUTUBE_SHORTS" };
 const LABEL = { REEL: "Reel", COLLAB_REEL: "Collab Reel", YT_DEDICATED: "YT Dedicated", YT_INTEGRATED: "YT Integrated", YT_CONCEPTUAL: "YT Conceptual", YT_SHORTS: "YT Shorts" };
-const dtype = (s) => DTYPE[norm(s)] || null;
+// Lenient reading of what the team typed: "YT Dedicated/YT Shorts", "Yt dedicate, 2 yt shorts", "YTD + 3 YTS", "Non collab reel", "UGC".
+const ALIAS = { reel: "REEL", reels: "REEL", igr: "REEL", noncollabreel: "REEL", noncollab: "REEL", ugc: "REEL", instagramreel: "REEL",
+  collabreel: "COLLAB_REEL", collab: "COLLAB_REEL", collabreels: "COLLAB_REEL",
+  ytdedicated: "YT_DEDICATED", ytdedicate: "YT_DEDICATED", ytd: "YT_DEDICATED", dedicated: "YT_DEDICATED", youtubededicated: "YT_DEDICATED",
+  ytintegrated: "YT_INTEGRATED", yti: "YT_INTEGRATED", integrated: "YT_INTEGRATED", ytintegration: "YT_INTEGRATED",
+  ytconceptual: "YT_CONCEPTUAL", ytc: "YT_CONCEPTUAL",
+  ytshorts: "YT_SHORTS", ytshort: "YT_SHORTS", yts: "YT_SHORTS", shorts: "YT_SHORTS", youtubeshorts: "YT_SHORTS" };
+const dtype = (s) => DTYPE[norm(s)] || ALIAS[norm(s)] || null;
+const dtypes = (s) => {
+  const out = [];
+  for (const tok of String(s || "").split(/[,/+&]|\band\b/i)) {
+    const m = tok.trim().match(/^(\d+)\s*x?\s*(.*)$/i);
+    const t = dtype(m ? m[2] : tok);
+    if (t) for (let i = 0; i < (m ? Math.min(Number(m[1]) || 1, 10) : 1); i++) out.push(t);
+  }
+  return out;
+};
 const unq = (v) => String(v).replace(/\?[^",\s]*/g, '').replace(/\/(?=[",]|$)/g, '');
 const sameVal = (a, b) => typeof a === 'string' && /https?:/.test(a) ? norm(unq(a)) === norm(unq(b)) : (a instanceof Date || b instanceof Date) ? +new Date(a) === +new Date(b) : typeof a === "number" || typeof b === "number" ? Number(a) === Number(b) : norm(String(a)) === norm(String(b));
+const url = (s) => { const t = String(s || "").trim().replace(/(%22|")+$/, ""); return /^https?:\/\/\S+$/i.test(t) ? t : null; };
 const show = (v) => v instanceof Date ? v.toISOString().slice(0, 10) : v;
 
 async function rollback() {
@@ -80,6 +98,7 @@ async function main() {
   const ops = [];       // { kind, model, id?, data, label, ref? }
   const conflicts = []; // panel value differs from sheet, not touched
   const unplaced = [];  // sheet rows that can't be placed
+  const skipped = [];   // sheet rows not filled in enough (required * cells blank)
   const fill = (model, row, fields, label) => {
     const data = {};
     for (const [k, v] of Object.entries(fields)) {
@@ -129,18 +148,25 @@ async function main() {
     if (!r[0]) { unplaced.push(`Shortlist "${r[1]}": no campaign code`); continue; }
     const key = r[0] + "|" + norm(r[1]);
     const prev = sl.get(key);
-    const types = (r[3] || "").split(/\s*,\s*/).map(dtype).filter(Boolean);
+    const types = dtypes(r[3]);
     if (prev) { prev.types.push(...types); for (let i = 0; i < r.length; i++) if (!prev.r[i] && r[i]) prev.r[i] = r[i]; } else sl.set(key, { r: [...r], types });
   }
   const onb = new Map();
   for (const r of csv("onboarding")) {
     if (!r[1]) continue;
     if (!r[0]) { unplaced.push(`Onboarding "${r[1]}" ${r[2]}: no campaign code`); continue; }
+    if (!r[2]) { skipped.push(`Onboarding ${r[0]} ${r[1]}${r[13] ? " " + r[13] : ""}: Deliverable blank`); continue; }
     const key = r[0] + "|" + norm(r[1]);
     (onb.get(key) || onb.set(key, []).get(key)).push(r);
   }
   const pay = new Map();
-  for (const r of csv("payouts")) if (r[0] && r[1]) pay.set(r[0] + "|" + norm(r[1]), r);
+  for (const r of csv("payouts")) {
+    if (!r[0] || !r[1]) continue;
+    const k = r[0] + "|" + norm(r[1]);
+    if (!r[3] || !r[6]) { skipped.push(`Creator Payouts ${r[0]} ${r[1]}: ${!r[3] ? "Payout Amount" : "Payment Status"} blank`); continue; }
+    if (pay.has(k)) { if (num(pay.get(k)[3]) !== num(r[3])) unplaced.push(`Creator Payouts ${r[0]} ${r[1]}: second row ₹${r[3]} ignored (first row ₹${pay.get(k)[3]} used)`); continue; }
+    pay.set(k, r);
+  }
 
   const intent = (s) => enumOf(s, ["PENDING", "INTERESTED", "NEGOTIATING", "ONBOARD", "REJECTED"]);
   const payStatus = (s) => ({ notstarted: "NOT_STARTED", advancepaid: "ADVANCE_PAID", inprocess: "IN_PROCESS", paid: "PAID" }[norm(s)] || null);
@@ -152,7 +178,7 @@ async function main() {
     return {
       type: t, platform: t ? EXEC[t] : null, title: t ? LABEL[t] : o[2] || null,
       productStatus: product, productEta: date(o[4]), scriptStatus: script, scriptDocUrl: o[6] || null, scriptApprovalDeadline: date(o[8]),
-      contentStatus: content, reviewLink: o[10] || null, videoDraftDeadline: date(o[12]), liveLink: o[13] || null, liveDate: date(o[14]),
+      contentStatus: content, reviewLink: o[10] || null, videoDraftDeadline: date(o[12]), liveLink: url(o[13]), liveDate: date(o[14]),
       views: num(o[16]), likes: num(o[17]), comments: num(o[18]),
     };
   };
@@ -166,6 +192,12 @@ async function main() {
   for (const [key, { r, types }] of sl) {
     const c = camp(r[0]);
     if (!c) { unplaced.push(`Shortlist ${r[0]} ${r[1]}: no panel campaign`); continue; }
+    const missing = [!r[2] && "Socials", !types.length && "Deliverables"].filter(Boolean);
+    if (missing.length) {
+      const n = (onb.get(key) || []).length; onb.delete(key); pay.delete(key);
+      skipped.push(`Shortlist ${r[0]} ${r[1]}: ${missing.join(" and ")} blank${r[3] && !types.length ? ` ("${r[3]}" is not a known deliverable)` : ""}${n ? `; its ${n} Onboarding row(s) skipped too` : ""}`);
+      continue;
+    }
     const finalIntent = intent(r[22]);
     const status = finalIntent === "ONBOARD" ? "ONBOARDED" : finalIntent === "REJECTED" ? "CLIENT_REJECTED" : intent(r[18]) === "NEGOTIATING" ? "CLIENT_NEGOTIATING" : intent(r[18]) === "INTERESTED" ? "CLIENT_LIKED" : "SHORTLISTED";
     const poc = findUser(r[15]);
@@ -179,6 +211,9 @@ async function main() {
       payoutInvoiceRaised: py ? yes(py[4]) : false, payoutInvoiceReceived: py ? yes(py[5]) : false,
       payoutPaymentStatus: py ? payStatus(py[6]) : null, payoutAdvance: py ? py[7] || null : null, payoutRemark: py ? py[8] || null : null,
     };
+    { const q = fields.quotedCost, f = fields.finalQuotedCost, ic = fields.internalCost;
+      if (f != null && ((q && (f > 3 * q || f * 3 < q)) || (ic && f * 3 < ic))) { unplaced.push(`Shortlist ${r[0]} ${r[1]}: Final Quoted Cost ${f} looks wrong next to quoted ${q ?? "—"} / internal ${ic ?? "—"}, not written`); fields.finalQuotedCost = null; } }
+    for (const o of onb.get(key) || []) { if (o[13] && !url(o[13])) unplaced.push(`Onboarding ${r[0]} ${r[1]} ${o[2]}: Live Link "${o[13].slice(0, 50)}" is a title, not a link, not written`); }
     if (r[15] && !poc) unplaced.push(`Shortlist ${r[0]} ${r[1]}: POC "${r[15]}" has no panel login`);
     const rows = (onb.get(key) || []).map(delivFields); onb.delete(key);
     const x = c.creators.find((x) => norm(x.channelHandle) === norm(r[1]) || norm(x.name) === norm(r[1]));
@@ -223,12 +258,35 @@ async function main() {
     ops.push({ kind: "create", model: "campaignTeamMember", label: `Team ${r[0]} ${u.name} (${r[3]})`, data: { campaignId: c.id, userId: u.id, roleOnCampaign: role } });
   }
 
+  // ---------- Client invoices ----------
+  const invFile = path.join(CSV_DIR, "invoices.csv");
+  if (fs.existsSync(invFile)) {
+    const invCamps = await p.campaign.findMany({ where: { id: { in: Object.values(codeToId) } }, select: { id: true, clientInvoices: true } });
+    const invBy = new Map(invCamps.map((c) => [c.id, c.clientInvoices]));
+    const pending = new Map();
+    for (const r of csv("invoices")) {
+      if (!r[0] && !r[1] && !r[3]) continue;
+      if (!r[0] || !num(r[3])) { skipped.push(`Client Invoice ${r[1] || "(no number)"}: ${!r[0] ? "Campaign Code" : "Invoice amount"} blank`); continue; }
+      const c = camp(r[0]);
+      if (!c) { unplaced.push(`Client Invoice ${r[0]} ${r[1]}: no panel campaign`); continue; }
+      const fields = { invoiceNumber: r[1] || null, invoiceRaisedAt: date(r[2]), invoiceAmount: num(r[3]), amountReceived: num(r[4]), receivedAt: date(r[6]), paymentTerms: r[7] || null, remark: r[8] || null };
+      const have = invBy.get(c.id) || [];
+      const x = have.find((i) => r[1] ? norm(i.invoiceNumber) === norm(r[1]) : !i.invoiceNumber && i.invoiceAmount === fields.invoiceAmount);
+      const label = `Invoice ${r[0]} ${r[1] || ""} ₹${r[3]}`;
+      if (x) { fill("clientInvoice", x, fields, label); continue; }
+      const k = c.id + "|" + norm(r[1]); if (pending.has(k)) continue; pending.set(k, 1);
+      const data = { campaignId: c.id, createdByUserId: (users.find((u) => u.email.toLowerCase() === CREATED_BY_EMAIL) || {}).id || null };
+      for (const [f, v] of Object.entries(fields)) if (!blank(v)) data[f] = v;
+      ops.push({ kind: "create", model: "clientInvoice", label: `${label} (new)`, data });
+    }
+  }
+
   // ---------- Report ----------
   const count = (k, m) => ops.filter((o) => o.kind === k && (!m || o.model === m)).length;
   let md = `# Sheet → panel sync plan (${new Date().toISOString().slice(0, 16).replace("T", " ")} UTC)\n\nOnly adds missing rows and fills blank panel fields. Panel values that differ are listed under Conflicts and left alone.\n\n`;
-  md += `| Change | Count |\n|---|---|\n| New creators (with their deliverables) | ${count("createCreator")} |\n| New deliverables on existing creators | ${count("create", "deliverable")} |\n| New shortlist deliverable types | ${count("create", "shortlistDeliverable")} |\n| New team assignments | ${count("create", "campaignTeamMember")} |\n| New platform briefs / language rows | ${count("create", "campaignPlatformBrief")} / ${count("create", "campaignPlatformLanguageRequirement")} |\n| Campaigns with blank fields filled | ${count("update", "campaign")} |\n| Briefs with blank fields filled | ${count("update", "campaignPlatformBrief")} |\n| Creators with blank fields filled | ${count("update", "creator")} |\n| Deliverables with blank fields filled | ${count("update", "deliverable")} |\n| Conflicts (not changed) | ${conflicts.length} |\n| Sheet rows that can't be placed | ${unplaced.length} |\n\n`;
+  md += `| Change | Count |\n|---|---|\n| New creators (with their deliverables) | ${count("createCreator")} |\n| New deliverables on existing creators | ${count("create", "deliverable")} |\n| New shortlist deliverable types | ${count("create", "shortlistDeliverable")} |\n| New team assignments | ${count("create", "campaignTeamMember")} |\n| New platform briefs / language rows | ${count("create", "campaignPlatformBrief")} / ${count("create", "campaignPlatformLanguageRequirement")} |\n| Campaigns with blank fields filled | ${count("update", "campaign")} |\n| Briefs with blank fields filled | ${count("update", "campaignPlatformBrief")} |\n| Creators with blank fields filled | ${count("update", "creator")} |\n| Deliverables with blank fields filled | ${count("update", "deliverable")} |\n| Conflicts (not changed) | ${conflicts.length} |\n| New client invoices | ${count("create", "clientInvoice")} |\n| Sheet rows skipped (not filled in) | ${skipped.length} |\n| Sheet rows that can't be placed | ${unplaced.length} |\n\n`;
   const fmt = (o) => o.kind === "createCreator" ? `${o.label}: ${o.data.status}, internal ${o.data.internalCost ?? "—"}, final ${o.data.finalQuotedCost ?? "—"}, ${o.deliverables.length} deliverables` : o.kind === "update" ? `${o.label}: ${Object.entries(o.data).map(([k, v]) => `${k}=${String(show(v)).slice(0, 60)}`).join(", ")}` : o.label;
-  md += `## Changes\n\n${ops.map((o) => "- " + fmt(o)).join("\n")}\n\n## Conflicts (panel kept)\n\n${conflicts.map((c) => `- ${c.label}: ${c.field} panel "${String(c.panel).slice(0, 60)}" vs sheet "${String(c.sheet).slice(0, 60)}"`).join("\n") || "None"}\n\n## Can't be placed\n\n${unplaced.map((u) => "- " + u).join("\n") || "None"}\n`;
+  md += `## Changes\n\n${ops.map((o) => "- " + fmt(o)).join("\n")}\n\n## Conflicts (panel kept)\n\n${conflicts.map((c) => `- ${c.label}: ${c.field} panel "${String(c.panel).slice(0, 60)}" vs sheet "${String(c.sheet).slice(0, 60)}"`).join("\n") || "None"}\n\n## Skipped (not filled in)\n\n${skipped.map((u) => "- " + u).join("\n") || "None"}\n\n## Can't be placed\n\n${unplaced.map((u) => "- " + u).join("\n") || "None"}\n`;
   fs.writeFileSync(path.join(DIR, "sync-plan.md"), md);
   fs.writeFileSync(path.join(DIR, "sync-ops.json"), JSON.stringify(ops, null, 1));
   console.log(md.split("## Changes")[0]);

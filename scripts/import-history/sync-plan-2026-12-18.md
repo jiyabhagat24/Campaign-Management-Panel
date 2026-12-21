@@ -1,0 +1,361 @@
+# Sheet → panel sync plan (2026-12-18 08:21 UTC)
+
+Only adds missing rows and fills blank panel fields. Panel values that differ are listed under Conflicts and left alone.
+
+| Change | Count |
+|---|---|
+| New creators (with their deliverables) | 50 |
+| New deliverables on existing creators | 1 |
+| New shortlist deliverable types | 2 |
+| New team assignments | 1 |
+| New platform briefs / language rows | 3 / 4 |
+| Campaigns with blank fields filled | 5 |
+| Briefs with blank fields filled | 2 |
+| Creators with blank fields filled | 147 |
+| Deliverables with blank fields filled | 61 |
+| Conflicts (not changed) | 33 |
+| Sheet rows that can't be placed | 26 |
+
+## Changes
+
+- Campaign C005 Atomberg NutriBlender: sku=Zephyr 3J, financeAgencyFeePercent=10, budgetQuoted=927000, brief=Creators: 6, Deliverables: 1 IGR + 1 MUR / 1 YTD + 1 YTS + 1
+- Campaign C009 Luxury Fan: productCategory=Fan, sku=Aris Illusia, financeAgencyFeePercent=10
+- Campaign C013 SliceUPI: productCategory=Credit Card, sku=Credit card, Slice Atom, Slice FD, Savings Account, Slice UP, financeAgencyFeePercent=15
+- Campaign C014 Ceiling Fan - SOV: productCategory=Fan, sku=Studio Nexus Smart, Aris Gladius, Aris Contour, productUrls=["https://atomberg.com/products/atomberg-studio-nexus-bldc-m, productUrl=https://atomberg.com/products/atomberg-studio-nexus-bldc-mot, financeAgencyFeePercent=10
+- Campaign C019 Water Purifer  (OCT/NOV): campaignObjective=SOV, clientWebsiteUrl=https://atomberg.com/, productUrls=["https://atomberg.com/products/intellon-waterpurifier?srslt, productUrl=https://atomberg.com/products/intellon-waterpurifier?srsltid, financeAgencyFeePercent=10, budgetQuoted=307000
+- Brief C001 YouTube: budgetPerCreatorMin=35000, budgetPerCreatorMax=430000, totalCreatorsRequired=11
+- Brief C001 YouTube language Hindi
+- Brief C024 Instagram
+- Brief C019 YouTube: category=Tech, deliverables=1 YTD, budgetPerCreatorMin=15000, budgetPerCreatorMax=200000, totalCreatorsRequired=7
+- Brief C019 YouTube language Hindi
+- Brief C019 YouTube language English
+- Brief C019 YouTube language Telugu
+- Brief C025 Instagram
+- Brief C026 Instagram
+- Creator C001 AmanDhingraYT: contactEmail=amandhingraYT@gamil.com, quotedCost=160000, clientIntent=ONBOARD, finalQuotedCost=160000, pocUserId=0b99c58f-6639-4b92-a18c-9b30aad1cce5, payoutInvoiceRaised=true, payoutInvoiceReceived=true
+- Creator C001 AmanDhingraYT YT Dedicated https://youtu.be/deLJcUQXB-Q?si=DNJWvZN1qUzRx1rA: scriptDocUrl=WAKEFIT XPERTGRID CLASSIC MATTRESS - 1 YEAR REVIEW
+- Creator C001 AmanDhingraYT YT Shorts https://youtube.com/shorts/m99pzeh9VOI?si=rh52ldSCIBjXrlFv: scriptDocUrl=Aman X Wakefit
+- Creator C001 AmanDhingraYT YT Shorts https://youtube.com/shorts/r24BpaD38_o?si=zogmPDpH-YTleZvK: scriptDocUrl=Aman X Wakefit
+- Creator C001 GadgetGig: quotedCost=160000, clientIntent=ONBOARD, finalQuotedCost=160000, pocUserId=0b99c58f-6639-4b92-a18c-9b30aad1cce5, payoutInvoiceRaised=true, payoutInvoiceReceived=true, payoutPaymentStatus=PAID
+- Creator C001 GadgetGig YT Dedicated https://youtu.be/dIoIHxp4Zu4?si=Cq2KLthqryWtFKnn: scriptDocUrl=wakefit XpertGrid Infiniti
+- Creator C001 GadgetGig YT Shorts https://youtube.com/shorts/M_pNkAZIXf8?feature=share: scriptDocUrl=Wakefit shorts
+- Creator C001 GadgetGig YT Shorts https://youtube.com/shorts/mzskpAUgBjU: scriptDocUrl=Wakefit shorts
+- Creator C004 ADOPIX: quotedCost=225000, clientIntent=ONBOARD, finalQuotedCost=225000, pocUserId=0b99c58f-6639-4b92-a18c-9b30aad1cce5, payoutInvoiceRaised=true, payoutInvoiceReceived=true, payoutPaymentStatus=PAID
+- Creator C004 computermobiletips: quotedCost=125000, clientIntent=ONBOARD, finalQuotedCost=125000, pocUserId=0b99c58f-6639-4b92-a18c-9b30aad1cce5, payoutInvoiceRaised=true, payoutInvoiceReceived=true, payoutPaymentStatus=PAID
+- Creator C004 MalayalamTechOfficial: quotedCost=55000, clientIntent=ONBOARD, finalQuotedCost=55000, pocUserId=0b99c58f-6639-4b92-a18c-9b30aad1cce5, payoutInvoiceRaised=true, payoutInvoiceReceived=true, payoutPaymentStatus=PAID
+- Creator C004 GadgetOneMalyalam: quotedCost=85000, clientIntent=ONBOARD, finalQuotedCost=85000, pocUserId=0b99c58f-6639-4b92-a18c-9b30aad1cce5, payoutInvoiceRaised=true, payoutInvoiceReceived=true, payoutPaymentStatus=PAID
+- Creator C004 iamNoel: quotedCost=95000, clientIntent=ONBOARD, finalQuotedCost=95000, pocUserId=0b99c58f-6639-4b92-a18c-9b30aad1cce5, payoutInvoiceRaised=true, payoutInvoiceReceived=true, payoutPaymentStatus=PAID
+- Creator C026 childbyheart11: quotedCost=50000, clientIntent=ONBOARD, finalQuotedCost=50000, pocUserId=0b99c58f-6639-4b92-a18c-9b30aad1cce5, payoutInvoiceRaised=true, payoutInvoiceReceived=true, payoutPaymentStatus=PAID
+- Creator C026 simrat_khetarpal: quotedCost=15000, clientIntent=ONBOARD, finalQuotedCost=15000, pocUserId=0b99c58f-6639-4b92-a18c-9b30aad1cce5, payoutInvoiceRaised=true, payoutInvoiceReceived=true, payoutPaymentStatus=PAID
+- Creator C017 JayarajGNath: ONBOARDED, internal 100000, final 100000, 1 deliverables
+- Creator C003 iamNoel: quotedCost=85000, clientIntent=ONBOARD, finalQuotedCost=85000, pocUserId=0b99c58f-6639-4b92-a18c-9b30aad1cce5, payoutInvoiceRaised=true, payoutInvoiceReceived=true, payoutPaymentStatus=PAID
+- Creator C003 ADOPIX: quotedCost=110000, clientIntent=ONBOARD, finalQuotedCost=110000, pocUserId=0b99c58f-6639-4b92-a18c-9b30aad1cce5, payoutInvoiceRaised=true, payoutInvoiceReceived=true, payoutPaymentStatus=PAID
+- Creator C024 wloveshahaana: quotedCost=25000, clientIntent=ONBOARD, finalQuotedCost=25000, pocUserId=0b99c58f-6639-4b92-a18c-9b30aad1cce5, payoutInvoiceRaised=true, payoutInvoiceReceived=true, payoutPaymentStatus=PAID
+- Creator C024 sreya__rajesh: quotedCost=20000, clientIntent=ONBOARD, finalQuotedCost=20000, pocUserId=0b99c58f-6639-4b92-a18c-9b30aad1cce5, payoutInvoiceRaised=true, payoutInvoiceReceived=true, payoutPaymentStatus=PAID
+- Creator C024 adi._laa: quotedCost=15000, clientIntent=ONBOARD, finalQuotedCost=15000, pocUserId=0b99c58f-6639-4b92-a18c-9b30aad1cce5, payoutInvoiceRaised=true, payoutInvoiceReceived=true, payoutPaymentStatus=PAID
+- Creator C024 alfiya_eqbal: quotedCost=40000, clientIntent=ONBOARD, finalQuotedCost=40000, pocUserId=0b99c58f-6639-4b92-a18c-9b30aad1cce5, payoutInvoiceRaised=true, payoutInvoiceReceived=true, payoutPaymentStatus=PAID
+- Creator C024 rafna_rafeeq__: quotedCost=47000, clientIntent=ONBOARD, finalQuotedCost=47000, pocUserId=0b99c58f-6639-4b92-a18c-9b30aad1cce5, payoutInvoiceRaised=true, payoutInvoiceReceived=true, payoutPaymentStatus=PAID
+- Creator C025 ashitoshtalreja: quotedCost=25000, clientIntent=ONBOARD, finalQuotedCost=25000, pocUserId=0b99c58f-6639-4b92-a18c-9b30aad1cce5, payoutInvoiceRaised=true, payoutInvoiceReceived=true, payoutPaymentStatus=PAID
+- Creator C025 thenikhilgram6: quotedCost=80000, clientIntent=ONBOARD, finalQuotedCost=80000, pocUserId=0b99c58f-6639-4b92-a18c-9b30aad1cce5, payoutInvoiceRaised=true, payoutInvoiceReceived=true, payoutPaymentStatus=PAID
+- Creator C025 shharshharma: quotedCost=27000, clientIntent=ONBOARD, finalQuotedCost=27000, pocUserId=0b99c58f-6639-4b92-a18c-9b30aad1cce5, payoutInvoiceRaised=true, payoutInvoiceReceived=true, payoutPaymentStatus=PAID
+- Creator C001 BornCreator: contactPhone=870 008 5481, contactEmail=borncreator@hotmail.com, payoutPaymentStatus=PAID
+- Creator C001 BornCreator YT Dedicated https://youtu.be/YjMNVyzmpD4?si=kUlIJc9cSneCphfU: scriptDocUrl=Born Creator YTD ortho infiniti
+- Creator C001 BornCreator new YT Shorts https://youtube.com/shorts/8zDyzxksoGw?si=drM8ajJStDUj444h%22
+- Creator C001 BornCreator YT Shorts https://youtube.com/shorts/WDF5XgFURCA?feature=share: scriptDocUrl=BornCreator
+- Creator C001 Crazyy Unboxing: contactPhone=92897 92242, contactEmail=crazyunboxing.work@gmail.com
+- Creator C001 Crazyy Unboxing YT Dedicated https://youtu.be/pa05htUwhVo?si=5qwNrEn6v6oSBcRU: scriptDocUrl=Infiniti Mattress Video Flow_1
+- Creator C001 Crazyy Unboxing YT Shorts https://youtube.com/shorts/HrRobYQ7MDQ?si=d-bohkJUFXIXghW5: scriptDocUrl=infiniti Mattress_shorts 1
+- Creator C001 Crazyy Unboxing YT Shorts https://youtube.com/shorts/S6I3FpRTYb0?si=XbuVdb0v2M4k9YLE: scriptDocUrl=infiniti Mattress_shorts 2
+- Creator C002 anmolsachar: contactPhone=86970 55090, contactEmail=shreyaa.agarwal@pocketaces.in, clientFinalIntent=ONBOARD
+- Creator C002 anmolsachar Collab Reel https://www.instagram.com/reel/DeJnALkO4Om/?stkn=MWsycjB4ZzQwb2tq: scriptDocUrl=Anmol Script
+- Creator C002 soniyasolosign: contactPhone=97911 83303, contactEmail=soniya@rumorr.co, clientFinalIntent=ONBOARD, payoutPaymentStatus=PAID
+- Creator C002 soniyasolosign Collab Reel https://www.instagram.com/reel/DeG0-E4t_3z/?stkn=YWR4ZHJhOGJyc2N1: scriptDocUrl=Soniya X Atomberg
+- Creator C004 LoudOliTech: contactPhone=93196 85131, contactEmail=nikhita@museww.com, clientFinalIntent=ONBOARD
+- Creator C004 Budget Gadget Tamil: contactPhone=8072 652 704, contactEmail=budgetgadgettamil@gmail.com, clientFinalIntent=ONBOARD, payoutPaymentStatus=PAID
+- Creator C004 Techie Feed Tamil: contactPhone=98435 30829, contactEmail=Techiefeedchannel@gmail.com, clientFinalIntent=ONBOARD, payoutPaymentStatus=PAID
+- Creator C004 Buying Facts: contactPhone=98404 08344, contactEmail=query.ef@gmail.com, clientFinalIntent=ONBOARD
+- Creator C004 Buying Facts YT Dedicated https://youtu.be/Ro7qYFUahEM?si=6pDXlUtLjiEydUJF: scriptDocUrl=Brave Ark Tablet Script - corrected
+- Creator C004 Tamil Today Tech: contactPhone=72002 37200, contactEmail=contact@tamiltodaytech.com, clientFinalIntent=ONBOARD
+- Creator C005 natashaagandhi: contactPhone=98332 14899, contactEmail=Rashmi@btgworks.in, quotedCost=400000, clientIntent=ONBOARD, usageDurationDays=31, payoutInvoiceRaised=true, payoutInvoiceReceived=true, payoutPaymentStatus=PAID
+- Creator C005 natashaagandhi shortlist type Collab Reel
+- Creator C005 natashaagandhi Collab Reel https://www.instagram.com/reels/DeEgM2XshqF/: productStatus=DELIVERED, scriptStatus=APPROVED, scriptDocUrl=Chef Natahsha Gandhi - Atomberg X Mirchilagi
+- Creator C008 TechTherapy7: contactPhone=92122 59286, contactEmail=business.techtherapy7@gmail.com, clientFinalIntent=ONBOARD
+- Creator C008 TechTherapy7 YT Dedicated https://youtu.be/ErlZYVVKX28?si=Xx1lTsxmBc0WOpVU: scriptDocUrl=Atomberg Wall Fan Comparison Video
+- Creator C008 TechTherapy7 YT Shorts https://youtube.com/shorts/BphMQCyf3zk?si=7Kp0V_8XY4_XPWhv: scriptDocUrl=Atomberg Wall Fan YT Short Video
+- Creator C008 clearbuy1: contactPhone=76709 75025, contactEmail=clearbuy26@gmail.com, clientFinalIntent=ONBOARD
+- Creator C008 clearbuy1 YT Dedicated https://youtu.be/er0MNmCroEg?si=S-jdGaMRNdik6xQK: scriptDocUrl=Clear Buy YTD exhaust fan
+- Creator C008 clearbuy1 YT Shorts https://youtube.com/shorts/y0o1dnteFp8?si=XZAGzYU3e5SE9fHX: scriptDocUrl=Clear Buy YTS exhaust fan
+- Creator C015 biggnerds: contactPhone=70127 08859, contactEmail=rakshita.gowda@pocketaces.in, clientFinalIntent=ONBOARD
+- Creator C015 biggnerds Reel https://www.instagram.com/reel/DZzt70YsIn8/?igsh=cTc5cWc5YWg1aGls: scriptDocUrl=Biggnerds X Atomberg
+- Creator C015 biggnerds YT Shorts https://youtube.com/shorts/UgATuAQfiFU?si=RD2zPrLaLr8JjYOH: scriptDocUrl=Biggnerds X Atomberg
+- Creator C015 arjunpandeyhere: contactPhone=70127 08859, contactEmail=rakshita.gowda@pocketaces.in, clientFinalIntent=ONBOARD, payoutPaymentStatus=PAID
+- Creator C015 arjunpandeyhere Reel https://www.instagram.com/reel/DeemP41p6FK/?dlrf=MXRpM2JvOHBnN21sMA==: scriptDocUrl=.Arjun X Atomberg
+- Creator C006 theririjournal: quotedCost=73000, clientIntent=ONBOARD, finalQuotedCost=73000, pocUserId=0b99c58f-6639-4b92-a18c-9b30aad1cce5, payoutInvoiceRaised=true, payoutInvoiceReceived=true, payoutPaymentStatus=PAID
+- Creator C006 saloniigavde: quotedCost=45000, clientIntent=ONBOARD, finalQuotedCost=45000, pocUserId=0b99c58f-6639-4b92-a18c-9b30aad1cce5, payoutInvoiceRaised=true, payoutInvoiceReceived=true, payoutPaymentStatus=PAID
+- Creator C006 chartered.couple: quotedCost=43000, clientIntent=ONBOARD, finalQuotedCost=43000, pocUserId=0b99c58f-6639-4b92-a18c-9b30aad1cce5, payoutInvoiceRaised=true, payoutInvoiceReceived=true, payoutPaymentStatus=PAID
+- Creator C006 aswinonfinance: quotedCost=75000, clientIntent=ONBOARD, finalQuotedCost=75000, pocUserId=0b99c58f-6639-4b92-a18c-9b30aad1cce5, payoutInvoiceRaised=true, payoutInvoiceReceived=true, payoutPaymentStatus=PAID
+- Creator C006 ajmal.zakk: quotedCost=55000, clientIntent=ONBOARD, finalQuotedCost=55000, pocUserId=0b99c58f-6639-4b92-a18c-9b30aad1cce5, payoutInvoiceRaised=true, payoutInvoiceReceived=true, payoutPaymentStatus=PAID
+- Creator C006 aswinmadappally: quotedCost=73000, clientIntent=ONBOARD, finalQuotedCost=73000, pocUserId=0b99c58f-6639-4b92-a18c-9b30aad1cce5, payoutInvoiceRaised=true, payoutInvoiceReceived=true, payoutPaymentStatus=PAID
+- Creator C019 TechYouRL: ONBOARDED, internal 38000, final 40000, 3 deliverables
+- Creator C019 MrSanjoy: ONBOARDED, internal 15000, final 20000, 1 deliverables
+- Creator C019 techyimran: ONBOARDED, internal 30000, final 32000, 1 deliverables
+- Creator C019 vpadvices: ONBOARDED, internal 10000, final 15000, 1 deliverables
+- Creator C023 abhinav_thul: clientIntent=ONBOARD, finalQuotedCost=32000, payoutInvoiceRaised=true, payoutInvoiceReceived=true, payoutPaymentStatus=PAID
+- Creator C018 Techoob: ONBOARDED, internal 220000, final 270000, 1 deliverables
+- Creator C021 dr._nisarga_ms_gowda: ONBOARDED, internal 6000, final 9000, 2 deliverables
+- Creator C023 shivani_divkar: ONBOARDED, internal 30000, final 30000, 1 deliverables
+- Creator C004 AmanDhingraYT: quotedCost=135000, clientIntent=ONBOARD, finalQuotedCost=135000, pocUserId=332ca282-8db1-4988-a547-3fbb34f37195, payoutInvoiceRaised=true, payoutInvoiceReceived=true, payoutPaymentStatus=PAID
+- Creator C004 AmanDhingraYT YT Dedicated This ₹30,000 Android Tablet is Actually GOOD?! ⚡️ Brave Ark Review - YouTube: scriptDocUrl=Brave ark- AMAN DHINGRA script (YTD), liveLink=This ₹30,000 Android Tablet is Actually GOOD?! ⚡️ Brave Ark 
+- Creator C004 AmanDhingraYT YT Shorts Brave Ark Tablet Review⚡️Best Android Tablet Under ₹30000 in Flipkart BBD & Amazon GIF Sale! #shorts - YouTube: scriptDocUrl=BraveXAman yts script, liveLink=Brave Ark Tablet Review⚡️Best Android Tablet Under ₹30000 in
+- Creator C004 GadgetGig: quotedCost=160000, clientIntent=ONBOARD, finalQuotedCost=160000, pocUserId=332ca282-8db1-4988-a547-3fbb34f37195, payoutInvoiceRaised=true, payoutInvoiceReceived=true, payoutPaymentStatus=PAID
+- Creator C004 GadgetGig YT Dedicated Brave Ark Tablet Review! Can This Actually REPLACE Your Laptop?? - YouTube: scriptDocUrl=Brave ARK Tablet Review | Gadget Gig, liveLink=Brave Ark Tablet Review! Can This Actually REPLACE Your Lapt
+- Creator C004 GadgetGig YT Shorts Brave Ark: The Android Tablet That Replaces a Laptop? #gadgetgig #braveark #besttablets2026 #short - YouTube: scriptDocUrl=Brave Ark YTS, liveLink=Brave Ark: The Android Tablet That Replaces a Laptop? #gadge
+- Creator C005 Urban Rasoi: location=Mumbai, clientFinalIntent=ONBOARD, usageDurationDays=31, payoutInvoiceRaised=true, payoutInvoiceReceived=true, payoutPaymentStatus=PAID
+- Creator C005 Urban Rasoi shortlist type YT Integrated
+- Creator C005 Urban Rasoi YT Dedicated 1 Blender, Multiple Uses! 😍 Atomberg Zephyr Nutri Blender Review | Urban Rasoi - YouTube: productStatus=DELIVERED, scriptStatus=APPROVED, scriptDocUrl=Nutri Blender | Urban Rasoi, contentStatus=APPROVED, liveLink=1 Blender, Multiple Uses! 😍 Atomberg Zephyr Nutri Blender R, liveDate=2026-10-26
+- Creator C005 Urban Rasoi YT Shorts 1 Blender Multiple Uses | Atomberg Zephyr Nutriblender | Short - YouTube: productStatus=DELIVERED, scriptStatus=APPROVED, scriptDocUrl=Nutri Blender | Urban Rasoi, contentStatus=APPROVED, liveLink=1 Blender Multiple Uses | Atomberg Zephyr Nutriblender | Sho, liveDate=2026-10-29
+- Creator C003 Urban Rasoi: quotedCost=90000, clientIntent=ONBOARD, finalQuotedCost=90000, pocUserId=332ca282-8db1-4988-a547-3fbb34f37195, payoutInvoiceRaised=true, payoutInvoiceReceived=true, payoutPaymentStatus=PAID
+- Creator C003 Urban Rasoi YT Dedicated 10 Mistakes to Avoid for a Clean & Organized Bathroom! | Atomberg Exhaust Studio | Urban Rasoi - YouTube: scriptDocUrl=Urban rasoi- Exhaust fan script, liveLink=10 Mistakes to Avoid for a Clean & Organized Bathroom! | Ato
+- Creator C003 Urban Rasoi YT Shorts https://youtube.com/shorts/WlwVZLtGJoM?si=BxvZHPOYgaXMcAXs: scriptDocUrl=Urban rasoi- Exhaust fan script
+- Creator C008 SumitYPF: ONBOARDED, internal 25000, final 35000, 2 deliverables
+- Creator C019 Invention Destroy: ONBOARDED, internal 230000, final 250000, 1 deliverables
+- Creator C001 Solar Claps: quotedCost=120000, clientIntent=ONBOARD, finalQuotedCost=120000, pocUserId=332ca282-8db1-4988-a547-3fbb34f37195, payoutInvoiceRaised=true, payoutInvoiceReceived=true, payoutPaymentStatus=PAID
+- Creator C001 Solar Claps YT Dedicated Best Mattress 2026 in India | Best Mattress for Back Pain | Best Orthopedic Mattress for Back Pain: scriptDocUrl=Best Mattress Script by SolarClap, liveLink=Best Mattress 2026 in India | Best Mattress for Back Pain | 
+- Creator C001 Solar Claps YT Shorts Best Orthopedic Mattress for Back Pain - YouTube: scriptDocUrl=Mattress Shorts Script by SolarClap, liveLink=Best Orthopedic Mattress for Back Pain - YouTube
+- Creator C001 Solar Claps YT Shorts https://www.youtube.com/shorts/rCB2zH7Kvzc: scriptDocUrl=Mattress Shorts Script by SolarClap, liveLink=https://www.youtube.com/shorts/rCB2zH7Kvzc, liveDate=2026-11-28
+- Creator C001 Breakless Unboxing: quotedCost=110000, clientIntent=ONBOARD, finalQuotedCost=110000, pocUserId=332ca282-8db1-4988-a547-3fbb34f37195, payoutInvoiceRaised=true, payoutInvoiceReceived=true, payoutPaymentStatus=PAID
+- Creator C001 Breakless Unboxing YT Dedicated Wakefit Xpertgrid Mattress Review Unboxing | Best Mattress In India 2026 | Adaptive Cooling Grid - YouTube: liveLink=Wakefit Xpertgrid Mattress Review Unboxing | Best Mattress I
+- Creator C001 Breakless Unboxing YT Shorts Wakefit Xpert Grid Mattress Unboxing #unboxing #unboxingvideo #wakefit #mattress #bedroom #shorts - YouTube: scriptDocUrl=Breakless Unboxing Wakefit Yts 1, liveLink=Wakefit Xpert Grid Mattress Unboxing #unboxing #unboxingvide
+- Creator C001 Breakless Unboxing YT Shorts https://youtube.com/shorts/_u9mfBAmj5Y?si=6ZDRnjmqY47ENx2k: scriptDocUrl=Breakless unboxing Yts 2 script
+- Creator C001 Ansh Nakwal: quotedCost=220000, clientIntent=ONBOARD, finalQuotedCost=220000, pocUserId=332ca282-8db1-4988-a547-3fbb34f37195, payoutInvoiceRaised=true, payoutInvoiceReceived=true, payoutPaymentStatus=PAID
+- Creator C001 Ansh Nakwal YT Dedicated I Tested Best Mattress in 2026 - Wakefit vs Emma - YouTube: scriptDocUrl=Ansh Nakwal Ytd, liveLink=I Tested Best Mattress in 2026 - Wakefit vs Emma - YouTube
+- Creator C001 Ansh Nakwal YT Shorts https://youtube.com/shorts/Zio1LI4R8CM?si=QiHUcRDZkEAVz-jE: scriptDocUrl=Wake Fit Shorts
+- Creator C001 Ansh Nakwal YT Shorts https://youtube.com/shorts/EEf3bdK71Jo?si=pU9cfg0lCGUAK4ct: scriptDocUrl=Wake Fit Shorts
+- Creator C011 Khyati Khetia: quotedCost=55000, clientIntent=ONBOARD, finalQuotedCost=80000, payoutInvoiceRaised=true, payoutInvoiceReceived=true, payoutPaymentStatus=PAID
+- Creator C011 Khyati Khetia Reel: scriptDocUrl=Atomberg UGC Khyati Khetia.docx
+- Creator C021 @varshaminnu_08: ONBOARDED, internal 7000, final 9000, 1 deliverables
+- Creator C021 @vamshika_aa: ONBOARDED, internal 4500, final 7000, 1 deliverables
+- Creator C021 @deekshakodiganti: ONBOARDED, internal 20000, final 26000, 1 deliverables
+- Creator C026 @ siriyo06: quotedCost=27000, clientIntent=ONBOARD, clientCounterCost=27000, finalQuotedCost=27000, pocUserId=57a19233-305d-439b-8f8c-c884bf13b589, payoutInvoiceRaised=true, payoutInvoiceReceived=true, payoutPaymentStatus=PAID
+- Creator C016 ashtrixx: quotedCost=190000, clientIntent=ONBOARD, clientCounterCost=190000, finalQuotedCost=190000, pocUserId=57a19233-305d-439b-8f8c-c884bf13b589, payoutInvoiceRaised=true, payoutInvoiceReceived=true, payoutPaymentStatus=PAID
+- Creator C004 Telugu TechWorld: location=Kurnool, quotedCost=220000, clientIntent=ONBOARD, clientCounterCost=220000, finalQuotedCost=220000, pocUserId=57a19233-305d-439b-8f8c-c884bf13b589, payoutInvoiceRaised=true, payoutInvoiceReceived=true, payoutPaymentStatus=PAID
+- Creator C004 TeluguTech Tuts: quotedCost=235000, clientIntent=ONBOARD, clientCounterCost=235000, finalQuotedCost=235000, pocUserId=57a19233-305d-439b-8f8c-c884bf13b589, payoutInvoiceRaised=true, payoutInvoiceReceived=true, payoutPaymentStatus=PAID
+- Creator C004 ezighar: quotedCost=180000, clientIntent=ONBOARD, clientCounterCost=180000, finalQuotedCost=180000, pocUserId=57a19233-305d-439b-8f8c-c884bf13b589, payoutInvoiceRaised=true, payoutInvoiceReceived=true, payoutPaymentStatus=PAID
+- Creator C004 VaasuTechVlogs: quotedCost=388000, clientIntent=ONBOARD, clientCounterCost=388000, finalQuotedCost=388000, pocUserId=57a19233-305d-439b-8f8c-c884bf13b589, payoutInvoiceRaised=true, payoutInvoiceReceived=true, payoutPaymentStatus=PAID
+- Creator C004 TharunTeluguTech: quotedCost=170000, clientIntent=ONBOARD, clientCounterCost=170000, finalQuotedCost=170000, pocUserId=57a19233-305d-439b-8f8c-c884bf13b589, payoutInvoiceRaised=true, payoutInvoiceReceived=true, payoutPaymentStatus=PAID
+- Creator C017 Naatu Tech: quotedCost=320000, clientIntent=ONBOARD, clientCounterCost=320000, finalQuotedCost=320000, pocUserId=57a19233-305d-439b-8f8c-c884bf13b589, payoutInvoiceRaised=true, payoutInvoiceReceived=true, payoutPaymentStatus=PAID
+- Creator C017 Satya Tech Telugu: quotedCost=10000, clientIntent=ONBOARD, clientCounterCost=10000, finalQuotedCost=10000, pocUserId=57a19233-305d-439b-8f8c-c884bf13b589, payoutInvoiceRaised=true, payoutInvoiceReceived=true, payoutPaymentStatus=PAID
+- Creator C017 Tech 24: quotedCost=22000, clientIntent=ONBOARD, clientCounterCost=22000, finalQuotedCost=22000, pocUserId=57a19233-305d-439b-8f8c-c884bf13b589, payoutInvoiceRaised=true, payoutInvoiceReceived=true, payoutPaymentStatus=PAID
+- Creator C001 TechRJ: quotedCost=280000, clientIntent=ONBOARD, clientCounterCost=280000, finalQuotedCost=280000, pocUserId=57a19233-305d-439b-8f8c-c884bf13b589, payoutInvoiceRaised=true, payoutInvoiceReceived=true, payoutPaymentStatus=PAID
+- Creator C019 TeluguTech Tuts: ONBOARDED, internal 125000, final 140000, 0 deliverables
+- Creator C007 kaccha.limboo: quotedCost=125000, clientIntent=ONBOARD, clientCounterCost=125000, finalQuotedCost=125000, pocUserId=57a19233-305d-439b-8f8c-c884bf13b589, payoutInvoiceRaised=true, payoutInvoiceReceived=true, payoutPaymentStatus=PAID
+- Creator C019 itlumilikhita: ONBOARDED, internal 15000, final 2500, 2 deliverables
+- Creator C027 siriyo06/: location=Hyderbad, clientCounterCost=2500, clientFinalIntent=ONBOARD, pocUserId=57a19233-305d-439b-8f8c-c884bf13b589
+- Creator C027 varsha_balani_: category=Lifestyle, language=English, location=Mumbai, clientCounterCost=2500, clientFinalIntent=ONBOARD, pocUserId=57a19233-305d-439b-8f8c-c884bf13b589
+- Creator C027 taleszoya__: category=Lifestyle, language=English, location=Hyderbad, clientCounterCost=2500, clientFinalIntent=ONBOARD, pocUserId=57a19233-305d-439b-8f8c-c884bf13b589
+- Creator C027 telugutechworld: category=Tech, language=Telugu, location=Hyderbad, clientCounterCost=2500, clientFinalIntent=ONBOARD, pocUserId=57a19233-305d-439b-8f8c-c884bf13b589
+- Creator C027 chaukhat__: category=Home decor, language=English, location=Hyderbad, clientCounterCost=2500, clientFinalIntent=ONBOARD, pocUserId=57a19233-305d-439b-8f8c-c884bf13b589
+- Creator C027 natasha_shrotri: category=Lifestyle, language=English, location=Pune, clientCounterCost=2500, clientFinalIntent=ONBOARD, pocUserId=57a19233-305d-439b-8f8c-c884bf13b589
+- Creator C027 nilaksheesarma: category=Home decor, language=Hinglish, location=Mumbai, clientCounterCost=2500, clientFinalIntent=ONBOARD, pocUserId=57a19233-305d-439b-8f8c-c884bf13b589
+- Creator C027 _akankshaa_rai: category=Lifestyle, language=English, location=Hyderbad, clientCounterCost=2500, clientFinalIntent=ONBOARD, pocUserId=57a19233-305d-439b-8f8c-c884bf13b589
+- Creator C027 sunshine_smyles: category=Lifestyle, language=Telugu, location=Hyderbad, clientCounterCost=2500, clientFinalIntent=ONBOARD, pocUserId=57a19233-305d-439b-8f8c-c884bf13b589
+- Creator C027 thegulabigirl: category=Lifestyle, language=English, location=Pune, clientCounterCost=2500, clientFinalIntent=ONBOARD, pocUserId=57a19233-305d-439b-8f8c-c884bf13b589
+- Creator C027 vaidehi.sarda: category=Lifestyle, language=English, location=Pune, clientCounterCost=2500, clientFinalIntent=ONBOARD, pocUserId=57a19233-305d-439b-8f8c-c884bf13b589
+- Creator C027 _thezeroo: category=Infotainment, language=Telugu, location=Hyderbad, clientCounterCost=2500, clientFinalIntent=ONBOARD, pocUserId=57a19233-305d-439b-8f8c-c884bf13b589
+- Creator C027 aayush_guptaa: category=Lifestyle, language=English, location=Mumbai, clientCounterCost=2500, clientFinalIntent=ONBOARD, pocUserId=57a19233-305d-439b-8f8c-c884bf13b589
+- Creator C027 techsravan: category=Tech, language=Telugu, location=Hyderbad, clientCounterCost=2500, clientFinalIntent=ONBOARD, pocUserId=57a19233-305d-439b-8f8c-c884bf13b589
+- Creator C027 prakashmahajan: category=Lifestyle, language=Marathi, location=Pune, clientCounterCost=2500, clientFinalIntent=ONBOARD, pocUserId=57a19233-305d-439b-8f8c-c884bf13b589
+- Creator C027 rushabh.yt: category=Lifestyle, language=Hinglish, location=Mumbai, clientCounterCost=2500, clientFinalIntent=ONBOARD, pocUserId=57a19233-305d-439b-8f8c-c884bf13b589
+- Creator C027 techwithmahi07: category=Tech, language=Telugu, location=Hyderbad, clientCounterCost=2500, clientFinalIntent=ONBOARD, pocUserId=57a19233-305d-439b-8f8c-c884bf13b589
+- Creator C027 mrvamshitech: category=Tech, language=Telugu, location=Hyderbad, clientCounterCost=2500, clientFinalIntent=ONBOARD, pocUserId=57a19233-305d-439b-8f8c-c884bf13b589
+- Creator C027 himansh_1019: category=Lifestyle, language=English, clientCounterCost=2500, clientFinalIntent=ONBOARD, pocUserId=57a19233-305d-439b-8f8c-c884bf13b589
+- Creator C027 tasvra_tech: category=Tech, language=Hinglish, clientCounterCost=2500, clientFinalIntent=ONBOARD, pocUserId=57a19233-305d-439b-8f8c-c884bf13b589
+- Creator C027 rajive.dhavn: category=Infotainment, language=English, clientCounterCost=2500, clientFinalIntent=ONBOARD, pocUserId=57a19233-305d-439b-8f8c-c884bf13b589
+- Creator C027 kartikkkk.verma: category=Infotainment, language=Hindi, clientCounterCost=2500, clientFinalIntent=ONBOARD, pocUserId=57a19233-305d-439b-8f8c-c884bf13b589
+- Creator C027 the_akv_verse: category=Infotainment, language=English, clientCounterCost=2500, clientFinalIntent=ONBOARD, pocUserId=57a19233-305d-439b-8f8c-c884bf13b589
+- Creator C027 kshitijexplains: category=Infotainment, language=English, clientCounterCost=2500, clientFinalIntent=ONBOARD, pocUserId=57a19233-305d-439b-8f8c-c884bf13b589
+- Creator C027 simpleadornment: category=Lifestyle, language=Hinglish, location=Pune, clientCounterCost=2500, clientFinalIntent=ONBOARD, pocUserId=57a19233-305d-439b-8f8c-c884bf13b589
+- Creator C027 khushisanghavi_28: category=Lifestyle, language=English, location=Mumbai, clientCounterCost=2500, clientFinalIntent=ONBOARD, pocUserId=57a19233-305d-439b-8f8c-c884bf13b589
+- Creator C027 kusumapenumudi: category=Lifestyle, language=English, location=Hyderabad, clientCounterCost=2500, clientFinalIntent=ONBOARD, pocUserId=57a19233-305d-439b-8f8c-c884bf13b589
+- Creator C027 karthikeyan_selvaraj_official: category=Infotainment, language=English, clientCounterCost=2500, clientFinalIntent=ONBOARD, pocUserId=57a19233-305d-439b-8f8c-c884bf13b589
+- Creator C027 anurag_jakhad: category=Infotainment, language=Hindi, clientCounterCost=2500, clientFinalIntent=ONBOARD, pocUserId=57a19233-305d-439b-8f8c-c884bf13b589
+- Creator C027 datbonggal: category=Lifestyle, language=Hinglish, location=Mumbai, clientCounterCost=2500, clientFinalIntent=ONBOARD, pocUserId=57a19233-305d-439b-8f8c-c884bf13b589
+- Creator C027 Anupam Dev: category=Tech, language=Hindi, location=Hyderabad, clientCounterCost=2500, clientFinalIntent=ONBOARD, pocUserId=57a19233-305d-439b-8f8c-c884bf13b589
+- Creator C027 VishwaKethan: category=Tech, language=Telugu, location=Hyderabad, clientCounterCost=2500, clientFinalIntent=ONBOARD, pocUserId=57a19233-305d-439b-8f8c-c884bf13b589
+- Creator C027 SumasriMadira: category=Comic, language=Telugu, location=Hyderabad, clientCounterCost=2500, clientFinalIntent=ONBOARD, pocUserId=57a19233-305d-439b-8f8c-c884bf13b589
+- Creator C027 PriyankaPrakashh: category=Lifestyle, language=Marathi, location=Mumbai, clientCounterCost=2500, clientFinalIntent=ONBOARD, pocUserId=57a19233-305d-439b-8f8c-c884bf13b589
+- Creator C027 VaishnaviKedar8817: category=Comic, language=Marathi, location=Mumbai, clientCounterCost=2500, clientFinalIntent=ONBOARD, pocUserId=57a19233-305d-439b-8f8c-c884bf13b589
+- Creator C027 Satya Tech Telugu: category=Tech, language=Telugu, location=Hyderabad, clientCounterCost=2500, clientFinalIntent=ONBOARD, pocUserId=57a19233-305d-439b-8f8c-c884bf13b589
+- Creator C027 Shruthi Bavisetti: category=Lifestyle, language=Telugu, location=Hyderabad, clientCounterCost=2500, clientFinalIntent=ONBOARD, pocUserId=57a19233-305d-439b-8f8c-c884bf13b589
+- Creator C027 CyberStructor: category=Tech, language=Hindi, clientCounterCost=2500, clientFinalIntent=ONBOARD, pocUserId=57a19233-305d-439b-8f8c-c884bf13b589
+- Creator C027 technoteen2.0: category=Tech, language=Hindi, clientCounterCost=2500, clientFinalIntent=ONBOARD, pocUserId=57a19233-305d-439b-8f8c-c884bf13b589
+- Creator C027 GadgetBhaiOfficial: category=Tech, language=Hindi, clientCounterCost=2500, clientFinalIntent=ONBOARD, pocUserId=57a19233-305d-439b-8f8c-c884bf13b589
+- Creator C027 techdot5: category=Tech, language=Hindi, clientCounterCost=2500, clientFinalIntent=ONBOARD, pocUserId=57a19233-305d-439b-8f8c-c884bf13b589
+- Creator C027 DipakMahajan10: category=Lifestyle, language=Marathi, location=Pune, clientCounterCost=2500, clientFinalIntent=ONBOARD, pocUserId=57a19233-305d-439b-8f8c-c884bf13b589
+- Creator C027 Shobha Shetty: category=Lifestyle, language=Telugu, location=Hyderabad, clientCounterCost=2500, clientFinalIntent=ONBOARD, pocUserId=57a19233-305d-439b-8f8c-c884bf13b589
+- Creator C027 techswami: category=Tech, language=Hindi, clientCounterCost=2500, clientFinalIntent=ONBOARD, pocUserId=57a19233-305d-439b-8f8c-c884bf13b589
+- Creator C027 Walloftech: category=Tech, language=Telugu, clientCounterCost=2500, clientFinalIntent=ONBOARD, pocUserId=57a19233-305d-439b-8f8c-c884bf13b589
+- Creator C027 techstreetoriginal: category=Tech, language=Hindi, clientCounterCost=2500, clientFinalIntent=ONBOARD, pocUserId=57a19233-305d-439b-8f8c-c884bf13b589
+- Creator C027 Shaikhafraaz: category=Tech, language=Hindi, clientCounterCost=2500, clientFinalIntent=ONBOARD, pocUserId=57a19233-305d-439b-8f8c-c884bf13b589
+- Creator C027 CPSAINIOFFICIAL: category=Tech, language=Hindi, clientCounterCost=2500, clientFinalIntent=ONBOARD, pocUserId=57a19233-305d-439b-8f8c-c884bf13b589
+- Creator C027 Justcreativerush: category=Tech, language=Hindi, clientCounterCost=2500, clientFinalIntent=ONBOARD, pocUserId=57a19233-305d-439b-8f8c-c884bf13b589
+- Creator C027 TechRadiattor: category=Tech, language=Hindi, location=Noida, clientCounterCost=2500, clientFinalIntent=ONBOARD, pocUserId=57a19233-305d-439b-8f8c-c884bf13b589
+- Creator C017 mrtechpedia: ONBOARDED, internal 450000, final 450000, 1 deliverables
+- Creator C017 techbites_co: ONBOARDED, internal 90000, final 110000, 2 deliverables
+- Creator C018 Beebom: ONBOARDED, internal 1350000, final 1350000, 2 deliverables
+- Creator C020 swaysserenespace: ONBOARDED, internal 25000, final 28000, 1 deliverables
+- Creator C020 TeluguTech Tuts: ONBOARDED, internal 45000, final 53000, 1 deliverables
+- Creator C020 Tech Report Telugu: ONBOARDED, internal 45000, final 48000, 1 deliverables
+- Creator C014 Akhildstech: ONBOARDED, internal 45000, final 55000, 2 deliverables
+- Creator C016 LoudOliTech: contactPhone=93196 85131, contactEmail=nikhita@museww.com
+- Creator C016 LoudOliTech YT Dedicated https://youtu.be/sdflHPEvM8I?si=m9ssuZG-gwd5XSXH: scriptDocUrl=Loud Oli Tech YTD Video Flow
+- Creator C016 tooharshdhaka: contactPhone=8076 066 837, contactEmail=vaibhav.s@creatorsmela.com
+- Creator C016 tooharshdhaka YT Integrated https://youtu.be/7BJL5Kwhi4s: productStatus=DELIVERED, scriptStatus=APPROVED, scriptDocUrl=Too Harsh WP, contentStatus=APPROVED, liveLink=https://youtu.be/7BJL5Kwhi4s, liveDate=2026-08-15
+- Creator C017 BornCreator: contactPhone=870 008 5481, contactEmail=borncreator@hotmail.com
+- Creator C017 BornCreator YT Dedicated https://youtu.be/455O2zgHheo?si=998IJt5f4a1QGpSM: scriptDocUrl=Born Creator ( Dedicated ) YTD Script
+- Creator C017 BornCreator YT Shorts https://www.youtube.com/shorts/qa3ocWZKlXI: scriptDocUrl=Born Creator YTS
+- Creator C018 geekytamizha: contactPhone=91761 25652, contactEmail=directrixreviews@gmail.com
+- Creator C018 geekytamizha YT Dedicated https://youtu.be/_lwofmVMIK0: scriptDocUrl=Atomberg Intellon vs Urban Company M2 Pro
+- Creator C019 clearbuy1: ONBOARDED, internal 35000, final 45000, 1 deliverables
+- Creator C020 BornCreator: contactPhone=870 008 5481, contactEmail=borncreator@hotmail.com
+- Creator C021 swe_subramani: contactPhone=99443 19216, contactEmail=Sweathaswe761@gmail.com
+- Creator C021 swe_subramani Reel https://www.instagram.com/reel/Ddq49CVzJ3C/?stkn=NjV2bnRzeXA0aHZv: scriptDocUrl=Swe Embark Perfume
+- Creator C021 leemarose10: contactPhone=93614 96494, contactEmail=khushichoudhary@blubox.media
+- Creator C021 leemarose10 Reel https://www.instagram.com/reel/DcakljPpQOi/?igsi=eXc0ODJjdTI1b21q: scriptDocUrl=Leema Embark
+- Creator C022 srideviashok_official: contactPhone=93818 42030, contactEmail=Srideviashok09@gmail.com, payoutInvoiceRaised=true, payoutInvoiceReceived=true
+- Creator C023 akankshatembe: contactPhone=99208 68015, contactEmail=akankshatembe@gmail.com, payoutInvoiceRaised=true, payoutInvoiceReceived=true
+- Creator C023 akankshatembe Reel https://www.instagram.com/reel/Dfmi9y7RUrR/?rpxt=MWp0ZG5wNzUycmoycQ==: scriptDocUrl=Akankasha Tembe
+- Creator C023 akankshahahahaha_: contactPhone=97672 43452, contactEmail=Akankshadeshmukh2512@gmail.com, payoutInvoiceRaised=true, payoutInvoiceReceived=true
+- Creator C023 akankshahahahaha_ Reel https://www.instagram.com/reel/Df7G1VNMKzJ/?lqvp=MWJwemllbWh4eDNhOA==: scriptDocUrl=akankshahahahaha_
+- Creator C001 UtsavTechie: pocUserId=cmuuyip4e0000d7zk3yd2x4bq
+- Creator C001 Prashant Rajput: pocUserId=cmuuyip4e0000d7zk3yd2x4bq
+- Creator C007 varunthemohan: pocUserId=cmuuyip4e0000d7zk3yd2x4bq
+- Creator C007 realsandeepshetty: pocUserId=cmuuyip4e0000d7zk3yd2x4bq
+- Creator C007 Ritik Dubey: pocUserId=cmuuyip4e0000d7zk3yd2x4bq
+- Creator C007 anshuffle: pocUserId=cmuuyip4e0000d7zk3yd2x4bq
+- Creator C007 indoriexplorertech: pocUserId=cmuuyip4e0000d7zk3yd2x4bq
+- Creator C007 pranavdesigns: pocUserId=cmuuyip4e0000d7zk3yd2x4bq
+- Creator C008 Ankur Gulati: pocUserId=cmuuyip4e0000d7zk3yd2x4bq
+- Creator C008 Solar Claps: pocUserId=cmuuyip4e0000d7zk3yd2x4bq
+- Creator C008 kyakharide94: pocUserId=cmuuyip4e0000d7zk3yd2x4bq
+- Creator C015 thecuriouscobra: pocUserId=cmuuyip4e0000d7zk3yd2x4bq
+- Creator C015 Thinketh: quotedCost=75000, clientIntent=ONBOARD, finalQuotedCost=75000, pocUserId=cmuuyip4e0000d7zk3yd2x4bq
+- Creator C015 ibhaveshmanglani: pocUserId=cmuuyip4e0000d7zk3yd2x4bq
+- Creator C017 Buying Facts: quotedCost=175000, clientIntent=ONBOARD, finalQuotedCost=175000, pocUserId=cmuuyip4e0000d7zk3yd2x4bq
+- Creator C017 d4utamil: quotedCost=45000, clientIntent=ONBOARD, finalQuotedCost=45000, clientFinalIntent=ONBOARD, pocUserId=cmuuyip4e0000d7zk3yd2x4bq
+- Creator C017 RohitRajGupta: quotedCost=250000, clientIntent=ONBOARD, finalQuotedCost=250000, pocUserId=cmuuyip4e0000d7zk3yd2x4bq
+- Creator C017 RohitRajGupta YT Dedicated https://www.youtube.com/watch?v=__srt4z0qSQ: contentStatus=APPROVED
+- Creator C017 UtsavTechie: quotedCost=200000, clientIntent=ONBOARD, finalQuotedCost=200000, pocUserId=cmuuyip4e0000d7zk3yd2x4bq
+- Creator C017 UtsavTechie YT Dedicated https://www.youtube.com/watch?v=iCFHXV92m8A: contentStatus=APPROVED
+- Creator C019 Ankur Gulati: location=Delhi, contactPhone=81303 99400
+- Creator C019 Ankur Gulati YT Dedicated https://www.youtube.com/watch?v=pLSnf_SI1Io: productStatus=DELIVERED
+- Creator C019 Bhavesh_Rai: category=Tech, language=Hindi, location=Rishhikesh, contactPhone=88844 64278
+- Creator C019 Bhavesh_Rai YT Dedicated: productStatus=DELIVERED, liveDate=2026-11-29
+- Creator C019 Techie Feed Tamil: SHORTLISTED, internal 45000, final —, 1 deliverables
+- Creator C014 clearbuy1: location=Hyderabad, contactPhone=76709 75025
+- Creator C014 Solar Claps: location=Kolkatta, contactPhone=99688 87730
+- Creator C014 Solar Claps YT Dedicated: scriptDocUrl=https://docs.google.com/document/d/1YAFgTYTljCakM23xbi9crU1C
+- Creator C014 Solar Claps YT Shorts: scriptDocUrl=https://docs.google.com/document/d/1vj1EyIfhLwOmwPjYhZ3LraMZ
+- Creator C014 V4VIDEOS: location=Lucknow, contactPhone=77860 55047
+- Creator C014 TechieFeedTamil: location=Chennai, contactPhone=98435 30829
+- Creator C014 TechieFeedTamil YT Dedicated: productStatus=DELIVERED, scriptStatus=SENT_FOR_APPROVAL, scriptDocUrl=Atomberg Aris Contour vs Aris Gladius
+- Creator C014 TechieFeedTamil YT Shorts: productStatus=DELIVERED, scriptStatus=SENT_FOR_APPROVAL
+- Creator C014 BeforePurchasing: location=Gurgaon, contactPhone=85128 01543
+- Creator C014 BeforePurchasing YT Dedicated: productStatus=ORDERED
+- Creator C014 BeforePurchasing YT Shorts: productStatus=ORDERED
+- Creator C014 Gadget One: location=kottakkal, contactPhone=751 035 7001
+- Creator C014 telugutechtv: location=Hyderabad, contactPhone=76709 75025
+- Creator C014 telugutechtv YT Dedicated: productStatus=ORDERED, scriptStatus=SENT_FOR_APPROVAL
+- Creator C014 telugutechtv YT Shorts: productStatus=ORDERED
+- Creator C025 vibewithshrushti: SHORTLISTED, internal 2500, final —, 1 deliverables
+- Creator C025 saniaaaaa18_: SHORTLISTED, internal 20000, final —, 1 deliverables
+- Creator C025 sip_alchemy_: SHORTLISTED, internal 6000, final —, 1 deliverables
+- Creator C021 sinchna: SHORTLISTED, internal —, final —, 1 deliverables
+- Creator C020 V4 VIDEOS: SHORTLISTED, internal —, final —, 1 deliverables
+- Creator C015 BornCreator: ONBOARDED, internal 480000, final 500000, 7 deliverables
+- Creator C015 Jayant Mundhra: ONBOARDED, internal 350000, final 350000, 2 deliverables
+- Creator C015 Urban Rasoi: ONBOARDED, internal 60000, final 80000, 0 deliverables
+- Creator C015 ElectronicsVala: ONBOARDED, internal 30000, final 50000, 0 deliverables
+- Creator C001 SwankyAbhi: ONBOARDED, internal 100000, final 120000, 3 deliverables
+- Creator C002 jigisha_j: ONBOARDED, internal 240000, final 240000, 1 deliverables
+- Creator C002 anshikakaurs: ONBOARDED, internal 90000, final 90000, 1 deliverables
+- Creator C002 rizaaali_: ONBOARDED, internal 50000, final 70000, 1 deliverables
+- Creator C003 mohitbalani: ONBOARDED, internal 150000, final 150000, 1 deliverables
+- Creator C004 VimalChintapatla: ONBOARDED, internal 100000, final 185000, 2 deliverables
+- Creator C004 The Grapevine: ONBOARDED, internal 160000, final 195000, 2 deliverables
+- Creator C004 Tech Singh: ONBOARDED, internal 120000, final 160000, 2 deliverables
+- Creator C004 Tech Dreams: ONBOARDED, internal 350000, final 350000, 2 deliverables
+- Creator C016 Dealfixkaro: ONBOARDED, internal 28000, final 30000, 1 deliverables
+- Creator C016 TechUnboxing007: ONBOARDED, internal 150000, final 150000, 1 deliverables
+- Creator C025 tannoob: ONBOARDED, internal 20000, final 24000, 1 deliverables
+- Creator C025 tanmay_chavan46: ONBOARDED, internal 25000, final 30000, 1 deliverables
+- Creator C025 maheshhhh_gite: ONBOARDED, internal 20000, final 30000, 1 deliverables
+- Creator C026 smilewithvaibhav: ONBOARDED, internal 3000, final 10000, 1 deliverables
+- Creator C026 official.incredibleduo: ONBOARDED, internal 15000, final 35000, 1 deliverables
+- Creator C003 SimplifyYourSpace: ONBOARDED, internal 250000, final 280000, 1 deliverables
+- Team C019 Rajdeep Deepak More (IR Executive)
+
+## Conflicts (panel kept)
+
+- Campaign C005 Atomberg NutriBlender: clientWebsiteUrl panel "https://atomberg.com/products/atomberg-zephyr-nutri-blender" vs sheet "https://atomberg.com/"
+- Campaign C005 Atomberg NutriBlender: productCategory panel "Kitchen & Home Appliances" vs sheet "Nutriblender"
+- Campaign C005 Atomberg NutriBlender: financeFeeType panel "PERCENTAGE" vs sheet "RETAINER"
+- Campaign C005 Atomberg NutriBlender: startDate panel "2026-11-24" vs sheet "2026-10-03"
+- Campaign C009 Luxury Fan: brief panel "Interior / architect profiles for new fan launch of Atomberg" vs sheet "Creator: 1, Deliverables: 1 IGR + 1 MUR"
+- Campaign C009 Luxury Fan: startDate panel "2026-11-25" vs sheet "2026-10-28"
+- Campaign C013 SliceUPI: brief panel "Delievrables: 1 Non Collab Reel + 1 Repost story + LIB 7 day" vs sheet "Creators: 2, Deliverables: 1 IGR + 1 Story Repost + LIB 7 da"
+- Campaign C013 SliceUPI: startDate panel "2026-11-25" vs sheet "2026-11-22"
+- Campaign C014 Ceiling Fan - SOV: campaignObjective panel "SOV" vs sheet "Awareness"
+- Campaign C014 Ceiling Fan - SOV: brief panel "Tech Creators for building SOV. Deliverables: YTD + YTS" vs sheet "Creators: 7, Deliverables: YTD + YTS"
+- Campaign C014 Ceiling Fan - SOV: startDate panel "2026-11-25" vs sheet "2026-11-19"
+- Campaign C019 Water Purifer  (OCT/NOV): productCategory panel "Kitchen & Home Appliances" vs sheet "Water Purifer"
+- Campaign C019 Water Purifer  (OCT/NOV): financeFeeType panel "PERCENTAGE" vs sheet "RETAINER"
+- Campaign C024 Solved Skin Onam & Rakhi: productUrls panel "["https://thesolvedskin.com/products/rapid-clear-facewash","" vs sheet "["https://thesolvedskin.com/products/rapid-clear-facewash",""
+- Creator C005 natashaagandhi: category panel "Food" vs sheet "Chef"
+- Creator C005 natashaagandhi: language panel "English" vs sheet "Hindi"
+- Creator C005 natashaagandhi Collab Reel https://www.instagram.com/reels/DeEgM2XshqF/: liveDate panel "2026-11-24" vs sheet "2026-10-03"
+- Creator C023 abhinav_thul: POC panel "Abhishek Anant Bhat" vs sheet "Bini Aji"
+- Creator C005 Urban Rasoi: category panel "Home & Decor" vs sheet "Product Review"
+- Creator C015 Thinketh: internalCost panel "130000" vs sheet "65000"
+- Creator C017 Buying Facts: internalCost panel "350000" vs sheet "175000"
+- Creator C019 Ankur Gulati: internalCost panel "85000" vs sheet "120000"
+- Creator C019 Ankur Gulati YT Dedicated https://www.youtube.com/watch?v=pLSnf_SI1Io: liveDate panel "2026-11-23" vs sheet "2026-11-22"
+- Creator C014 clearbuy1: category panel "Tech" vs sheet "Home Appliances"
+- Creator C014 clearbuy1: POC panel "Rajdeep Deepak More" vs sheet "Abhishek  Malghe"
+- Creator C014 Solar Claps: category panel "Tech" vs sheet "Home Appliances"
+- Creator C014 Solar Claps: POC panel "Rajdeep Deepak More" vs sheet "Abhishek  Malghe"
+- Creator C014 Solar Claps YT Dedicated: scriptStatus panel "CONCEPT_DEVELOPMENT" vs sheet "SENT_FOR_APPROVAL"
+- Creator C014 Solar Claps YT Shorts: scriptStatus panel "CONCEPT_DEVELOPMENT" vs sheet "SENT_FOR_APPROVAL"
+- Creator C014 V4VIDEOS: category panel "Tech" vs sheet "Home Appliances"
+- Creator C014 V4VIDEOS: POC panel "Rajdeep Deepak More" vs sheet "Abhishek  Malghe"
+- Creator C014 BeforePurchasing: category panel "Tech" vs sheet "Home Appliances"
+- Creator C014 BeforePurchasing: language panel "Tamil" vs sheet "Hindi"
+
+## Can't be placed
+
+- Shortlist "sinchna": no campaign code
+- Shortlist "dhanshribodhe_": no campaign code
+- Shortlist "Review Mart": no campaign code
+- Onboarding "Review Mart" YT Dedicated: no campaign code
+- Shortlist C025 ayyy_aadi: POC "Samiksha" has no panel login
+- Shortlist C025 realsandeepshetty: POC "Samiksha" has no panel login
+- Shortlist C025 upasana_ahah: POC "Samiksha" has no panel login
+- Shortlist C025 risshhh.explores: POC "Samiksha" has no panel login
+- Shortlist C025 guneetsharmavlogs: POC "Aalya" has no panel login
+- Shortlist C025 swativatssa: POC "Aalya" has no panel login
+- Shortlist C026 paik_didi_: POC "Samiksha" has no panel login
+- Shortlist C026 bhaukal_macha_do: POC "Samiksha" has no panel login
+- Shortlist C021 dr._nisarga_ms_gowda: POC "Abhishek" has no panel login
+- Shortlist C017 mrtechpedia: POC "Samiksha" has no panel login
+- Shortlist C017 techbites_co: POC "Samiksha" has no panel login
+- Onboarding C018 TeluguTech Tuts (1 rows): creator not on the Shortlist tab
+- Onboarding C005 Budget Gadget Tamil (2 rows): creator not on the Shortlist tab
+- Onboarding C006 Techie Feed Tamil (2 rows): creator not on the Shortlist tab
+- Onboarding C007 Tamil Today Tech (2 rows): creator not on the Shortlist tab
+- Onboarding C008 LoudOliTech (2 rows): creator not on the Shortlist tab
+- Onboarding C016 Urban Rasoi (1 rows): creator not on the Shortlist tab
+- Onboarding C016 ElectronicsVala (2 rows): creator not on the Shortlist tab
+- Onboarding C008 GTlab1 (1 rows): creator not on the Shortlist tab
+- Onboarding C014 GadgetOneMalyalam (2 rows): creator not on the Shortlist tab
+- Onboarding C025 dhanshribodhe_ (1 rows): creator not on the Shortlist tab
+- Creator Payouts C016 JayarajGNath ₹100,000: creator not on the Shortlist tab for that campaign

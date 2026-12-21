@@ -1,0 +1,2293 @@
+{
+ "at": "2026-12-21T10:49:04.713Z",
+ "created": [
+  {
+   "model": "campaignPlatformLanguageRequirement",
+   "id": "cmxx5k3l100011357n124htn7"
+  },
+  {
+   "model": "campaignPlatformBrief",
+   "id": "cmxx5k3u700031357iom80zks"
+  },
+  {
+   "model": "campaignPlatformLanguageRequirement",
+   "id": "cmxx5k48b00061357z80lixyh"
+  },
+  {
+   "model": "campaignPlatformLanguageRequirement",
+   "id": "cmxx5k49j00081357xycin40a"
+  },
+  {
+   "model": "campaignPlatformLanguageRequirement",
+   "id": "cmxx5k4b8000a1357o43ncoqq"
+  },
+  {
+   "model": "campaignPlatformBrief",
+   "id": "cmxx5k4ct000c13577vy1rb3l"
+  },
+  {
+   "model": "campaignPlatformBrief",
+   "id": "cmxx5k4sr000h1357twpppc6u"
+  },
+  {
+   "model": "creator",
+   "id": "cmxx5k6ou000o1357aqe7jtgm"
+  },
+  {
+   "model": "shortlistDeliverable",
+   "id": "cmxx5ka0a000u13577sre6eoc"
+  },
+  {
+   "model": "creator",
+   "id": "cmxx5kc2o000x13576o6fbgdo"
+  },
+  {
+   "model": "creator",
+   "id": "cmxx5kc88001c1357b3xtp4hm"
+  },
+  {
+   "model": "creator",
+   "id": "cmxx5kcb8001j13571lrmbhg3"
+  },
+  {
+   "model": "creator",
+   "id": "cmxx5kce8001q1357oj43ioa8"
+  },
+  {
+   "model": "creator",
+   "id": "cmxx5kcv0001x1357qjbawv2q"
+  },
+  {
+   "model": "creator",
+   "id": "cmxx5kd1v00241357tc5iiiav"
+  },
+  {
+   "model": "creator",
+   "id": "cmxx5kd71002f135757kvt8qk"
+  },
+  {
+   "model": "creator",
+   "id": "cmxx5kdd3002o1357buvs26qe"
+  },
+  {
+   "model": "shortlistDeliverable",
+   "id": "cmxx5kef7002u1357fxqg9f78"
+  },
+  {
+   "model": "creator",
+   "id": "cmxx5kf3i002x1357r3f7kjvw"
+  },
+  {
+   "model": "creator",
+   "id": "cmxx5kfbg00381357fpn74oe6"
+  },
+  {
+   "model": "creator",
+   "id": "cmxx5khea003f13577m8qdpzr"
+  },
+  {
+   "model": "creator",
+   "id": "cmxx5khik003m1357had3barz"
+  },
+  {
+   "model": "creator",
+   "id": "cmxx5khmr003t1357kpobqs8z"
+  },
+  {
+   "model": "creator",
+   "id": "cmxx5kj9n00401357rw1hf98t"
+  },
+  {
+   "model": "creator",
+   "id": "cmxx5kjkk004513570hmk0ka5"
+  },
+  {
+   "model": "creator",
+   "id": "cmxx5krca004g135736dmoxh5"
+  },
+  {
+   "model": "creator",
+   "id": "cmxx5krei004n1357av9wjwsi"
+  },
+  {
+   "model": "creator",
+   "id": "cmxx5kri4004y1357kycs2agw"
+  },
+  {
+   "model": "creator",
+   "id": "cmxx5krlk00591357dhaegsqx"
+  },
+  {
+   "model": "creator",
+   "id": "cmxx5krrg005g1357gb8460xg"
+  },
+  {
+   "model": "creator",
+   "id": "cmxx5krwl005n1357hnebxtq6"
+  },
+  {
+   "model": "creator",
+   "id": "cmxx5kryw005u1357ca38krkp"
+  },
+  {
+   "model": "creator",
+   "id": "cmxx5ku4h00651357wb7u3dtj"
+  },
+  {
+   "model": "creator",
+   "id": "cmxx5kxta006c1357dxc38865"
+  },
+  {
+   "model": "creator",
+   "id": "cmxx5kxwe006j1357sp0h4nl0"
+  },
+  {
+   "model": "creator",
+   "id": "cmxx5kxzo006q1357z7fn6413"
+  },
+  {
+   "model": "creator",
+   "id": "cmxx5ky2w006x13578v0eq20n"
+  },
+  {
+   "model": "creator",
+   "id": "cmxx5ky5l007413574g9zgtfo"
+  },
+  {
+   "model": "creator",
+   "id": "cmxx5ky8h007b1357b31pj7kz"
+  },
+  {
+   "model": "creator",
+   "id": "cmxx5kylx00861357v1j4o0zp"
+  },
+  {
+   "model": "creator",
+   "id": "cmxx5kyyx008h1357jp2bx6pn"
+  },
+  {
+   "model": "creator",
+   "id": "cmxx5kz3t008m1357dr3d4w6p"
+  },
+  {
+   "model": "creator",
+   "id": "cmxx5kz8y008t1357mc9tearv"
+  },
+  {
+   "model": "creator",
+   "id": "cmxx5kzji00961357pb7k6fuv"
+  },
+  {
+   "model": "creator",
+   "id": "cmxx5kzrm009d135788ol6yrk"
+  },
+  {
+   "model": "creator",
+   "id": "cmxx5kzzd009k1357q8j6h9ma"
+  },
+  {
+   "model": "creator",
+   "id": "cmxx5l03v009r1357wry5cbnz"
+  },
+  {
+   "model": "creator",
+   "id": "cmxx5l06s009y1357m0q3b5l2"
+  },
+  {
+   "model": "creator",
+   "id": "cmxx5l0c400a913578ieqwp1k"
+  },
+  {
+   "model": "creator",
+   "id": "cmxx5l0g000ak1357u9xwk2t4"
+  },
+  {
+   "model": "creator",
+   "id": "cmxx5l0jq00av13572kcxdpih"
+  },
+  {
+   "model": "creator",
+   "id": "cmxx5l0nu00b6135738bd0i2c"
+  },
+  {
+   "model": "creator",
+   "id": "cmxx5l0rk00bf1357xc3b7lj2"
+  },
+  {
+   "model": "creator",
+   "id": "cmxx5l0zs00bo1357efs39rvw"
+  },
+  {
+   "model": "creator",
+   "id": "cmxx5l12p00bv13570tnrj1sr"
+  },
+  {
+   "model": "creator",
+   "id": "cmxx5l17200c21357a061nvr2"
+  },
+  {
+   "model": "creator",
+   "id": "cmxx5l1f100c91357bvnh8qvp"
+  },
+  {
+   "model": "creator",
+   "id": "cmxx5l1l100cg1357u35kf13o"
+  },
+  {
+   "model": "creator",
+   "id": "cmxx5l1oi00cn1357u9ilhd2v"
+  },
+  {
+   "model": "creator",
+   "id": "cmxx5l2fp00cu1357kczncagv"
+  },
+  {
+   "model": "campaignTeamMember",
+   "id": "cmxx5l2qb00d01357jfyjmb6i"
+  }
+ ],
+ "updates": [
+  {
+   "model": "campaign",
+   "id": "cmwucwrld00011to82617wvpu",
+   "before": {
+    "sku": null,
+    "financeAgencyFeePercent": null,
+    "budgetQuoted": null,
+    "brief": null
+   }
+  },
+  {
+   "model": "campaign",
+   "id": "cmwvz6rut0001fddb4wwiu25m",
+   "before": {
+    "productCategory": null,
+    "sku": null,
+    "financeAgencyFeePercent": null
+   }
+  },
+  {
+   "model": "campaign",
+   "id": "cmww51aa80001qq0cumamdxtn",
+   "before": {
+    "productCategory": null,
+    "sku": null,
+    "financeAgencyFeePercent": null
+   }
+  },
+  {
+   "model": "campaign",
+   "id": "cmww5e41c000131qpyjpgcn9d",
+   "before": {
+    "productCategory": null,
+    "sku": null,
+    "productUrls": null,
+    "productUrl": null,
+    "financeAgencyFeePercent": null
+   }
+  },
+  {
+   "model": "campaign",
+   "id": "cmwow5mqv0001w250zq7uticy",
+   "before": {
+    "campaignObjective": null,
+    "clientWebsiteUrl": null,
+    "productUrls": null,
+    "productUrl": null,
+    "financeAgencyFeePercent": null,
+    "budgetQuoted": null
+   }
+  },
+  {
+   "model": "campaignPlatformBrief",
+   "id": "cmwylrpl100045te6d5r0ua08",
+   "before": {
+    "budgetPerCreatorMin": null,
+    "budgetPerCreatorMax": null,
+    "totalCreatorsRequired": null
+   }
+  },
+  {
+   "model": "campaignPlatformBrief",
+   "id": "cmwow5mqv0002w250bri1u00d",
+   "before": {
+    "category": null,
+    "deliverables": null,
+    "budgetPerCreatorMin": null,
+    "budgetPerCreatorMax": null,
+    "totalCreatorsRequired": null
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwylrptt00065te69w1vy5nq",
+   "before": {
+    "contactEmail": null,
+    "quotedCost": null,
+    "clientIntent": null,
+    "finalQuotedCost": null,
+    "pocUserId": null,
+    "payoutInvoiceRaised": false,
+    "payoutInvoiceReceived": false
+   }
+  },
+  {
+   "model": "deliverable",
+   "id": "cmwylrpwy00085te6najxm573",
+   "before": {
+    "scriptDocUrl": null
+   }
+  },
+  {
+   "model": "deliverable",
+   "id": "cmwylrqun000a5te68763tzh2",
+   "before": {
+    "scriptDocUrl": null
+   }
+  },
+  {
+   "model": "deliverable",
+   "id": "cmwylrqxa000c5te6z6e0500k",
+   "before": {
+    "scriptDocUrl": null
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwylrr0f000i5te6gj54i83l",
+   "before": {
+    "quotedCost": null,
+    "clientIntent": null,
+    "finalQuotedCost": null,
+    "pocUserId": null,
+    "payoutInvoiceRaised": false,
+    "payoutInvoiceReceived": false,
+    "payoutPaymentStatus": "NOT_STARTED"
+   }
+  },
+  {
+   "model": "deliverable",
+   "id": "cmwylrr19000k5te6yqx50h30",
+   "before": {
+    "scriptDocUrl": null
+   }
+  },
+  {
+   "model": "deliverable",
+   "id": "cmwylrr1y000m5te6vz340538",
+   "before": {
+    "scriptDocUrl": null
+   }
+  },
+  {
+   "model": "deliverable",
+   "id": "cmwylrr4p000o5te6vl3vmzf1",
+   "before": {
+    "scriptDocUrl": null
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwylruep005n5te6pnmt2c9r",
+   "before": {
+    "quotedCost": null,
+    "clientIntent": null,
+    "finalQuotedCost": null,
+    "pocUserId": null,
+    "payoutInvoiceRaised": false,
+    "payoutInvoiceReceived": false,
+    "payoutPaymentStatus": "NOT_STARTED"
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwylrui4005x5te6w47mnhd9",
+   "before": {
+    "quotedCost": null,
+    "clientIntent": null,
+    "finalQuotedCost": null,
+    "pocUserId": null,
+    "payoutInvoiceRaised": false,
+    "payoutInvoiceReceived": false,
+    "payoutPaymentStatus": "NOT_STARTED"
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwylrung00675te6wxt10uiw",
+   "before": {
+    "quotedCost": null,
+    "clientIntent": null,
+    "finalQuotedCost": null,
+    "pocUserId": null,
+    "payoutInvoiceRaised": false,
+    "payoutInvoiceReceived": false,
+    "payoutPaymentStatus": "NOT_STARTED"
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwylruuc006h5te6r7yjjesi",
+   "before": {
+    "quotedCost": null,
+    "clientIntent": null,
+    "finalQuotedCost": null,
+    "pocUserId": null,
+    "payoutInvoiceRaised": false,
+    "payoutInvoiceReceived": false,
+    "payoutPaymentStatus": "NOT_STARTED"
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwylrux3006r5te6hsmu6zhy",
+   "before": {
+    "quotedCost": null,
+    "clientIntent": null,
+    "finalQuotedCost": null,
+    "pocUserId": null,
+    "payoutInvoiceRaised": false,
+    "payoutInvoiceReceived": false,
+    "payoutPaymentStatus": "NOT_STARTED"
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwyls7d000r25te6abypq4fm",
+   "before": {
+    "quotedCost": null,
+    "clientIntent": null,
+    "finalQuotedCost": null,
+    "pocUserId": null,
+    "payoutInvoiceRaised": false,
+    "payoutInvoiceReceived": false,
+    "payoutPaymentStatus": "NOT_STARTED"
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwyls7eb00r85te6sxsyxzk4",
+   "before": {
+    "quotedCost": null,
+    "clientIntent": null,
+    "finalQuotedCost": null,
+    "pocUserId": null,
+    "payoutInvoiceRaised": false,
+    "payoutInvoiceReceived": false,
+    "payoutPaymentStatus": "NOT_STARTED"
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwylrtki004g5te6jwxhy6yc",
+   "before": {
+    "quotedCost": null,
+    "clientIntent": null,
+    "finalQuotedCost": null,
+    "pocUserId": null,
+    "payoutInvoiceRaised": false,
+    "payoutInvoiceReceived": false,
+    "payoutPaymentStatus": "NOT_STARTED"
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwylrtuf004q5te6ts72h69u",
+   "before": {
+    "quotedCost": null,
+    "clientIntent": null,
+    "finalQuotedCost": null,
+    "pocUserId": null,
+    "payoutInvoiceRaised": false,
+    "payoutInvoiceReceived": false,
+    "payoutPaymentStatus": "NOT_STARTED"
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwyls4zn00na5te6cainv68p",
+   "before": {
+    "quotedCost": null,
+    "clientIntent": null,
+    "finalQuotedCost": null,
+    "pocUserId": null,
+    "payoutInvoiceRaised": false,
+    "payoutInvoiceReceived": false,
+    "payoutPaymentStatus": "NOT_STARTED"
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwyls50t00ng5te6ogr3mste",
+   "before": {
+    "quotedCost": null,
+    "clientIntent": null,
+    "finalQuotedCost": null,
+    "pocUserId": null,
+    "payoutInvoiceRaised": false,
+    "payoutInvoiceReceived": false,
+    "payoutPaymentStatus": "NOT_STARTED"
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwyls53k00nm5te6lgofzo70",
+   "before": {
+    "quotedCost": null,
+    "clientIntent": null,
+    "finalQuotedCost": null,
+    "pocUserId": null,
+    "payoutInvoiceRaised": false,
+    "payoutInvoiceReceived": false,
+    "payoutPaymentStatus": "NOT_STARTED"
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwyls55700ns5te6z3c130rf",
+   "before": {
+    "quotedCost": null,
+    "clientIntent": null,
+    "finalQuotedCost": null,
+    "pocUserId": null,
+    "payoutInvoiceRaised": false,
+    "payoutInvoiceReceived": false,
+    "payoutPaymentStatus": "NOT_STARTED"
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwyls57n00ny5te6a2a9iobe",
+   "before": {
+    "quotedCost": null,
+    "clientIntent": null,
+    "finalQuotedCost": null,
+    "pocUserId": null,
+    "payoutInvoiceRaised": false,
+    "payoutInvoiceReceived": false,
+    "payoutPaymentStatus": "NOT_STARTED"
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwyls5mb00ox5te6c9endan5",
+   "before": {
+    "quotedCost": null,
+    "clientIntent": null,
+    "finalQuotedCost": null,
+    "pocUserId": null,
+    "payoutInvoiceRaised": false,
+    "payoutInvoiceReceived": false,
+    "payoutPaymentStatus": "NOT_STARTED"
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwyls5rx00p35te6uofv2mko",
+   "before": {
+    "quotedCost": null,
+    "clientIntent": null,
+    "finalQuotedCost": null,
+    "pocUserId": null,
+    "payoutInvoiceRaised": false,
+    "payoutInvoiceReceived": false,
+    "payoutPaymentStatus": "NOT_STARTED"
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwyls5v300p95te62rg008x1",
+   "before": {
+    "quotedCost": null,
+    "clientIntent": null,
+    "finalQuotedCost": null,
+    "pocUserId": null,
+    "payoutInvoiceRaised": false,
+    "payoutInvoiceReceived": false,
+    "payoutPaymentStatus": "NOT_STARTED"
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwylrrad000u5te69gjzaelq",
+   "before": {
+    "contactPhone": null,
+    "contactEmail": null,
+    "payoutPaymentStatus": "NOT_STARTED"
+   }
+  },
+  {
+   "model": "deliverable",
+   "id": "cmwylrrau000w5te6bblhd8hz",
+   "before": {
+    "scriptDocUrl": null
+   }
+  },
+  {
+   "model": "deliverable",
+   "id": "cmwylrrbn000y5te65woac356",
+   "before": {
+    "scriptDocUrl": null
+   }
+  },
+  {
+   "model": "deliverable",
+   "id": "cmwylrrci00105te6okjn71ca",
+   "before": {
+    "scriptDocUrl": null
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwylrrn300185te65i3mpizs",
+   "before": {
+    "contactPhone": null,
+    "contactEmail": null
+   }
+  },
+  {
+   "model": "deliverable",
+   "id": "cmwylrrnz001a5te6cojg1f7y",
+   "before": {
+    "scriptDocUrl": null
+   }
+  },
+  {
+   "model": "deliverable",
+   "id": "cmwylrrqh001c5te6pjq1ovjb",
+   "before": {
+    "scriptDocUrl": null
+   }
+  },
+  {
+   "model": "deliverable",
+   "id": "cmwylrrro001e5te6k9mdu2uf",
+   "before": {
+    "scriptDocUrl": null
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwylrt9k003z5te669kacnp9",
+   "before": {
+    "contactPhone": null,
+    "contactEmail": null,
+    "clientFinalIntent": null
+   }
+  },
+  {
+   "model": "deliverable",
+   "id": "cmwylrta100415te62wye592e",
+   "before": {
+    "scriptDocUrl": null
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwylrtdl00455te6hjv7ebc8",
+   "before": {
+    "contactPhone": null,
+    "contactEmail": null,
+    "clientFinalIntent": null,
+    "payoutPaymentStatus": "NOT_STARTED"
+   }
+  },
+  {
+   "model": "deliverable",
+   "id": "cmwylrtfy00475te6y8v7pr2d",
+   "before": {
+    "scriptDocUrl": null
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwylrv0h00715te66te24hq9",
+   "before": {
+    "contactPhone": null,
+    "contactEmail": null,
+    "clientFinalIntent": null
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwylrv44007b5te6mx5k10d9",
+   "before": {
+    "contactPhone": null,
+    "contactEmail": null,
+    "clientFinalIntent": null,
+    "payoutPaymentStatus": "NOT_STARTED"
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwylrv7u007l5te6zg1r6trg",
+   "before": {
+    "contactPhone": null,
+    "contactEmail": null,
+    "clientFinalIntent": null,
+    "payoutPaymentStatus": "NOT_STARTED"
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwylrvc8007v5te6m0sy157c",
+   "before": {
+    "contactPhone": null,
+    "contactEmail": null,
+    "clientFinalIntent": null
+   }
+  },
+  {
+   "model": "deliverable",
+   "id": "cmwylrvco007x5te6hl72gx07",
+   "before": {
+    "scriptDocUrl": null
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwylrvf400855te6d4xotke2",
+   "before": {
+    "contactPhone": null,
+    "contactEmail": null,
+    "clientFinalIntent": null
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwucypb20001gw83k1v199mb",
+   "before": {
+    "contactPhone": null,
+    "contactEmail": null,
+    "quotedCost": null,
+    "clientIntent": null,
+    "usageDurationDays": null,
+    "payoutInvoiceRaised": false,
+    "payoutInvoiceReceived": false,
+    "payoutPaymentStatus": "NOT_STARTED"
+   }
+  },
+  {
+   "model": "deliverable",
+   "id": "cmwud02d6000c81aptyyx9m6n",
+   "before": {
+    "productStatus": null,
+    "scriptStatus": null,
+    "scriptDocUrl": null
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwylryol00cy5te6exon4dbh",
+   "before": {
+    "contactPhone": null,
+    "contactEmail": null,
+    "clientFinalIntent": null
+   }
+  },
+  {
+   "model": "deliverable",
+   "id": "cmwylryph00d05te6fieohtm0",
+   "before": {
+    "scriptDocUrl": null
+   }
+  },
+  {
+   "model": "deliverable",
+   "id": "cmwylryq000d25te67yag4yaf",
+   "before": {
+    "scriptDocUrl": null
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwylryro00d85te66nnhfb0a",
+   "before": {
+    "contactPhone": null,
+    "contactEmail": null,
+    "clientFinalIntent": null
+   }
+  },
+  {
+   "model": "deliverable",
+   "id": "cmwylrys400da5te63hms1cku",
+   "before": {
+    "scriptDocUrl": null
+   }
+  },
+  {
+   "model": "deliverable",
+   "id": "cmwylrysy00dc5te6kzubs5i5",
+   "before": {
+    "scriptDocUrl": null
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwyls09900f85te6xnaadz6i",
+   "before": {
+    "contactPhone": null,
+    "contactEmail": null,
+    "clientFinalIntent": null
+   }
+  },
+  {
+   "model": "deliverable",
+   "id": "cmwyls0bj00fa5te6d14kjmvo",
+   "before": {
+    "scriptDocUrl": null
+   }
+  },
+  {
+   "model": "deliverable",
+   "id": "cmwyls0cn00fc5te6ral519u6",
+   "before": {
+    "scriptDocUrl": null
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwyls0et00fi5te6y8iaekme",
+   "before": {
+    "contactPhone": null,
+    "contactEmail": null,
+    "clientFinalIntent": null,
+    "payoutPaymentStatus": "NOT_STARTED"
+   }
+  },
+  {
+   "model": "deliverable",
+   "id": "cmwyls0ff00fk5te6x1gu7h7t",
+   "before": {
+    "scriptDocUrl": null
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwylrx0h00ai5te6xvu8dofa",
+   "before": {
+    "quotedCost": null,
+    "clientIntent": null,
+    "finalQuotedCost": null,
+    "pocUserId": null,
+    "payoutInvoiceRaised": false,
+    "payoutInvoiceReceived": false,
+    "payoutPaymentStatus": "NOT_STARTED"
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwylrx4g00ao5te6bt5kflr4",
+   "before": {
+    "quotedCost": null,
+    "clientIntent": null,
+    "finalQuotedCost": null,
+    "pocUserId": null,
+    "payoutInvoiceRaised": false,
+    "payoutInvoiceReceived": false,
+    "payoutPaymentStatus": "NOT_STARTED"
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwylrx5w00au5te667004okl",
+   "before": {
+    "quotedCost": null,
+    "clientIntent": null,
+    "finalQuotedCost": null,
+    "pocUserId": null,
+    "payoutInvoiceRaised": false,
+    "payoutInvoiceReceived": false,
+    "payoutPaymentStatus": "NOT_STARTED"
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwylrxa800b05te62l6duqpw",
+   "before": {
+    "quotedCost": null,
+    "clientIntent": null,
+    "finalQuotedCost": null,
+    "pocUserId": null,
+    "payoutInvoiceRaised": false,
+    "payoutInvoiceReceived": false,
+    "payoutPaymentStatus": "NOT_STARTED"
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwylrxjp00ba5te6drf6ih8n",
+   "before": {
+    "quotedCost": null,
+    "clientIntent": null,
+    "finalQuotedCost": null,
+    "pocUserId": null,
+    "payoutInvoiceRaised": false,
+    "payoutInvoiceReceived": false,
+    "payoutPaymentStatus": "NOT_STARTED"
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwylrxm900bg5te63d0wi5ab",
+   "before": {
+    "quotedCost": null,
+    "clientIntent": null,
+    "finalQuotedCost": null,
+    "pocUserId": null,
+    "payoutInvoiceRaised": false,
+    "payoutInvoiceReceived": false,
+    "payoutPaymentStatus": "NOT_STARTED"
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwyls4k000mn5te6urle6anc",
+   "before": {
+    "clientIntent": null,
+    "finalQuotedCost": null,
+    "payoutInvoiceRaised": false,
+    "payoutInvoiceReceived": false,
+    "payoutPaymentStatus": "NOT_STARTED"
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwylrvim008f5te6lm71u6m9",
+   "before": {
+    "quotedCost": null,
+    "clientIntent": null,
+    "finalQuotedCost": null,
+    "pocUserId": null,
+    "payoutInvoiceRaised": false,
+    "payoutInvoiceReceived": false,
+    "payoutPaymentStatus": "NOT_STARTED"
+   }
+  },
+  {
+   "model": "deliverable",
+   "id": "cmwylrvj8008h5te6n41brf8h",
+   "before": {
+    "scriptDocUrl": null
+   }
+  },
+  {
+   "model": "deliverable",
+   "id": "cmwylrvjy008j5te615y0p4ul",
+   "before": {
+    "scriptDocUrl": null
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwylrvnz008p5te6y9rgw7sg",
+   "before": {
+    "quotedCost": null,
+    "clientIntent": null,
+    "finalQuotedCost": null,
+    "pocUserId": null,
+    "payoutInvoiceRaised": false,
+    "payoutInvoiceReceived": false,
+    "payoutPaymentStatus": "NOT_STARTED"
+   }
+  },
+  {
+   "model": "deliverable",
+   "id": "cmwylrvp8008r5te6yeersplz",
+   "before": {
+    "scriptDocUrl": null
+   }
+  },
+  {
+   "model": "deliverable",
+   "id": "cmwylrvpx008t5te61zyov541",
+   "before": {
+    "scriptDocUrl": null
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwvt92wk0002rapf2jrxyj1s",
+   "before": {
+    "location": null,
+    "clientFinalIntent": null,
+    "usageDurationDays": null,
+    "payoutInvoiceRaised": false,
+    "payoutInvoiceReceived": false,
+    "payoutPaymentStatus": "NOT_STARTED"
+   }
+  },
+  {
+   "model": "deliverable",
+   "id": "cmwvtaz6k000114dgdof839lx",
+   "before": {
+    "scriptDocUrl": null
+   }
+  },
+  {
+   "model": "deliverable",
+   "id": "cmwvtaz72000314dgf75z7c9e",
+   "before": {
+    "scriptDocUrl": null
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwylru1h00505te6gzk149uv",
+   "before": {
+    "quotedCost": null,
+    "clientIntent": null,
+    "finalQuotedCost": null,
+    "pocUserId": null,
+    "payoutInvoiceRaised": false,
+    "payoutInvoiceReceived": false,
+    "payoutPaymentStatus": "NOT_STARTED"
+   }
+  },
+  {
+   "model": "deliverable",
+   "id": "cmwylru2900525te62xyij1vc",
+   "before": {
+    "scriptDocUrl": null
+   }
+  },
+  {
+   "model": "deliverable",
+   "id": "cmwylru5900545te6bmrour5e",
+   "before": {
+    "scriptDocUrl": null
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwylrrud001m5te65gqgzi7t",
+   "before": {
+    "quotedCost": null,
+    "clientIntent": null,
+    "finalQuotedCost": null,
+    "pocUserId": null,
+    "payoutInvoiceRaised": false,
+    "payoutInvoiceReceived": false,
+    "payoutPaymentStatus": "NOT_STARTED"
+   }
+  },
+  {
+   "model": "deliverable",
+   "id": "cmwylrruw001o5te638mrmowb",
+   "before": {
+    "scriptDocUrl": null
+   }
+  },
+  {
+   "model": "deliverable",
+   "id": "cmwylrrve001q5te698kclm1t",
+   "before": {
+    "scriptDocUrl": null
+   }
+  },
+  {
+   "model": "deliverable",
+   "id": "cmwylrrwm001s5te6zb9zsxkr",
+   "before": {
+    "scriptDocUrl": null,
+    "liveLink": null,
+    "liveDate": null
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwylrry1001y5te6gleuzdpy",
+   "before": {
+    "quotedCost": null,
+    "clientIntent": null,
+    "finalQuotedCost": null,
+    "pocUserId": null,
+    "payoutInvoiceRaised": false,
+    "payoutInvoiceReceived": false,
+    "payoutPaymentStatus": "NOT_STARTED"
+   }
+  },
+  {
+   "model": "deliverable",
+   "id": "cmwylrrzp00225te617kxiys1",
+   "before": {
+    "scriptDocUrl": null
+   }
+  },
+  {
+   "model": "deliverable",
+   "id": "cmwylrs0300245te6135i4ybe",
+   "before": {
+    "scriptDocUrl": null
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwylrs1l002a5te6f6bnf73i",
+   "before": {
+    "quotedCost": null,
+    "clientIntent": null,
+    "finalQuotedCost": null,
+    "pocUserId": null,
+    "payoutInvoiceRaised": false,
+    "payoutInvoiceReceived": false,
+    "payoutPaymentStatus": "NOT_STARTED"
+   }
+  },
+  {
+   "model": "deliverable",
+   "id": "cmwylrs26002c5te6ppn1vhaa",
+   "before": {
+    "scriptDocUrl": null
+   }
+  },
+  {
+   "model": "deliverable",
+   "id": "cmwylrs3t002e5te6clvl9d1f",
+   "before": {
+    "scriptDocUrl": null
+   }
+  },
+  {
+   "model": "deliverable",
+   "id": "cmwylrs4b002g5te6yyfxni7g",
+   "before": {
+    "scriptDocUrl": null
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwyls00e00eq5te6e2x8siha",
+   "before": {
+    "quotedCost": null,
+    "clientIntent": null,
+    "finalQuotedCost": null,
+    "payoutInvoiceRaised": false,
+    "payoutInvoiceReceived": false,
+    "payoutPaymentStatus": "NOT_STARTED"
+   }
+  },
+  {
+   "model": "deliverable",
+   "id": "cmwyls00y00es5te6fyk2tqjf",
+   "before": {
+    "scriptDocUrl": null
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwyls7ow00s25te613ep43xb",
+   "before": {
+    "quotedCost": null,
+    "clientIntent": null,
+    "clientCounterCost": null,
+    "finalQuotedCost": null,
+    "pocUserId": null,
+    "payoutInvoiceRaised": false,
+    "payoutInvoiceReceived": false,
+    "payoutPaymentStatus": "NOT_STARTED"
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwyls0zk00gq5te6zob2e6kb",
+   "before": {
+    "quotedCost": null,
+    "clientIntent": null,
+    "clientCounterCost": null,
+    "finalQuotedCost": null,
+    "pocUserId": null,
+    "payoutInvoiceRaised": false,
+    "payoutInvoiceReceived": false,
+    "payoutPaymentStatus": "NOT_STARTED"
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwylrvtc008z5te66lmjkmtl",
+   "before": {
+    "location": null,
+    "quotedCost": null,
+    "clientIntent": null,
+    "clientCounterCost": null,
+    "finalQuotedCost": null,
+    "pocUserId": null,
+    "payoutInvoiceRaised": false,
+    "payoutInvoiceReceived": false,
+    "payoutPaymentStatus": "NOT_STARTED"
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwylrw0200995te64aubbrpq",
+   "before": {
+    "quotedCost": null,
+    "clientIntent": null,
+    "clientCounterCost": null,
+    "finalQuotedCost": null,
+    "pocUserId": null,
+    "payoutInvoiceRaised": false,
+    "payoutInvoiceReceived": false,
+    "payoutPaymentStatus": "NOT_STARTED"
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwylrw4w009j5te6yw8o6v33",
+   "before": {
+    "quotedCost": null,
+    "clientIntent": null,
+    "clientCounterCost": null,
+    "finalQuotedCost": null,
+    "pocUserId": null,
+    "payoutInvoiceRaised": false,
+    "payoutInvoiceReceived": false,
+    "payoutPaymentStatus": "NOT_STARTED"
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwylrwgm009t5te6laleakxq",
+   "before": {
+    "quotedCost": null,
+    "clientIntent": null,
+    "clientCounterCost": null,
+    "finalQuotedCost": null,
+    "pocUserId": null,
+    "payoutInvoiceRaised": false,
+    "payoutInvoiceReceived": false,
+    "payoutPaymentStatus": "NOT_STARTED"
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwylrwnd00a35te6hctlgi55",
+   "before": {
+    "quotedCost": null,
+    "clientIntent": null,
+    "clientCounterCost": null,
+    "finalQuotedCost": null,
+    "pocUserId": null,
+    "payoutInvoiceRaised": false,
+    "payoutInvoiceReceived": false,
+    "payoutPaymentStatus": "NOT_STARTED"
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwyls1ee00hj5te6aw4jcepd",
+   "before": {
+    "quotedCost": null,
+    "clientIntent": null,
+    "clientCounterCost": null,
+    "finalQuotedCost": null,
+    "pocUserId": null,
+    "payoutInvoiceRaised": false,
+    "payoutInvoiceReceived": false,
+    "payoutPaymentStatus": "NOT_STARTED"
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwyls1ho00ht5te6aea10l48",
+   "before": {
+    "quotedCost": null,
+    "clientIntent": null,
+    "clientCounterCost": null,
+    "finalQuotedCost": null,
+    "pocUserId": null,
+    "payoutInvoiceRaised": false,
+    "payoutInvoiceReceived": false,
+    "payoutPaymentStatus": "NOT_STARTED"
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwyls1j200hz5te6wuxv1qh5",
+   "before": {
+    "quotedCost": null,
+    "clientIntent": null,
+    "clientCounterCost": null,
+    "finalQuotedCost": null,
+    "pocUserId": null,
+    "payoutInvoiceRaised": false,
+    "payoutInvoiceReceived": false,
+    "payoutPaymentStatus": "NOT_STARTED"
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwylrs71002m5te6vh0vu4hw",
+   "before": {
+    "quotedCost": null,
+    "clientIntent": null,
+    "clientCounterCost": null,
+    "finalQuotedCost": null,
+    "pocUserId": null,
+    "payoutInvoiceRaised": false,
+    "payoutInvoiceReceived": false,
+    "payoutPaymentStatus": "NOT_STARTED"
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwylrxu800bp5te6lj8ifiqt",
+   "before": {
+    "quotedCost": null,
+    "clientIntent": null,
+    "clientCounterCost": null,
+    "finalQuotedCost": null,
+    "pocUserId": null,
+    "payoutInvoiceRaised": false,
+    "payoutInvoiceReceived": false,
+    "payoutPaymentStatus": "NOT_STARTED"
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwyls7tv00sd5te6iapvdcem",
+   "before": {
+    "location": null,
+    "clientCounterCost": null,
+    "clientFinalIntent": null,
+    "pocUserId": null
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwyls7ww00sj5te6uh4vur94",
+   "before": {
+    "category": null,
+    "language": null,
+    "location": null,
+    "clientCounterCost": null,
+    "clientFinalIntent": null,
+    "pocUserId": null
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwyls7zk00sp5te6pg08xso2",
+   "before": {
+    "category": null,
+    "language": null,
+    "location": null,
+    "clientCounterCost": null,
+    "clientFinalIntent": null,
+    "pocUserId": null
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwyls81600sv5te6wbresxja",
+   "before": {
+    "category": null,
+    "language": null,
+    "location": null,
+    "clientCounterCost": null,
+    "clientFinalIntent": null,
+    "pocUserId": null
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwyls85100t15te60ktlcs4u",
+   "before": {
+    "category": null,
+    "language": null,
+    "location": null,
+    "clientCounterCost": null,
+    "clientFinalIntent": null,
+    "pocUserId": null
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwyls88700t75te6vf208zwc",
+   "before": {
+    "category": null,
+    "language": null,
+    "location": null,
+    "clientCounterCost": null,
+    "clientFinalIntent": null,
+    "pocUserId": null
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwyls8a900td5te6b43i7jjg",
+   "before": {
+    "category": null,
+    "language": null,
+    "location": null,
+    "clientCounterCost": null,
+    "clientFinalIntent": null,
+    "pocUserId": null
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwyls8bh00tj5te6yst3i4qy",
+   "before": {
+    "category": null,
+    "language": null,
+    "location": null,
+    "clientCounterCost": null,
+    "clientFinalIntent": null,
+    "pocUserId": null
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwyls8ff00tp5te6oe9g17sc",
+   "before": {
+    "category": null,
+    "language": null,
+    "location": null,
+    "clientCounterCost": null,
+    "clientFinalIntent": null,
+    "pocUserId": null
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwyls8jp00tv5te6p7znzlwv",
+   "before": {
+    "category": null,
+    "language": null,
+    "location": null,
+    "clientCounterCost": null,
+    "clientFinalIntent": null,
+    "pocUserId": null
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwyls8ok00u15te6qbgrtmx2",
+   "before": {
+    "category": null,
+    "language": null,
+    "location": null,
+    "clientCounterCost": null,
+    "clientFinalIntent": null,
+    "pocUserId": null
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwyls8s800u75te6bi9suq01",
+   "before": {
+    "category": null,
+    "language": null,
+    "location": null,
+    "clientCounterCost": null,
+    "clientFinalIntent": null
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwyls8uz00ud5te64t62p5gt",
+   "before": {
+    "category": null,
+    "language": null,
+    "location": null,
+    "clientCounterCost": null,
+    "clientFinalIntent": null
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwyls8xg00uj5te6477wfyzp",
+   "before": {
+    "category": null,
+    "language": null,
+    "location": null,
+    "clientCounterCost": null,
+    "clientFinalIntent": null
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwyls8yu00up5te6nxuk9ec5",
+   "before": {
+    "category": null,
+    "language": null,
+    "location": null,
+    "clientCounterCost": null,
+    "clientFinalIntent": null
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwyls90k00uv5te6xz21n450",
+   "before": {
+    "category": null,
+    "language": null,
+    "location": null,
+    "clientCounterCost": null,
+    "clientFinalIntent": null
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwyls92d00v15te6zhou9gfp",
+   "before": {
+    "category": null,
+    "language": null,
+    "location": null,
+    "clientCounterCost": null,
+    "clientFinalIntent": null,
+    "pocUserId": null
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwyls95v00v75te6g88pwr1p",
+   "before": {
+    "category": null,
+    "language": null,
+    "location": null,
+    "clientCounterCost": null,
+    "clientFinalIntent": null,
+    "pocUserId": null
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwyls98w00vd5te63nndtn3j",
+   "before": {
+    "category": null,
+    "language": null,
+    "clientCounterCost": null,
+    "clientFinalIntent": null,
+    "pocUserId": null
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwyls9gl00vj5te6twy89v1j",
+   "before": {
+    "category": null,
+    "language": null,
+    "clientCounterCost": null,
+    "clientFinalIntent": null,
+    "pocUserId": null
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwyls9if00vp5te6jwzia2zw",
+   "before": {
+    "category": null,
+    "language": null,
+    "clientCounterCost": null,
+    "clientFinalIntent": null,
+    "pocUserId": null
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwyls9q200vv5te6d3imf8il",
+   "before": {
+    "category": null,
+    "language": null,
+    "clientCounterCost": null,
+    "clientFinalIntent": null,
+    "pocUserId": null
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwyls9rh00w15te6t66kibu9",
+   "before": {
+    "category": null,
+    "language": null,
+    "clientCounterCost": null,
+    "clientFinalIntent": null,
+    "pocUserId": null
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwyls9y200w75te6cdzla2db",
+   "before": {
+    "category": null,
+    "language": null,
+    "clientCounterCost": null,
+    "clientFinalIntent": null,
+    "pocUserId": null
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwylsa1d00wd5te672mrehrw",
+   "before": {
+    "category": null,
+    "language": null,
+    "location": null,
+    "clientCounterCost": null,
+    "clientFinalIntent": null,
+    "pocUserId": null
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwylsa4400wj5te6sint9ddn",
+   "before": {
+    "category": null,
+    "language": null,
+    "location": null,
+    "clientCounterCost": null,
+    "clientFinalIntent": null,
+    "pocUserId": null
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwylsa6x00wp5te6yi7blc0f",
+   "before": {
+    "category": null,
+    "language": null,
+    "location": null,
+    "clientCounterCost": null,
+    "clientFinalIntent": null,
+    "pocUserId": null
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwylsa8n00wv5te6h6yd6w9d",
+   "before": {
+    "category": null,
+    "language": null,
+    "clientCounterCost": null,
+    "clientFinalIntent": null,
+    "pocUserId": null
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwylsaae00x15te6u1w78ljy",
+   "before": {
+    "category": null,
+    "language": null,
+    "clientCounterCost": null,
+    "clientFinalIntent": null,
+    "pocUserId": null
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwylsad400x75te64uhmxrv2",
+   "before": {
+    "category": null,
+    "language": null,
+    "location": null,
+    "clientCounterCost": null,
+    "clientFinalIntent": null,
+    "pocUserId": null
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwylsafk00xd5te6brrs0y1x",
+   "before": {
+    "category": null,
+    "language": null,
+    "location": null,
+    "clientCounterCost": null,
+    "clientFinalIntent": null,
+    "pocUserId": null
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwylsb2p00xj5te6ck228rro",
+   "before": {
+    "category": null,
+    "language": null,
+    "location": null,
+    "clientCounterCost": null,
+    "clientFinalIntent": null,
+    "pocUserId": null
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwylsb6q00xp5te675vuudoz",
+   "before": {
+    "category": null,
+    "language": null,
+    "location": null,
+    "clientCounterCost": null,
+    "clientFinalIntent": null,
+    "pocUserId": null
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwylsba200xv5te66nbs49io",
+   "before": {
+    "category": null,
+    "language": null,
+    "location": null,
+    "clientCounterCost": null,
+    "clientFinalIntent": null,
+    "pocUserId": null
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwylsbbp00y15te63anj3ozy",
+   "before": {
+    "category": null,
+    "language": null,
+    "location": null,
+    "clientCounterCost": null,
+    "clientFinalIntent": null,
+    "pocUserId": null
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwylsbdt00y75te6lpq96o1c",
+   "before": {
+    "category": null,
+    "language": null,
+    "location": null,
+    "clientCounterCost": null,
+    "clientFinalIntent": null,
+    "pocUserId": null
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwylsbfk00yd5te6prewbvze",
+   "before": {
+    "category": null,
+    "language": null,
+    "location": null,
+    "clientCounterCost": null,
+    "clientFinalIntent": null,
+    "pocUserId": null
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwylsbjn00yj5te6kb4wr5gt",
+   "before": {
+    "category": null,
+    "language": null,
+    "clientCounterCost": null,
+    "clientFinalIntent": null,
+    "pocUserId": null
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwylsboz00yp5te69404mh5t",
+   "before": {
+    "category": null,
+    "language": null,
+    "clientCounterCost": null,
+    "clientFinalIntent": null,
+    "pocUserId": null
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwylsbr400yv5te69kl6tgwt",
+   "before": {
+    "category": null,
+    "language": null,
+    "clientCounterCost": null,
+    "clientFinalIntent": null,
+    "pocUserId": null
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwylsbty00z15te6j189ibep",
+   "before": {
+    "category": null,
+    "language": null,
+    "clientCounterCost": null,
+    "clientFinalIntent": null,
+    "pocUserId": null
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwylsby400z75te6ka14at63",
+   "before": {
+    "category": null,
+    "language": null,
+    "location": null,
+    "clientCounterCost": null,
+    "clientFinalIntent": null,
+    "pocUserId": null
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwylsc2y00zd5te6mg9ve0vz",
+   "before": {
+    "category": null,
+    "language": null,
+    "location": null,
+    "clientCounterCost": null,
+    "clientFinalIntent": null,
+    "pocUserId": null
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwylsc4d00zj5te6dke0h7sg",
+   "before": {
+    "category": null,
+    "language": null,
+    "clientCounterCost": null,
+    "clientFinalIntent": null,
+    "pocUserId": null
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwylsc9200zp5te6h70tbqfu",
+   "before": {
+    "category": null,
+    "language": null,
+    "clientCounterCost": null,
+    "clientFinalIntent": null,
+    "pocUserId": null
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwylscaw00zv5te69x25e6p4",
+   "before": {
+    "category": null,
+    "language": null,
+    "clientCounterCost": null,
+    "clientFinalIntent": null,
+    "pocUserId": null
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwylsccx01015te6hoz83eeb",
+   "before": {
+    "category": null,
+    "language": null,
+    "clientCounterCost": null,
+    "clientFinalIntent": null,
+    "pocUserId": null
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwylscea01075te6woz4bqp2",
+   "before": {
+    "category": null,
+    "language": null,
+    "clientCounterCost": null,
+    "clientFinalIntent": null,
+    "pocUserId": null
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwylscfo010d5te6jelj827c",
+   "before": {
+    "category": null,
+    "language": null,
+    "clientCounterCost": null,
+    "clientFinalIntent": null,
+    "pocUserId": null
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwylsch6010j5te6suqn5hlx",
+   "before": {
+    "category": null,
+    "language": null,
+    "location": null,
+    "clientCounterCost": null,
+    "clientFinalIntent": null,
+    "pocUserId": null
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwyls11700gw5te6yom13tpy",
+   "before": {
+    "contactPhone": null,
+    "contactEmail": null
+   }
+  },
+  {
+   "model": "deliverable",
+   "id": "cmwyls11m00gy5te6ec0kf2v2",
+   "before": {
+    "scriptDocUrl": null
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwyls14e00h25te6aan4r6nn",
+   "before": {
+    "contactPhone": null,
+    "contactEmail": null
+   }
+  },
+  {
+   "model": "deliverable",
+   "id": "cmwyls15600h45te694rh5n9i",
+   "before": {
+    "productStatus": null,
+    "scriptStatus": null,
+    "scriptDocUrl": null,
+    "contentStatus": null,
+    "liveLink": null,
+    "liveDate": null
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwyls1kz00i55te6j9zgnllr",
+   "before": {
+    "contactPhone": null,
+    "contactEmail": null
+   }
+  },
+  {
+   "model": "deliverable",
+   "id": "cmwyls1me00i75te6kviqdsu7",
+   "before": {
+    "scriptDocUrl": null
+   }
+  },
+  {
+   "model": "deliverable",
+   "id": "cmwyls1n800i95te6qv6dm9vd",
+   "before": {
+    "scriptDocUrl": null
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwyls2ff00kb5te6r9vgimls",
+   "before": {
+    "contactPhone": null,
+    "contactEmail": null
+   }
+  },
+  {
+   "model": "deliverable",
+   "id": "cmwyls2gg00kd5te6wx6jtbrf",
+   "before": {
+    "scriptDocUrl": null
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwyls2sx00kq5te69ulkidw0",
+   "before": {
+    "contactPhone": null,
+    "contactEmail": null
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwyls3qu00l65te6sdwoe0ud",
+   "before": {
+    "contactPhone": null,
+    "contactEmail": null
+   }
+  },
+  {
+   "model": "deliverable",
+   "id": "cmwyls3rm00l85te6ni0pw2p5",
+   "before": {
+    "scriptDocUrl": null
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwyls3t500lc5te6eed4ivkh",
+   "before": {
+    "contactPhone": null,
+    "contactEmail": null
+   }
+  },
+  {
+   "model": "deliverable",
+   "id": "cmwyls3y900le5te61iaqq8ij",
+   "before": {
+    "scriptDocUrl": null
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwyls4en00m85te6qmd4f13a",
+   "before": {
+    "contactPhone": null,
+    "contactEmail": null,
+    "payoutInvoiceRaised": false,
+    "payoutInvoiceReceived": false
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwyls4nt00mt5te6jfi1bmj7",
+   "before": {
+    "contactPhone": null,
+    "contactEmail": null,
+    "payoutInvoiceRaised": false,
+    "payoutInvoiceReceived": false
+   }
+  },
+  {
+   "model": "deliverable",
+   "id": "cmwyls4ql00mv5te62h4gnswq",
+   "before": {
+    "scriptDocUrl": null
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwyls4tn00mz5te6yqz2dvsz",
+   "before": {
+    "contactPhone": null,
+    "contactEmail": null,
+    "payoutInvoiceRaised": false,
+    "payoutInvoiceReceived": false
+   }
+  },
+  {
+   "model": "deliverable",
+   "id": "cmwyls4u400n15te6ort6pcno",
+   "before": {
+    "scriptDocUrl": null
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwylrsgg00385te6buqniv07",
+   "before": {
+    "quotedCost": null,
+    "clientIntent": null,
+    "clientCounterCost": null,
+    "finalQuotedCost": null,
+    "pocUserId": null
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwylrslo003k5te6qffkbsbb",
+   "before": {
+    "quotedCost": null,
+    "clientIntent": null,
+    "clientCounterCost": null,
+    "pocUserId": null
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwylrxwc00bv5te6wmkf9lnt",
+   "before": {
+    "clientIntent": null,
+    "finalQuotedCost": null,
+    "pocUserId": null
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwylrxyw00c15te6qucrxjao",
+   "before": {
+    "clientIntent": null,
+    "finalQuotedCost": null,
+    "pocUserId": null
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwylry6h00c75te6f4cjdnwx",
+   "before": {
+    "clientIntent": null,
+    "finalQuotedCost": null,
+    "pocUserId": null
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwylry9i00cd5te6wiu3flor",
+   "before": {
+    "clientIntent": null,
+    "finalQuotedCost": null,
+    "pocUserId": null
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwylryb200cj5te697iexiai",
+   "before": {
+    "clientIntent": null,
+    "finalQuotedCost": null,
+    "pocUserId": null
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwylryf000cp5te6769waaqn",
+   "before": {
+    "clientIntent": null,
+    "finalQuotedCost": null,
+    "pocUserId": null
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwylryuv00di5te65nlui2k2",
+   "before": {
+    "clientIntent": null,
+    "finalQuotedCost": null,
+    "pocUserId": null
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwylrz0u00ds5te6nsbxpmnd",
+   "before": {
+    "clientIntent": null,
+    "finalQuotedCost": null,
+    "pocUserId": null
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwylrz3t00e25te6martzlrg",
+   "before": {
+    "clientIntent": null,
+    "finalQuotedCost": null,
+    "pocUserId": null
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwyls0gm00fo5te6irlyasf2",
+   "before": {
+    "clientIntent": null,
+    "finalQuotedCost": null,
+    "pocUserId": null
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwyls0mx00g45te6ty84nft6",
+   "before": {
+    "clientIntent": null,
+    "finalQuotedCost": null,
+    "pocUserId": null
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwyls1p700if5te6y4sux1dy",
+   "before": {
+    "quotedCost": null,
+    "clientIntent": null,
+    "finalQuotedCost": null,
+    "pocUserId": null
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwyls1u100ip5te6697e2ueb",
+   "before": {
+    "quotedCost": null,
+    "clientIntent": null,
+    "finalQuotedCost": null,
+    "clientFinalIntent": null,
+    "pocUserId": null
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwyls1uu00it5te6edhaswrd",
+   "before": {
+    "quotedCost": null,
+    "clientIntent": null,
+    "finalQuotedCost": null,
+    "pocUserId": null
+   }
+  },
+  {
+   "model": "deliverable",
+   "id": "cmwyls1v800iv5te67j72fzq4",
+   "before": {
+    "contentStatus": null
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwyls1wr00iz5te6ni6qj39n",
+   "before": {
+    "quotedCost": null,
+    "clientIntent": null,
+    "finalQuotedCost": null,
+    "pocUserId": null
+   }
+  },
+  {
+   "model": "deliverable",
+   "id": "cmwyls1xl00j15te6cv7nyfve",
+   "before": {
+    "contentStatus": null
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmww52bkv000aqq0cvchxi8k2",
+   "before": {
+    "location": null,
+    "clientFinalIntent": null,
+    "payoutInvoiceRaised": false,
+    "payoutInvoiceReceived": false
+   }
+  },
+  {
+   "model": "deliverable",
+   "id": "cmww5378c0001zqgwapq299b0",
+   "before": {
+    "productStatus": null
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmww54pzv0001qj3z15dxnoic",
+   "before": {
+    "location": null,
+    "clientFinalIntent": null,
+    "payoutInvoiceRaised": false,
+    "payoutInvoiceReceived": false
+   }
+  },
+  {
+   "model": "deliverable",
+   "id": "cmww55qz2000hqq0c5xgyoqez",
+   "before": {
+    "productStatus": null
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwvtc6sj000211l3d0olmswv",
+   "before": {
+    "location": null,
+    "clientFinalIntent": null
+   }
+  }
+ ]
+}
