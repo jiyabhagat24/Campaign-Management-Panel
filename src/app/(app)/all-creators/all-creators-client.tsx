@@ -201,15 +201,44 @@ function Drawer({ id, onClose, onSaved }: { id: string; onClose: () => void; onS
   );
 }
 
+// Turn "@name", "name" or any Instagram profile URL into a bare handle.
+function toHandle(line: string): string {
+  const t = line.trim();
+  const m = t.match(/instagram\.com\/([A-Za-z0-9._]+)/i);
+  return (m ? m[1] : t).replace(/^@/, "").replace(/\/+$/, "").split(/[?#\s]/)[0];
+}
+
+// The batch endpoint's reply was never checked against the live API, so
+// read the common shapes and fall back to the row count.
+function batchCounts(r: any, sent: number) {
+  const rows: any[] = Array.isArray(r) ? r : r?.results ?? r?.creators ?? r?.items ?? [];
+  const count = (v: any) => (Array.isArray(v) ? v.length : Number(v) || 0);
+  let added = count(r?.created ?? r?.inserted ?? r?.added);
+  let merged = count(r?.merged ?? r?.updated ?? r?.existing);
+  let failed = count(r?.failed ?? r?.errors);
+  if (!added && !merged && !failed && rows.length) {
+    for (const x of rows) {
+      const a = String(x?.action ?? x?.status ?? "").toLowerCase();
+      if (x?.error || a.includes("fail") || a.includes("error") || a.includes("invalid")) failed++;
+      else if (a.includes("merge") || a.includes("exist") || a.includes("updat")) merged++;
+      else added++;
+    }
+  }
+  if (!added && !merged && !failed) added = sent;
+  return { added, merged, failed };
+}
+
 function BatchImport({ onDone }: { onDone: (msg: string) => void }) {
   const [text, setText] = useState("");
   const [busy, setBusy] = useState(false);
   const [err, setErr] = useState("");
-  const handles = text.split(/[\n,]+/).map((s) => s.trim()).filter(Boolean);
+  const [progress, setProgress] = useState("");
+  const handles = Array.from(new Set(text.split(/[\n,]+/).map(toHandle).filter(Boolean)));
   return (
     <div className="space-y-3">
       <p className="text-xs text-slate-500">One @handle or Instagram URL per line. Sent in groups of 50; existing creators are merged, not duplicated.</p>
       <textarea className={`${INPUT} h-48 font-mono`} value={text} onChange={(e) => setText(e.target.value)} placeholder={"@creator_one\nhttps://www.instagram.com/creator_two/"} />
+      {progress && <p className="text-xs text-slate-500">{progress}</p>}
       {err && <p className="text-xs text-rose-600">{err}</p>}
       <button
         type="button"
@@ -218,15 +247,48 @@ function BatchImport({ onDone }: { onDone: (msg: string) => void }) {
         onClick={async () => {
           setBusy(true);
           setErr("");
+          const tally = { added: 0, merged: 0, failed: 0 };
+          const failedHandles: string[] = [];
+          let useSingle = false;
+          let firstError = "";
           try {
             for (let i = 0; i < handles.length; i += 50) {
-              await call("/batch", { method: "POST", body: JSON.stringify({ creators: handles.slice(i, i + 50).map((handle) => ({ handle })) }) });
+              const group = handles.slice(i, i + 50);
+              setProgress(`Importing ${Math.min(i + group.length, handles.length)} of ${handles.length}…`);
+              if (!useSingle) {
+                try {
+                  const r = await call("/batch", { method: "POST", body: JSON.stringify({ creators: group.map((handle) => ({ handle })) }) });
+                  const c = batchCounts(r, group.length);
+                  tally.added += c.added; tally.merged += c.merged; tally.failed += c.failed;
+                  continue;
+                } catch (x: any) {
+                  // Batch call refused: add this group one by one through the
+                  // same endpoint as "Add creator", which reports per creator.
+                  firstError = x.message;
+                  useSingle = true;
+                }
+              }
+              for (const handle of group) {
+                try {
+                  const r = await call("", { method: "POST", body: JSON.stringify({ handle }) });
+                  if (r?.action === "merged") tally.merged++; else tally.added++;
+                } catch (x: any) {
+                  tally.failed++;
+                  failedHandles.push(`@${handle} (${x.message})`);
+                }
+              }
             }
-            onDone(`Imported ${handles.length} creator${handles.length === 1 ? "" : "s"}.`);
-          } catch (x: any) {
-            setErr(x.message);
+            if (tally.failed && !tally.added && !tally.merged) {
+              setErr(`Nothing imported. ${firstError ? `Batch error: ${firstError}. ` : ""}${failedHandles.slice(0, 5).join(", ")}`);
+              return;
+            }
+            const parts = [`Added ${tally.added}`];
+            if (tally.merged) parts.push(`${tally.merged} already existed and were updated`);
+            if (tally.failed) parts.push(`${tally.failed} failed${failedHandles.length ? `: ${failedHandles.slice(0, 5).join(", ")}${failedHandles.length > 5 ? "…" : ""}` : ""}`);
+            onDone(`${parts.join(", ")}.`);
           } finally {
             setBusy(false);
+            setProgress("");
           }
         }}
       >
