@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { Loader2, Search } from "lucide-react";
-import { addCreator } from "@/lib/actions";
+import { addCreator, updateCreatorContact } from "@/lib/actions";
 
 // Search the TBM creator database (via the /api/creators proxy), tick
 // results and add them to this campaign's shortlist. Each pick goes through
@@ -25,7 +25,42 @@ export function toShortlistFormData(c: TbmCreator) {
   if (c.city) fd.set("location", c.city);
   if (c.category) fd.set("category", c.category);
   if (c.languages?.[0]) fd.set("language", c.languages[0]);
+  // Insights (added 2026-12-21). The TBM API's names for these were never
+  // confirmed, so the usual spellings are tried; a missing one is skipped.
+  const avgViews = firstNumber(c, ["avgViews", "averageViews", "avgReelViews", "medianViews", "avg_views"]);
+  if (avgViews) fd.set("avgViews", String(avgViews));
+  const er = firstNumber(c, ["engagementRate", "engagementRatePct", "engagement_rate", "er", "erPercent"]);
+  if (er) fd.set("engagementRate", String(er));
   return fd;
+}
+
+function firstNumber(c: TbmCreator, keys: string[]): number | null {
+  for (const k of keys) {
+    const v = c[k] ?? c.stats?.[k] ?? c.metrics?.[k];
+    const n = Number(v);
+    if (v != null && v !== "" && Number.isFinite(n) && n > 0) return n;
+  }
+  return null;
+}
+
+// Adds one TBM creator to a campaign shortlist with everything the creator
+// database has on them: profile and insights (Audience Size, Median Views, Median ER%), plus WhatsApp/email into the
+// Shortlist's Phone/Email columns. Returns addCreator's result unchanged.
+export async function addTbmCreatorToShortlist(campaignId: string, c: TbmCreator) {
+  const r: any = await addCreator(campaignId, toShortlistFormData(c));
+  const phone = c.whatsappNumber || c.phone || c.phoneNumber;
+  const email = c.primaryEmail || c.email;
+  if (r?.id && !r.duplicate && (phone || email)) {
+    try {
+      await updateCreatorContact(r.id, {
+        ...(phone ? { phone: String(phone) } : {}),
+        ...(email ? { email: String(email) } : {}),
+      });
+    } catch {
+      // Contact details are a bonus; the creator is already on the shortlist.
+    }
+  }
+  return r;
 }
 
 export default function TbmCreatorSearch({ campaignId, onAdded }: { campaignId: string; onAdded: (created: unknown[]) => void }) {
@@ -63,7 +98,7 @@ export default function TbmCreatorSearch({ campaignId, onAdded }: { campaignId: 
     const failed: string[] = [];
     for (const c of list) {
       try {
-        const r = await addCreator(campaignId, toShortlistFormData(c));
+        const r = await addTbmCreatorToShortlist(campaignId, c);
         if (r && "duplicate" in r && r.duplicate) skipped.push(`@${handleOf(c)}`);
         else created.push(r);
       } catch {

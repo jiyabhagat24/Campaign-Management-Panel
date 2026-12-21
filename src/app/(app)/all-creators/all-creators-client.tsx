@@ -2,8 +2,7 @@
 
 import { useCallback, useEffect, useState } from "react";
 import { Download, Plus, RefreshCw, Search, Upload, X } from "lucide-react";
-import { addCreator } from "@/lib/actions";
-import { toShortlistFormData } from "@/components/campaign/TbmCreatorSearch";
+import { addTbmCreatorToShortlist } from "@/components/campaign/TbmCreatorSearch";
 
 // Shapes checked against the live API on 2026-12-08: list/export return
 // { total, creators }, single returns { creator }, facets return
@@ -328,7 +327,7 @@ export default function AllCreatorsClient({ campaigns }: { campaigns: { id: stri
     const failed: string[] = [];
     for (const c of list) {
       try {
-        const r = await addCreator(campaignId, toShortlistFormData(c));
+        const r = await addTbmCreatorToShortlist(campaignId, c);
         if (r && "duplicate" in r && r.duplicate) skipped.push(`@${handleOf(c)}`);
         else added++;
       } catch {
