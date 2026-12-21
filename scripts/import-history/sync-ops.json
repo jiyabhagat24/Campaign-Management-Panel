@@ -1,0 +1,5182 @@
+[
+ {
+  "kind": "update",
+  "model": "campaign",
+  "id": "cmwucwrld00011to82617wvpu",
+  "data": {
+   "sku": "Zephyr 3J",
+   "financeAgencyFeePercent": 10,
+   "budgetQuoted": 927000,
+   "brief": "Creators: 6, Deliverables: 1 IGR + 1 MUR / 1 YTD + 1 YTS + 1 MUR"
+  },
+  "label": "Campaign C005 Atomberg NutriBlender"
+ },
+ {
+  "kind": "update",
+  "model": "campaign",
+  "id": "cmwvz6rut0001fddb4wwiu25m",
+  "data": {
+   "productCategory": "Fan",
+   "sku": "Aris Illusia",
+   "financeAgencyFeePercent": 10
+  },
+  "label": "Campaign C009 Luxury Fan"
+ },
+ {
+  "kind": "update",
+  "model": "campaign",
+  "id": "cmww51aa80001qq0cumamdxtn",
+  "data": {
+   "productCategory": "Credit Card",
+   "sku": "Credit card, Slice Atom, Slice FD, Savings Account, Slice UPI",
+   "financeAgencyFeePercent": 15
+  },
+  "label": "Campaign C013 SliceUPI"
+ },
+ {
+  "kind": "update",
+  "model": "campaign",
+  "id": "cmww5e41c000131qpyjpgcn9d",
+  "data": {
+   "productCategory": "Fan",
+   "sku": "Studio Nexus Smart, Aris Gladius, Aris Contour",
+   "productUrls": "[\"https://atomberg.com/products/atomberg-studio-nexus-bldc-motor-3-blade-ceiling-fan?_pos=1&_sid=52c018595&_ss=r&variant=45713706450997&variant=45713706450997\",\"https://atomberg.com/products/aris-ceiling-fan?_pos=1&_psq=aris+gladius&_psid=a4c5c18cf&_ss=e&variant=45713670471733\",\"https://atomberg.com/products/aris-contour-ceiling-fan?_pos=1&_sid=ad323a78c&_ss=r&variant=45713686691893\"]",
+   "productUrl": "https://atomberg.com/products/atomberg-studio-nexus-bldc-motor-3-blade-ceiling-fan?_pos=1&_sid=52c018595&_ss=r&variant=45713706450997&variant=45713706450997",
+   "financeAgencyFeePercent": 10
+  },
+  "label": "Campaign C014 Ceiling Fan - SOV"
+ },
+ {
+  "kind": "update",
+  "model": "campaign",
+  "id": "cmwow5mqv0001w250zq7uticy",
+  "data": {
+   "campaignObjective": "SOV",
+   "clientWebsiteUrl": "https://atomberg.com/",
+   "productUrls": "[\"https://atomberg.com/products/intellon-waterpurifier?srsltid=AfmBOoptRUZiACud6Ios7V_ClwI8Nm2hd9Wo6WuXEl2k7k-1IXo8SNDL\"]",
+   "productUrl": "https://atomberg.com/products/intellon-waterpurifier?srsltid=AfmBOoptRUZiACud6Ios7V_ClwI8Nm2hd9Wo6WuXEl2k7k-1IXo8SNDL",
+   "financeAgencyFeePercent": 10,
+   "budgetQuoted": 307000
+  },
+  "label": "Campaign C019 Water Purifer  (OCT/NOV)"
+ },
+ {
+  "kind": "update",
+  "model": "campaignPlatformBrief",
+  "id": "cmwylrpl100045te6d5r0ua08",
+  "data": {
+   "budgetPerCreatorMin": 35000,
+   "budgetPerCreatorMax": 430000,
+   "totalCreatorsRequired": 11
+  },
+  "label": "Brief C001 YouTube"
+ },
+ {
+  "kind": "create",
+  "model": "campaignPlatformLanguageRequirement",
+  "label": "Brief C001 YouTube language Hindi",
+  "data": {
+   "platformBriefId": "cmwylrpl100045te6d5r0ua08",
+   "language": "Hindi",
+   "creatorsRequired": 11
+  }
+ },
+ {
+  "kind": "create",
+  "model": "campaignPlatformBrief",
+  "label": "Brief C024 Instagram",
+  "data": {
+   "campaignId": "cmwyls4z400n85te6xa99cotp",
+   "platform": "Instagram",
+   "category": "Skincare/ Sibling Duo",
+   "deliverables": "1 Collab Reel",
+   "budgetPerCreatorMin": null,
+   "budgetPerCreatorMax": null,
+   "totalCreatorsRequired": 9,
+   "languageRequirements": {
+    "create": [
+     {
+      "language": "Hindi",
+      "creatorsRequired": 9
+     }
+    ]
+   }
+  }
+ },
+ {
+  "kind": "update",
+  "model": "campaignPlatformBrief",
+  "id": "cmwow5mqv0002w250bri1u00d",
+  "data": {
+   "category": "Tech",
+   "deliverables": "1 YTD",
+   "budgetPerCreatorMin": 15000,
+   "budgetPerCreatorMax": 200000,
+   "totalCreatorsRequired": 7
+  },
+  "label": "Brief C019 YouTube"
+ },
+ {
+  "kind": "create",
+  "model": "campaignPlatformLanguageRequirement",
+  "label": "Brief C019 YouTube language Hindi",
+  "data": {
+   "platformBriefId": "cmwow5mqv0002w250bri1u00d",
+   "language": "Hindi",
+   "creatorsRequired": 4
+  }
+ },
+ {
+  "kind": "create",
+  "model": "campaignPlatformLanguageRequirement",
+  "label": "Brief C019 YouTube language English",
+  "data": {
+   "platformBriefId": "cmwow5mqv0002w250bri1u00d",
+   "language": "English",
+   "creatorsRequired": 1
+  }
+ },
+ {
+  "kind": "create",
+  "model": "campaignPlatformLanguageRequirement",
+  "label": "Brief C019 YouTube language Telugu",
+  "data": {
+   "platformBriefId": "cmwow5mqv0002w250bri1u00d",
+   "language": "Telugu",
+   "creatorsRequired": 2
+  }
+ },
+ {
+  "kind": "create",
+  "model": "campaignPlatformBrief",
+  "label": "Brief C025 Instagram",
+  "data": {
+   "campaignId": "cmwyls5lt00ov5te6kwte1bei",
+   "platform": "Instagram",
+   "category": "Comic",
+   "deliverables": "1 Non- Collab Reel",
+   "budgetPerCreatorMin": 2500,
+   "budgetPerCreatorMax": 95000,
+   "totalCreatorsRequired": 19,
+   "languageRequirements": {
+    "create": [
+     {
+      "language": "Hindi",
+      "creatorsRequired": 13
+     },
+     {
+      "language": "English",
+      "creatorsRequired": 2
+     },
+     {
+      "language": "Marathi",
+      "creatorsRequired": 4
+     }
+    ]
+   }
+  }
+ },
+ {
+  "kind": "create",
+  "model": "campaignPlatformBrief",
+  "label": "Brief C026 Instagram",
+  "data": {
+   "campaignId": "cmwyls7ce00r05te6mhdeoiei",
+   "platform": "Instagram",
+   "category": "Comic, Sibling duo",
+   "deliverables": "1 Collab Reel",
+   "budgetPerCreatorMin": 3000,
+   "budgetPerCreatorMax": 50000,
+   "totalCreatorsRequired": 9,
+   "languageRequirements": {
+    "create": [
+     {
+      "language": "Hindi",
+      "creatorsRequired": 6
+     },
+     {
+      "language": "Telugu",
+      "creatorsRequired": 1
+     },
+     {
+      "language": "Bengali",
+      "creatorsRequired": 1
+     },
+     {
+      "language": "English",
+      "creatorsRequired": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwylrptt00065te69w1vy5nq",
+  "data": {
+   "contactEmail": "amandhingraYT@gamil.com",
+   "quotedCost": 160000,
+   "clientIntent": "ONBOARD",
+   "finalQuotedCost": 160000,
+   "pocUserId": "0b99c58f-6639-4b92-a18c-9b30aad1cce5",
+   "payoutInvoiceRaised": true,
+   "payoutInvoiceReceived": true
+  },
+  "label": "Creator C001 AmanDhingraYT"
+ },
+ {
+  "kind": "update",
+  "model": "deliverable",
+  "id": "cmwylrpwy00085te6najxm573",
+  "data": {
+   "scriptDocUrl": "WAKEFIT XPERTGRID CLASSIC MATTRESS - 1 YEAR REVIEW"
+  },
+  "label": "Creator C001 AmanDhingraYT YT Dedicated https://youtu.be/deLJcUQXB-Q?si=DNJWvZN1qUzRx1rA"
+ },
+ {
+  "kind": "update",
+  "model": "deliverable",
+  "id": "cmwylrqun000a5te68763tzh2",
+  "data": {
+   "scriptDocUrl": "Aman X Wakefit"
+  },
+  "label": "Creator C001 AmanDhingraYT YT Shorts https://youtube.com/shorts/m99pzeh9VOI?si=rh52ldSCIBjXrlFv"
+ },
+ {
+  "kind": "update",
+  "model": "deliverable",
+  "id": "cmwylrqxa000c5te6z6e0500k",
+  "data": {
+   "scriptDocUrl": "Aman X Wakefit"
+  },
+  "label": "Creator C001 AmanDhingraYT YT Shorts https://youtube.com/shorts/r24BpaD38_o?si=zogmPDpH-YTleZvK"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwylrr0f000i5te6gj54i83l",
+  "data": {
+   "quotedCost": 160000,
+   "clientIntent": "ONBOARD",
+   "finalQuotedCost": 160000,
+   "pocUserId": "0b99c58f-6639-4b92-a18c-9b30aad1cce5",
+   "payoutInvoiceRaised": true,
+   "payoutInvoiceReceived": true,
+   "payoutPaymentStatus": "PAID"
+  },
+  "label": "Creator C001 GadgetGig"
+ },
+ {
+  "kind": "update",
+  "model": "deliverable",
+  "id": "cmwylrr19000k5te6yqx50h30",
+  "data": {
+   "scriptDocUrl": "wakefit XpertGrid Infiniti"
+  },
+  "label": "Creator C001 GadgetGig YT Dedicated https://youtu.be/dIoIHxp4Zu4?si=Cq2KLthqryWtFKnn"
+ },
+ {
+  "kind": "update",
+  "model": "deliverable",
+  "id": "cmwylrr1y000m5te6vz340538",
+  "data": {
+   "scriptDocUrl": "Wakefit shorts"
+  },
+  "label": "Creator C001 GadgetGig YT Shorts https://youtube.com/shorts/M_pNkAZIXf8?feature=share"
+ },
+ {
+  "kind": "update",
+  "model": "deliverable",
+  "id": "cmwylrr4p000o5te6vl3vmzf1",
+  "data": {
+   "scriptDocUrl": "Wakefit shorts"
+  },
+  "label": "Creator C001 GadgetGig YT Shorts https://youtube.com/shorts/mzskpAUgBjU"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwylruep005n5te6pnmt2c9r",
+  "data": {
+   "quotedCost": 225000,
+   "clientIntent": "ONBOARD",
+   "finalQuotedCost": 225000,
+   "pocUserId": "0b99c58f-6639-4b92-a18c-9b30aad1cce5",
+   "payoutInvoiceRaised": true,
+   "payoutInvoiceReceived": true,
+   "payoutPaymentStatus": "PAID"
+  },
+  "label": "Creator C004 ADOPIX"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwylrui4005x5te6w47mnhd9",
+  "data": {
+   "quotedCost": 125000,
+   "clientIntent": "ONBOARD",
+   "finalQuotedCost": 125000,
+   "pocUserId": "0b99c58f-6639-4b92-a18c-9b30aad1cce5",
+   "payoutInvoiceRaised": true,
+   "payoutInvoiceReceived": true,
+   "payoutPaymentStatus": "PAID"
+  },
+  "label": "Creator C004 computermobiletips"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwylrung00675te6wxt10uiw",
+  "data": {
+   "quotedCost": 55000,
+   "clientIntent": "ONBOARD",
+   "finalQuotedCost": 55000,
+   "pocUserId": "0b99c58f-6639-4b92-a18c-9b30aad1cce5",
+   "payoutInvoiceRaised": true,
+   "payoutInvoiceReceived": true,
+   "payoutPaymentStatus": "PAID"
+  },
+  "label": "Creator C004 MalayalamTechOfficial"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwylruuc006h5te6r7yjjesi",
+  "data": {
+   "quotedCost": 85000,
+   "clientIntent": "ONBOARD",
+   "finalQuotedCost": 85000,
+   "pocUserId": "0b99c58f-6639-4b92-a18c-9b30aad1cce5",
+   "payoutInvoiceRaised": true,
+   "payoutInvoiceReceived": true,
+   "payoutPaymentStatus": "PAID"
+  },
+  "label": "Creator C004 GadgetOneMalyalam"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwylrux3006r5te6hsmu6zhy",
+  "data": {
+   "quotedCost": 95000,
+   "clientIntent": "ONBOARD",
+   "finalQuotedCost": 95000,
+   "pocUserId": "0b99c58f-6639-4b92-a18c-9b30aad1cce5",
+   "payoutInvoiceRaised": true,
+   "payoutInvoiceReceived": true,
+   "payoutPaymentStatus": "PAID"
+  },
+  "label": "Creator C004 iamNoel"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwyls7d000r25te6abypq4fm",
+  "data": {
+   "quotedCost": 50000,
+   "clientIntent": "ONBOARD",
+   "finalQuotedCost": 50000,
+   "pocUserId": "0b99c58f-6639-4b92-a18c-9b30aad1cce5",
+   "payoutInvoiceRaised": true,
+   "payoutInvoiceReceived": true,
+   "payoutPaymentStatus": "PAID"
+  },
+  "label": "Creator C026 childbyheart11"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwyls7eb00r85te6sxsyxzk4",
+  "data": {
+   "quotedCost": 15000,
+   "clientIntent": "ONBOARD",
+   "finalQuotedCost": 15000,
+   "pocUserId": "0b99c58f-6639-4b92-a18c-9b30aad1cce5",
+   "payoutInvoiceRaised": true,
+   "payoutInvoiceReceived": true,
+   "payoutPaymentStatus": "PAID"
+  },
+  "label": "Creator C026 simrat_khetarpal"
+ },
+ {
+  "kind": "createCreator",
+  "label": "Creator C017 JayarajGNath",
+  "data": {
+   "campaignId": "cmwyls1cd00hb5te6vi1u4il2",
+   "name": "JayarajGNath",
+   "channelHandle": "JayarajGNath",
+   "profileUrl": null,
+   "youtubeUrl": "https://youtube.com/c/JayarajGNath",
+   "platformPrimary": "YOUTUBE_LONG",
+   "status": "ONBOARDED",
+   "quotedCostPublished": true,
+   "commercialsLocked": true,
+   "onboardedAt": "2026-09-07T18:30:00.000Z",
+   "pricingQueueEnteredAt": "2026-09-07T18:30:00.000Z",
+   "category": "Tech",
+   "language": "Malayalam",
+   "location": "Kerala",
+   "internalCost": 100000,
+   "quotedCost": 100000,
+   "clientIntent": "ONBOARD",
+   "finalQuotedCost": 100000,
+   "clientFinalIntent": "ONBOARD",
+   "pocUserId": "0b99c58f-6639-4b92-a18c-9b30aad1cce5",
+   "rightsOfUsage": false,
+   "payoutInvoiceRaised": false,
+   "payoutInvoiceReceived": false
+  },
+  "types": [
+   "YT_DEDICATED"
+  ],
+  "deliverables": [
+   {
+    "type": "YT_DEDICATED",
+    "platform": "YOUTUBE_LONG",
+    "title": "YT Dedicated",
+    "status": "LIVE",
+    "productStatus": "DELIVERED",
+    "scriptStatus": "APPROVED",
+    "contentStatus": "APPROVED",
+    "liveLink": "https://www.youtube.com/watch?v=mhtbheEunWw",
+    "liveDate": "2026-09-06T18:30:00.000Z"
+   }
+  ]
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwylrtki004g5te6jwxhy6yc",
+  "data": {
+   "quotedCost": 85000,
+   "clientIntent": "ONBOARD",
+   "finalQuotedCost": 85000,
+   "pocUserId": "0b99c58f-6639-4b92-a18c-9b30aad1cce5",
+   "payoutInvoiceRaised": true,
+   "payoutInvoiceReceived": true,
+   "payoutPaymentStatus": "PAID"
+  },
+  "label": "Creator C003 iamNoel"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwylrtuf004q5te6ts72h69u",
+  "data": {
+   "quotedCost": 110000,
+   "clientIntent": "ONBOARD",
+   "finalQuotedCost": 110000,
+   "pocUserId": "0b99c58f-6639-4b92-a18c-9b30aad1cce5",
+   "payoutInvoiceRaised": true,
+   "payoutInvoiceReceived": true,
+   "payoutPaymentStatus": "PAID"
+  },
+  "label": "Creator C003 ADOPIX"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwyls4zn00na5te6cainv68p",
+  "data": {
+   "quotedCost": 25000,
+   "clientIntent": "ONBOARD",
+   "finalQuotedCost": 25000,
+   "pocUserId": "0b99c58f-6639-4b92-a18c-9b30aad1cce5",
+   "payoutInvoiceRaised": true,
+   "payoutInvoiceReceived": true,
+   "payoutPaymentStatus": "PAID"
+  },
+  "label": "Creator C024 wloveshahaana"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwyls50t00ng5te6ogr3mste",
+  "data": {
+   "quotedCost": 20000,
+   "clientIntent": "ONBOARD",
+   "finalQuotedCost": 20000,
+   "pocUserId": "0b99c58f-6639-4b92-a18c-9b30aad1cce5",
+   "payoutInvoiceRaised": true,
+   "payoutInvoiceReceived": true,
+   "payoutPaymentStatus": "PAID"
+  },
+  "label": "Creator C024 sreya__rajesh"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwyls53k00nm5te6lgofzo70",
+  "data": {
+   "quotedCost": 15000,
+   "clientIntent": "ONBOARD",
+   "finalQuotedCost": 15000,
+   "pocUserId": "0b99c58f-6639-4b92-a18c-9b30aad1cce5",
+   "payoutInvoiceRaised": true,
+   "payoutInvoiceReceived": true,
+   "payoutPaymentStatus": "PAID"
+  },
+  "label": "Creator C024 adi._laa"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwyls55700ns5te6z3c130rf",
+  "data": {
+   "quotedCost": 40000,
+   "clientIntent": "ONBOARD",
+   "finalQuotedCost": 40000,
+   "pocUserId": "0b99c58f-6639-4b92-a18c-9b30aad1cce5",
+   "payoutInvoiceRaised": true,
+   "payoutInvoiceReceived": true,
+   "payoutPaymentStatus": "PAID"
+  },
+  "label": "Creator C024 alfiya_eqbal"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwyls57n00ny5te6a2a9iobe",
+  "data": {
+   "quotedCost": 47000,
+   "clientIntent": "ONBOARD",
+   "finalQuotedCost": 47000,
+   "pocUserId": "0b99c58f-6639-4b92-a18c-9b30aad1cce5",
+   "payoutInvoiceRaised": true,
+   "payoutInvoiceReceived": true,
+   "payoutPaymentStatus": "PAID"
+  },
+  "label": "Creator C024 rafna_rafeeq__"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwyls5mb00ox5te6c9endan5",
+  "data": {
+   "quotedCost": 25000,
+   "clientIntent": "ONBOARD",
+   "finalQuotedCost": 25000,
+   "pocUserId": "0b99c58f-6639-4b92-a18c-9b30aad1cce5",
+   "payoutInvoiceRaised": true,
+   "payoutInvoiceReceived": true,
+   "payoutPaymentStatus": "PAID"
+  },
+  "label": "Creator C025 ashitoshtalreja"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwyls5rx00p35te6uofv2mko",
+  "data": {
+   "quotedCost": 80000,
+   "clientIntent": "ONBOARD",
+   "finalQuotedCost": 80000,
+   "pocUserId": "0b99c58f-6639-4b92-a18c-9b30aad1cce5",
+   "payoutInvoiceRaised": true,
+   "payoutInvoiceReceived": true,
+   "payoutPaymentStatus": "PAID"
+  },
+  "label": "Creator C025 thenikhilgram6"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwyls5v300p95te62rg008x1",
+  "data": {
+   "quotedCost": 27000,
+   "clientIntent": "ONBOARD",
+   "finalQuotedCost": 27000,
+   "pocUserId": "0b99c58f-6639-4b92-a18c-9b30aad1cce5",
+   "payoutInvoiceRaised": true,
+   "payoutInvoiceReceived": true,
+   "payoutPaymentStatus": "PAID"
+  },
+  "label": "Creator C025 shharshharma"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwylrrad000u5te69gjzaelq",
+  "data": {
+   "contactPhone": "870 008 5481",
+   "contactEmail": "borncreator@hotmail.com",
+   "payoutPaymentStatus": "PAID"
+  },
+  "label": "Creator C001 BornCreator"
+ },
+ {
+  "kind": "update",
+  "model": "deliverable",
+  "id": "cmwylrrau000w5te6bblhd8hz",
+  "data": {
+   "scriptDocUrl": "Born Creator YTD ortho infiniti"
+  },
+  "label": "Creator C001 BornCreator YT Dedicated https://youtu.be/YjMNVyzmpD4?si=kUlIJc9cSneCphfU"
+ },
+ {
+  "kind": "create",
+  "model": "deliverable",
+  "label": "Creator C001 BornCreator new YT Shorts https://youtube.com/shorts/8zDyzxksoGw?si=drM8ajJStDUj444h%22",
+  "data": {
+   "creatorId": "cmwylrrad000u5te69gjzaelq",
+   "platform": "YOUTUBE_SHORTS",
+   "title": "YT Shorts",
+   "status": "LIVE",
+   "productStatus": "DELIVERED",
+   "scriptStatus": "APPROVED",
+   "scriptDocUrl": "Born Creator Shorts 1",
+   "contentStatus": "APPROVED",
+   "liveLink": "https://youtube.com/shorts/8zDyzxksoGw?si=drM8ajJStDUj444h%22",
+   "liveDate": "2026-09-28T18:30:00.000Z"
+  }
+ },
+ {
+  "kind": "update",
+  "model": "deliverable",
+  "id": "cmwylrrci00105te6okjn71ca",
+  "data": {
+   "scriptDocUrl": "BornCreator"
+  },
+  "label": "Creator C001 BornCreator YT Shorts https://youtube.com/shorts/WDF5XgFURCA?feature=share"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwylrrn300185te65i3mpizs",
+  "data": {
+   "contactPhone": "92897 92242",
+   "contactEmail": "crazyunboxing.work@gmail.com"
+  },
+  "label": "Creator C001 Crazyy Unboxing"
+ },
+ {
+  "kind": "update",
+  "model": "deliverable",
+  "id": "cmwylrrnz001a5te6cojg1f7y",
+  "data": {
+   "scriptDocUrl": "Infiniti Mattress Video Flow_1"
+  },
+  "label": "Creator C001 Crazyy Unboxing YT Dedicated https://youtu.be/pa05htUwhVo?si=5qwNrEn6v6oSBcRU"
+ },
+ {
+  "kind": "update",
+  "model": "deliverable",
+  "id": "cmwylrrqh001c5te6pjq1ovjb",
+  "data": {
+   "scriptDocUrl": "infiniti Mattress_shorts 1"
+  },
+  "label": "Creator C001 Crazyy Unboxing YT Shorts https://youtube.com/shorts/HrRobYQ7MDQ?si=d-bohkJUFXIXghW5"
+ },
+ {
+  "kind": "update",
+  "model": "deliverable",
+  "id": "cmwylrrro001e5te6k9mdu2uf",
+  "data": {
+   "scriptDocUrl": "infiniti Mattress_shorts 2"
+  },
+  "label": "Creator C001 Crazyy Unboxing YT Shorts https://youtube.com/shorts/S6I3FpRTYb0?si=XbuVdb0v2M4k9YLE"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwylrt9k003z5te669kacnp9",
+  "data": {
+   "contactPhone": "86970 55090",
+   "contactEmail": "shreyaa.agarwal@pocketaces.in",
+   "clientFinalIntent": "ONBOARD"
+  },
+  "label": "Creator C002 anmolsachar"
+ },
+ {
+  "kind": "update",
+  "model": "deliverable",
+  "id": "cmwylrta100415te62wye592e",
+  "data": {
+   "scriptDocUrl": "Anmol Script"
+  },
+  "label": "Creator C002 anmolsachar Collab Reel https://www.instagram.com/reel/DeJnALkO4Om/?stkn=MWsycjB4ZzQwb2tq"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwylrtdl00455te6hjv7ebc8",
+  "data": {
+   "contactPhone": "97911 83303",
+   "contactEmail": "soniya@rumorr.co",
+   "clientFinalIntent": "ONBOARD",
+   "payoutPaymentStatus": "PAID"
+  },
+  "label": "Creator C002 soniyasolosign"
+ },
+ {
+  "kind": "update",
+  "model": "deliverable",
+  "id": "cmwylrtfy00475te6y8v7pr2d",
+  "data": {
+   "scriptDocUrl": "Soniya X Atomberg"
+  },
+  "label": "Creator C002 soniyasolosign Collab Reel https://www.instagram.com/reel/DeG0-E4t_3z/?stkn=YWR4ZHJhOGJyc2N1"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwylrv0h00715te66te24hq9",
+  "data": {
+   "contactPhone": "93196 85131",
+   "contactEmail": "nikhita@museww.com",
+   "clientFinalIntent": "ONBOARD"
+  },
+  "label": "Creator C004 LoudOliTech"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwylrv44007b5te6mx5k10d9",
+  "data": {
+   "contactPhone": "8072 652 704",
+   "contactEmail": "budgetgadgettamil@gmail.com",
+   "clientFinalIntent": "ONBOARD",
+   "payoutPaymentStatus": "PAID"
+  },
+  "label": "Creator C004 Budget Gadget Tamil"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwylrv7u007l5te6zg1r6trg",
+  "data": {
+   "contactPhone": "98435 30829",
+   "contactEmail": "Techiefeedchannel@gmail.com",
+   "clientFinalIntent": "ONBOARD",
+   "payoutPaymentStatus": "PAID"
+  },
+  "label": "Creator C004 Techie Feed Tamil"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwylrvc8007v5te6m0sy157c",
+  "data": {
+   "contactPhone": "98404 08344",
+   "contactEmail": "query.ef@gmail.com",
+   "clientFinalIntent": "ONBOARD"
+  },
+  "label": "Creator C004 Buying Facts"
+ },
+ {
+  "kind": "update",
+  "model": "deliverable",
+  "id": "cmwylrvco007x5te6hl72gx07",
+  "data": {
+   "scriptDocUrl": "Brave Ark Tablet Script - corrected"
+  },
+  "label": "Creator C004 Buying Facts YT Dedicated https://youtu.be/Ro7qYFUahEM?si=6pDXlUtLjiEydUJF"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwylrvf400855te6d4xotke2",
+  "data": {
+   "contactPhone": "72002 37200",
+   "contactEmail": "contact@tamiltodaytech.com",
+   "clientFinalIntent": "ONBOARD"
+  },
+  "label": "Creator C004 Tamil Today Tech"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwucypb20001gw83k1v199mb",
+  "data": {
+   "contactPhone": "98332 14899",
+   "contactEmail": "Rashmi@btgworks.in",
+   "quotedCost": 400000,
+   "clientIntent": "ONBOARD",
+   "usageDurationDays": 31,
+   "payoutInvoiceRaised": true,
+   "payoutInvoiceReceived": true,
+   "payoutPaymentStatus": "PAID"
+  },
+  "label": "Creator C005 natashaagandhi"
+ },
+ {
+  "kind": "create",
+  "model": "shortlistDeliverable",
+  "label": "Creator C005 natashaagandhi shortlist type Collab Reel",
+  "data": {
+   "creatorId": "cmwucypb20001gw83k1v199mb",
+   "deliverableType": "COLLAB_REEL"
+  }
+ },
+ {
+  "kind": "update",
+  "model": "deliverable",
+  "id": "cmwud02d6000c81aptyyx9m6n",
+  "data": {
+   "productStatus": "DELIVERED",
+   "scriptStatus": "APPROVED",
+   "scriptDocUrl": "Chef Natahsha Gandhi - Atomberg X Mirchilagi"
+  },
+  "label": "Creator C005 natashaagandhi Collab Reel https://www.instagram.com/reels/DeEgM2XshqF/"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwylryol00cy5te6exon4dbh",
+  "data": {
+   "contactPhone": "92122 59286",
+   "contactEmail": "business.techtherapy7@gmail.com",
+   "clientFinalIntent": "ONBOARD"
+  },
+  "label": "Creator C008 TechTherapy7"
+ },
+ {
+  "kind": "update",
+  "model": "deliverable",
+  "id": "cmwylryph00d05te6fieohtm0",
+  "data": {
+   "scriptDocUrl": "Atomberg Wall Fan Comparison Video"
+  },
+  "label": "Creator C008 TechTherapy7 YT Dedicated https://youtu.be/ErlZYVVKX28?si=Xx1lTsxmBc0WOpVU"
+ },
+ {
+  "kind": "update",
+  "model": "deliverable",
+  "id": "cmwylryq000d25te67yag4yaf",
+  "data": {
+   "scriptDocUrl": "Atomberg Wall Fan YT Short Video"
+  },
+  "label": "Creator C008 TechTherapy7 YT Shorts https://youtube.com/shorts/BphMQCyf3zk?si=7Kp0V_8XY4_XPWhv"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwylryro00d85te66nnhfb0a",
+  "data": {
+   "contactPhone": "76709 75025",
+   "contactEmail": "clearbuy26@gmail.com",
+   "clientFinalIntent": "ONBOARD"
+  },
+  "label": "Creator C008 clearbuy1"
+ },
+ {
+  "kind": "update",
+  "model": "deliverable",
+  "id": "cmwylrys400da5te63hms1cku",
+  "data": {
+   "scriptDocUrl": "Clear Buy YTD exhaust fan"
+  },
+  "label": "Creator C008 clearbuy1 YT Dedicated https://youtu.be/er0MNmCroEg?si=S-jdGaMRNdik6xQK"
+ },
+ {
+  "kind": "update",
+  "model": "deliverable",
+  "id": "cmwylrysy00dc5te6kzubs5i5",
+  "data": {
+   "scriptDocUrl": "Clear Buy YTS exhaust fan"
+  },
+  "label": "Creator C008 clearbuy1 YT Shorts https://youtube.com/shorts/y0o1dnteFp8?si=XZAGzYU3e5SE9fHX"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwyls09900f85te6xnaadz6i",
+  "data": {
+   "contactPhone": "70127 08859",
+   "contactEmail": "rakshita.gowda@pocketaces.in",
+   "clientFinalIntent": "ONBOARD"
+  },
+  "label": "Creator C015 biggnerds"
+ },
+ {
+  "kind": "update",
+  "model": "deliverable",
+  "id": "cmwyls0bj00fa5te6d14kjmvo",
+  "data": {
+   "scriptDocUrl": "Biggnerds X Atomberg"
+  },
+  "label": "Creator C015 biggnerds Reel https://www.instagram.com/reel/DZzt70YsIn8/?igsh=cTc5cWc5YWg1aGls"
+ },
+ {
+  "kind": "update",
+  "model": "deliverable",
+  "id": "cmwyls0cn00fc5te6ral519u6",
+  "data": {
+   "scriptDocUrl": "Biggnerds X Atomberg"
+  },
+  "label": "Creator C015 biggnerds YT Shorts https://youtube.com/shorts/UgATuAQfiFU?si=RD2zPrLaLr8JjYOH"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwyls0et00fi5te6y8iaekme",
+  "data": {
+   "contactPhone": "70127 08859",
+   "contactEmail": "rakshita.gowda@pocketaces.in",
+   "clientFinalIntent": "ONBOARD",
+   "payoutPaymentStatus": "PAID"
+  },
+  "label": "Creator C015 arjunpandeyhere"
+ },
+ {
+  "kind": "update",
+  "model": "deliverable",
+  "id": "cmwyls0ff00fk5te6x1gu7h7t",
+  "data": {
+   "scriptDocUrl": ".Arjun X Atomberg"
+  },
+  "label": "Creator C015 arjunpandeyhere Reel https://www.instagram.com/reel/DeemP41p6FK/?dlrf=MXRpM2JvOHBnN21sMA=="
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwylrx0h00ai5te6xvu8dofa",
+  "data": {
+   "quotedCost": 73000,
+   "clientIntent": "ONBOARD",
+   "finalQuotedCost": 73000,
+   "pocUserId": "0b99c58f-6639-4b92-a18c-9b30aad1cce5",
+   "payoutInvoiceRaised": true,
+   "payoutInvoiceReceived": true,
+   "payoutPaymentStatus": "PAID"
+  },
+  "label": "Creator C006 theririjournal"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwylrx4g00ao5te6bt5kflr4",
+  "data": {
+   "quotedCost": 45000,
+   "clientIntent": "ONBOARD",
+   "finalQuotedCost": 45000,
+   "pocUserId": "0b99c58f-6639-4b92-a18c-9b30aad1cce5",
+   "payoutInvoiceRaised": true,
+   "payoutInvoiceReceived": true,
+   "payoutPaymentStatus": "PAID"
+  },
+  "label": "Creator C006 saloniigavde"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwylrx5w00au5te667004okl",
+  "data": {
+   "quotedCost": 43000,
+   "clientIntent": "ONBOARD",
+   "finalQuotedCost": 43000,
+   "pocUserId": "0b99c58f-6639-4b92-a18c-9b30aad1cce5",
+   "payoutInvoiceRaised": true,
+   "payoutInvoiceReceived": true,
+   "payoutPaymentStatus": "PAID"
+  },
+  "label": "Creator C006 chartered.couple"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwylrxa800b05te62l6duqpw",
+  "data": {
+   "quotedCost": 75000,
+   "clientIntent": "ONBOARD",
+   "finalQuotedCost": 75000,
+   "pocUserId": "0b99c58f-6639-4b92-a18c-9b30aad1cce5",
+   "payoutInvoiceRaised": true,
+   "payoutInvoiceReceived": true,
+   "payoutPaymentStatus": "PAID"
+  },
+  "label": "Creator C006 aswinonfinance"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwylrxjp00ba5te6drf6ih8n",
+  "data": {
+   "quotedCost": 55000,
+   "clientIntent": "ONBOARD",
+   "finalQuotedCost": 55000,
+   "pocUserId": "0b99c58f-6639-4b92-a18c-9b30aad1cce5",
+   "payoutInvoiceRaised": true,
+   "payoutInvoiceReceived": true,
+   "payoutPaymentStatus": "PAID"
+  },
+  "label": "Creator C006 ajmal.zakk"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwylrxm900bg5te63d0wi5ab",
+  "data": {
+   "quotedCost": 73000,
+   "clientIntent": "ONBOARD",
+   "finalQuotedCost": 73000,
+   "pocUserId": "0b99c58f-6639-4b92-a18c-9b30aad1cce5",
+   "payoutInvoiceRaised": true,
+   "payoutInvoiceReceived": true,
+   "payoutPaymentStatus": "PAID"
+  },
+  "label": "Creator C006 aswinmadappally"
+ },
+ {
+  "kind": "createCreator",
+  "label": "Creator C019 TechYouRL",
+  "data": {
+   "campaignId": "cmwow5mqv0001w250zq7uticy",
+   "name": "TechYouRL",
+   "channelHandle": "TechYouRL",
+   "profileUrl": null,
+   "youtubeUrl": "https://www.youtube.com/@TechYouRL/shorts",
+   "platformPrimary": "YOUTUBE_LONG",
+   "status": "ONBOARDED",
+   "quotedCostPublished": true,
+   "commercialsLocked": true,
+   "onboardedAt": "2026-11-20T11:24:03.556Z",
+   "pricingQueueEnteredAt": "2026-11-20T11:24:03.556Z",
+   "category": "Tech",
+   "language": "Hindi",
+   "internalCost": 38000,
+   "quotedCost": 40000,
+   "clientIntent": "ONBOARD",
+   "finalQuotedCost": 40000,
+   "clientFinalIntent": "ONBOARD",
+   "pocUserId": "0b99c58f-6639-4b92-a18c-9b30aad1cce5",
+   "rightsOfUsage": false,
+   "payoutInvoiceRaised": true,
+   "payoutInvoiceReceived": true,
+   "payoutPaymentStatus": "PAID"
+  },
+  "types": [
+   "YT_DEDICATED",
+   "YT_SHORTS",
+   "REEL"
+  ],
+  "deliverables": [
+   {
+    "type": "YT_DEDICATED",
+    "platform": "YOUTUBE_LONG",
+    "title": "YT Dedicated",
+    "status": "LIVE",
+    "productStatus": "DELIVERED",
+    "scriptStatus": "APPROVED",
+    "contentStatus": "APPROVED",
+    "liveLink": "https://youtu.be/73diQpr4Z6U",
+    "liveDate": "2026-10-05T18:30:00.000Z"
+   },
+   {
+    "type": "YT_SHORTS",
+    "platform": "YOUTUBE_SHORTS",
+    "title": "YT Shorts",
+    "status": "LIVE",
+    "productStatus": "DELIVERED",
+    "scriptStatus": "APPROVED",
+    "contentStatus": "APPROVED",
+    "liveLink": "https://youtube.com/shorts/8g3np4kxA44?si=UAF2mbq8VCdmrHJ0",
+    "liveDate": "2026-10-09T18:30:00.000Z"
+   },
+   {
+    "type": "REEL",
+    "platform": "INSTAGRAM_REEL",
+    "title": "Reel",
+    "status": "LIVE",
+    "productStatus": "DELIVERED",
+    "scriptStatus": "APPROVED",
+    "contentStatus": "APPROVED",
+    "liveLink": "https://www.instagram.com/reel/DeUeyq2yT5B/?cplk=am05NXRsYmE1ejRl",
+    "liveDate": "2026-10-09T18:30:00.000Z"
+   }
+  ]
+ },
+ {
+  "kind": "createCreator",
+  "label": "Creator C019 MrSanjoy",
+  "data": {
+   "campaignId": "cmwow5mqv0001w250zq7uticy",
+   "name": "MrSanjoy",
+   "channelHandle": "MrSanjoy",
+   "profileUrl": null,
+   "youtubeUrl": "https://www.youtube.com/@MrSanjoy/videos",
+   "platformPrimary": "YOUTUBE_LONG",
+   "status": "ONBOARDED",
+   "quotedCostPublished": true,
+   "commercialsLocked": true,
+   "onboardedAt": "2026-11-20T11:24:03.556Z",
+   "pricingQueueEnteredAt": "2026-11-20T11:24:03.556Z",
+   "category": "Tech",
+   "language": "Hindi",
+   "internalCost": 15000,
+   "quotedCost": 20000,
+   "clientIntent": "ONBOARD",
+   "finalQuotedCost": 20000,
+   "clientFinalIntent": "ONBOARD",
+   "pocUserId": "0b99c58f-6639-4b92-a18c-9b30aad1cce5",
+   "rightsOfUsage": false,
+   "payoutInvoiceRaised": true,
+   "payoutInvoiceReceived": true,
+   "payoutPaymentStatus": "PAID"
+  },
+  "types": [
+   "YT_DEDICATED"
+  ],
+  "deliverables": [
+   {
+    "type": "YT_DEDICATED",
+    "platform": "YOUTUBE_LONG",
+    "title": "YT Dedicated",
+    "status": "LIVE",
+    "productStatus": "DELIVERED",
+    "scriptStatus": "APPROVED",
+    "contentStatus": "APPROVED",
+    "liveLink": "https://youtu.be/AyptWWANAsU?si=n253Soah2BgWXnUw",
+    "liveDate": "2026-10-05T18:30:00.000Z"
+   }
+  ]
+ },
+ {
+  "kind": "createCreator",
+  "label": "Creator C019 techyimran",
+  "data": {
+   "campaignId": "cmwow5mqv0001w250zq7uticy",
+   "name": "techyimran",
+   "channelHandle": "techyimran",
+   "profileUrl": null,
+   "youtubeUrl": "https://www.youtube.com/@techyimran",
+   "platformPrimary": "YOUTUBE_LONG",
+   "status": "ONBOARDED",
+   "quotedCostPublished": true,
+   "commercialsLocked": true,
+   "onboardedAt": "2026-11-20T11:24:03.556Z",
+   "pricingQueueEnteredAt": "2026-11-20T11:24:03.556Z",
+   "category": "Tech",
+   "language": "Hindi",
+   "internalCost": 30000,
+   "quotedCost": 32000,
+   "clientIntent": "ONBOARD",
+   "finalQuotedCost": 32000,
+   "clientFinalIntent": "ONBOARD",
+   "pocUserId": "0b99c58f-6639-4b92-a18c-9b30aad1cce5",
+   "rightsOfUsage": false,
+   "payoutInvoiceRaised": true,
+   "payoutInvoiceReceived": true,
+   "payoutPaymentStatus": "PAID"
+  },
+  "types": [
+   "YT_DEDICATED"
+  ],
+  "deliverables": [
+   {
+    "type": "YT_DEDICATED",
+    "platform": "YOUTUBE_LONG",
+    "title": "YT Dedicated",
+    "status": "LIVE",
+    "productStatus": "DELIVERED",
+    "scriptStatus": "APPROVED",
+    "contentStatus": "APPROVED",
+    "liveLink": "https://youtu.be/bWkGdgXyhPs",
+    "liveDate": "2026-10-05T18:30:00.000Z"
+   }
+  ]
+ },
+ {
+  "kind": "createCreator",
+  "label": "Creator C019 vpadvices",
+  "data": {
+   "campaignId": "cmwow5mqv0001w250zq7uticy",
+   "name": "vpadvices",
+   "channelHandle": "vpadvices",
+   "profileUrl": null,
+   "youtubeUrl": "https://www.youtube.com/@vpadvices/videos",
+   "platformPrimary": "YOUTUBE_LONG",
+   "status": "ONBOARDED",
+   "quotedCostPublished": true,
+   "commercialsLocked": true,
+   "onboardedAt": "2026-11-20T11:24:03.556Z",
+   "pricingQueueEnteredAt": "2026-11-20T11:24:03.556Z",
+   "category": "Tech",
+   "language": "Hindi",
+   "internalCost": 10000,
+   "clientIntent": "ONBOARD",
+   "finalQuotedCost": 15000,
+   "clientFinalIntent": "ONBOARD",
+   "pocUserId": "0b99c58f-6639-4b92-a18c-9b30aad1cce5",
+   "rightsOfUsage": false,
+   "payoutInvoiceRaised": true,
+   "payoutInvoiceReceived": true,
+   "payoutPaymentStatus": "PAID"
+  },
+  "types": [
+   "YT_DEDICATED"
+  ],
+  "deliverables": [
+   {
+    "type": "YT_DEDICATED",
+    "platform": "YOUTUBE_LONG",
+    "title": "YT Dedicated",
+    "status": "LIVE",
+    "productStatus": "DELIVERED",
+    "scriptStatus": "APPROVED",
+    "contentStatus": "APPROVED",
+    "liveLink": "https://youtu.be/p03pxkxcv1s",
+    "liveDate": "2026-10-06T18:30:00.000Z"
+   }
+  ]
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwyls4k000mn5te6urle6anc",
+  "data": {
+   "clientIntent": "ONBOARD",
+   "finalQuotedCost": 32000,
+   "payoutInvoiceRaised": true,
+   "payoutInvoiceReceived": true,
+   "payoutPaymentStatus": "PAID"
+  },
+  "label": "Creator C023 abhinav_thul"
+ },
+ {
+  "kind": "createCreator",
+  "label": "Creator C018 Techoob",
+  "data": {
+   "campaignId": "cmwyls20n00j85te605vqq11m",
+   "name": "Techoob",
+   "channelHandle": "Techoob",
+   "profileUrl": null,
+   "youtubeUrl": "https://www.youtube.com/@Techoob/featured",
+   "platformPrimary": "YOUTUBE_LONG",
+   "status": "ONBOARDED",
+   "quotedCostPublished": true,
+   "commercialsLocked": true,
+   "onboardedAt": "2026-10-05T18:30:00.000Z",
+   "pricingQueueEnteredAt": "2026-10-05T18:30:00.000Z",
+   "category": "Tech",
+   "language": "Hindi",
+   "location": "Delhi",
+   "internalCost": 220000,
+   "clientIntent": "ONBOARD",
+   "finalQuotedCost": 270000,
+   "clientFinalIntent": "ONBOARD",
+   "pocUserId": "0b99c58f-6639-4b92-a18c-9b30aad1cce5",
+   "rightsOfUsage": false,
+   "payoutInvoiceRaised": true,
+   "payoutInvoiceReceived": true,
+   "payoutPaymentStatus": "ADVANCE_PAID"
+  },
+  "types": [
+   "YT_DEDICATED"
+  ],
+  "deliverables": [
+   {
+    "type": "YT_DEDICATED",
+    "platform": "YOUTUBE_LONG",
+    "title": "YT Dedicated",
+    "status": "LIVE",
+    "productStatus": "DELIVERED",
+    "scriptStatus": "APPROVED",
+    "contentStatus": "APPROVED",
+    "liveLink": "https://youtu.be/Pf42c5IIHvU",
+    "liveDate": "2026-11-28T18:30:00.000Z"
+   }
+  ]
+ },
+ {
+  "kind": "createCreator",
+  "label": "Creator C021 dr._nisarga_ms_gowda",
+  "data": {
+   "campaignId": "cmwyls2x000kz5te6ytgnn8bn",
+   "name": "dr._nisarga_ms_gowda",
+   "channelHandle": "dr._nisarga_ms_gowda",
+   "profileUrl": "https://www.instagram.com/dr._nisarga_ms_gowda/reels/",
+   "youtubeUrl": null,
+   "platformPrimary": "INSTAGRAM_REEL",
+   "status": "ONBOARDED",
+   "quotedCostPublished": true,
+   "commercialsLocked": true,
+   "onboardedAt": "2026-07-19T18:30:00.000Z",
+   "pricingQueueEnteredAt": "2026-07-19T18:30:00.000Z",
+   "category": "Lifestyle",
+   "language": "Kannada",
+   "location": "Banglore",
+   "internalCost": 6000,
+   "quotedCost": 9000,
+   "clientIntent": "ONBOARD",
+   "clientCounterCost": 9000,
+   "finalQuotedCost": 9000,
+   "clientFinalIntent": "ONBOARD",
+   "rightsOfUsage": false,
+   "payoutInvoiceRaised": false,
+   "payoutInvoiceReceived": false
+  },
+  "types": [
+   "REEL",
+   "REEL"
+  ],
+  "deliverables": [
+   {
+    "type": "REEL",
+    "platform": "INSTAGRAM_REEL",
+    "title": "Reel",
+    "status": "LIVE",
+    "productStatus": "DELIVERED",
+    "scriptStatus": "APPROVED",
+    "contentStatus": "APPROVED",
+    "liveLink": "https://www.instagram.com/reel/DcDhCVNhnk6/?igsh=Z3E1Z3NmMHFoeXJp",
+    "liveDate": "2026-08-16T18:30:00.000Z"
+   },
+   {
+    "type": "REEL",
+    "platform": "INSTAGRAM_REEL",
+    "title": "Reel",
+    "status": "LIVE",
+    "productStatus": "DELIVERED",
+    "contentStatus": "APPROVED",
+    "liveLink": "https://www.instagram.com/dr._nisarga_ms_gowda/reels/",
+    "liveDate": "2026-08-16T18:30:00.000Z"
+   }
+  ]
+ },
+ {
+  "kind": "createCreator",
+  "label": "Creator C023 shivani_divkar",
+  "data": {
+   "campaignId": "cmwyls4jl00ml5te6g3ub15q4",
+   "name": "shivani_divkar",
+   "channelHandle": "shivani_divkar",
+   "profileUrl": "https://www.instagram.com/shivani_divkar/reels/",
+   "youtubeUrl": null,
+   "platformPrimary": "INSTAGRAM_REEL",
+   "status": "ONBOARDED",
+   "quotedCostPublished": true,
+   "commercialsLocked": true,
+   "onboardedAt": "2026-11-06T18:30:00.000Z",
+   "pricingQueueEnteredAt": "2026-11-06T18:30:00.000Z",
+   "category": "Lifestyle/ Mom",
+   "language": "Hindi",
+   "location": "Goa",
+   "internalCost": 30000,
+   "quotedCost": 30000,
+   "clientIntent": "ONBOARD",
+   "finalQuotedCost": 30000,
+   "clientFinalIntent": "ONBOARD",
+   "pocUserId": "0b99c58f-6639-4b92-a18c-9b30aad1cce5",
+   "usageDurationDays": 60,
+   "rightsOfUsage": true,
+   "payoutInvoiceRaised": false,
+   "payoutInvoiceReceived": false
+  },
+  "types": [
+   "COLLAB_REEL"
+  ],
+  "deliverables": [
+   {
+    "type": "COLLAB_REEL",
+    "platform": "INSTAGRAM_REEL",
+    "title": "Collab Reel",
+    "status": "CONTENT_APPROVED",
+    "scriptStatus": "APPROVED",
+    "contentStatus": "APPROVED"
+   }
+  ]
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwylrvim008f5te6lm71u6m9",
+  "data": {
+   "quotedCost": 135000,
+   "clientIntent": "ONBOARD",
+   "finalQuotedCost": 135000,
+   "pocUserId": "332ca282-8db1-4988-a547-3fbb34f37195",
+   "payoutInvoiceRaised": true,
+   "payoutInvoiceReceived": true,
+   "payoutPaymentStatus": "PAID"
+  },
+  "label": "Creator C004 AmanDhingraYT"
+ },
+ {
+  "kind": "update",
+  "model": "deliverable",
+  "id": "cmwylrvj8008h5te6n41brf8h",
+  "data": {
+   "scriptDocUrl": "Brave ark- AMAN DHINGRA script (YTD)",
+   "liveLink": "This ₹30,000 Android Tablet is Actually GOOD?! ⚡️ Brave Ark Review - YouTube"
+  },
+  "label": "Creator C004 AmanDhingraYT YT Dedicated This ₹30,000 Android Tablet is Actually GOOD?! ⚡️ Brave Ark Review - YouTube"
+ },
+ {
+  "kind": "update",
+  "model": "deliverable",
+  "id": "cmwylrvjy008j5te615y0p4ul",
+  "data": {
+   "scriptDocUrl": "BraveXAman yts script",
+   "liveLink": "Brave Ark Tablet Review⚡️Best Android Tablet Under ₹30000 in Flipkart BBD & Amazon GIF Sale! #shorts - YouTube"
+  },
+  "label": "Creator C004 AmanDhingraYT YT Shorts Brave Ark Tablet Review⚡️Best Android Tablet Under ₹30000 in Flipkart BBD & Amazon GIF Sale! #shorts - YouTube"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwylrvnz008p5te6y9rgw7sg",
+  "data": {
+   "quotedCost": 160000,
+   "clientIntent": "ONBOARD",
+   "finalQuotedCost": 160000,
+   "pocUserId": "332ca282-8db1-4988-a547-3fbb34f37195",
+   "payoutInvoiceRaised": true,
+   "payoutInvoiceReceived": true,
+   "payoutPaymentStatus": "PAID"
+  },
+  "label": "Creator C004 GadgetGig"
+ },
+ {
+  "kind": "update",
+  "model": "deliverable",
+  "id": "cmwylrvp8008r5te6yeersplz",
+  "data": {
+   "scriptDocUrl": "Brave ARK Tablet Review | Gadget Gig",
+   "liveLink": "Brave Ark Tablet Review! Can This Actually REPLACE Your Laptop?? - YouTube"
+  },
+  "label": "Creator C004 GadgetGig YT Dedicated Brave Ark Tablet Review! Can This Actually REPLACE Your Laptop?? - YouTube"
+ },
+ {
+  "kind": "update",
+  "model": "deliverable",
+  "id": "cmwylrvpx008t5te61zyov541",
+  "data": {
+   "scriptDocUrl": "Brave Ark YTS",
+   "liveLink": "Brave Ark: The Android Tablet That Replaces a Laptop? #gadgetgig #braveark #besttablets2026 #short - YouTube"
+  },
+  "label": "Creator C004 GadgetGig YT Shorts Brave Ark: The Android Tablet That Replaces a Laptop? #gadgetgig #braveark #besttablets2026 #short - YouTube"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwvt92wk0002rapf2jrxyj1s",
+  "data": {
+   "location": "Mumbai",
+   "clientFinalIntent": "ONBOARD",
+   "usageDurationDays": 31,
+   "payoutInvoiceRaised": true,
+   "payoutInvoiceReceived": true,
+   "payoutPaymentStatus": "PAID"
+  },
+  "label": "Creator C005 Urban Rasoi"
+ },
+ {
+  "kind": "create",
+  "model": "shortlistDeliverable",
+  "label": "Creator C005 Urban Rasoi shortlist type YT Integrated",
+  "data": {
+   "creatorId": "cmwvt92wk0002rapf2jrxyj1s",
+   "deliverableType": "YT_INTEGRATED"
+  }
+ },
+ {
+  "kind": "update",
+  "model": "deliverable",
+  "id": "cmwvtaz6k000114dgdof839lx",
+  "data": {
+   "productStatus": "DELIVERED",
+   "scriptStatus": "APPROVED",
+   "scriptDocUrl": "Nutri Blender | Urban Rasoi",
+   "contentStatus": "APPROVED",
+   "liveLink": "1 Blender, Multiple Uses! 😍 Atomberg Zephyr Nutri Blender Review | Urban Rasoi - YouTube",
+   "liveDate": "2026-10-26T18:30:00.000Z"
+  },
+  "label": "Creator C005 Urban Rasoi YT Dedicated 1 Blender, Multiple Uses! 😍 Atomberg Zephyr Nutri Blender Review | Urban Rasoi - YouTube"
+ },
+ {
+  "kind": "update",
+  "model": "deliverable",
+  "id": "cmwvtaz72000314dgf75z7c9e",
+  "data": {
+   "productStatus": "DELIVERED",
+   "scriptStatus": "APPROVED",
+   "scriptDocUrl": "Nutri Blender | Urban Rasoi",
+   "contentStatus": "APPROVED",
+   "liveLink": "1 Blender Multiple Uses | Atomberg Zephyr Nutriblender | Short - YouTube",
+   "liveDate": "2026-10-29T18:30:00.000Z"
+  },
+  "label": "Creator C005 Urban Rasoi YT Shorts 1 Blender Multiple Uses | Atomberg Zephyr Nutriblender | Short - YouTube"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwylru1h00505te6gzk149uv",
+  "data": {
+   "quotedCost": 90000,
+   "clientIntent": "ONBOARD",
+   "finalQuotedCost": 90000,
+   "pocUserId": "332ca282-8db1-4988-a547-3fbb34f37195",
+   "payoutInvoiceRaised": true,
+   "payoutInvoiceReceived": true,
+   "payoutPaymentStatus": "PAID"
+  },
+  "label": "Creator C003 Urban Rasoi"
+ },
+ {
+  "kind": "update",
+  "model": "deliverable",
+  "id": "cmwylru2900525te62xyij1vc",
+  "data": {
+   "scriptDocUrl": "Urban rasoi- Exhaust fan script",
+   "liveLink": "10 Mistakes to Avoid for a Clean & Organized Bathroom! | Atomberg Exhaust Studio | Urban Rasoi - YouTube"
+  },
+  "label": "Creator C003 Urban Rasoi YT Dedicated 10 Mistakes to Avoid for a Clean & Organized Bathroom! | Atomberg Exhaust Studio | Urban Rasoi - YouTube"
+ },
+ {
+  "kind": "update",
+  "model": "deliverable",
+  "id": "cmwylru5900545te6bmrour5e",
+  "data": {
+   "scriptDocUrl": "Urban rasoi- Exhaust fan script"
+  },
+  "label": "Creator C003 Urban Rasoi YT Shorts https://youtube.com/shorts/WlwVZLtGJoM?si=BxvZHPOYgaXMcAXs"
+ },
+ {
+  "kind": "createCreator",
+  "label": "Creator C008 SumitYPF",
+  "data": {
+   "campaignId": "cmwylrynw00cw5te6jef1fb8n",
+   "name": "SumitYPF",
+   "channelHandle": "SumitYPF",
+   "profileUrl": null,
+   "youtubeUrl": "https://www.youtube.com/@SumitYPF/videos",
+   "platformPrimary": "YOUTUBE_LONG",
+   "status": "ONBOARDED",
+   "quotedCostPublished": true,
+   "commercialsLocked": true,
+   "onboardedAt": "2026-10-07T18:30:00.000Z",
+   "pricingQueueEnteredAt": "2026-10-07T18:30:00.000Z",
+   "category": "Tech",
+   "language": "Hindi",
+   "internalCost": 25000,
+   "quotedCost": 35000,
+   "clientIntent": "ONBOARD",
+   "finalQuotedCost": 35000,
+   "clientFinalIntent": "ONBOARD",
+   "pocUserId": "332ca282-8db1-4988-a547-3fbb34f37195",
+   "rightsOfUsage": false,
+   "payoutInvoiceRaised": true,
+   "payoutInvoiceReceived": true,
+   "payoutPaymentStatus": "NOT_STARTED"
+  },
+  "types": [
+   "YT_DEDICATED",
+   "YT_SHORTS"
+  ],
+  "deliverables": [
+   {
+    "type": "YT_DEDICATED",
+    "platform": "YOUTUBE_LONG",
+    "title": "YT Dedicated",
+    "status": "LIVE",
+    "productStatus": "DELIVERED",
+    "scriptStatus": "APPROVED",
+    "scriptDocUrl": "https://docs.google.com/document/d/1F2u-2Cfdj22iUKVILr7r9cOpzWM9nNqu/edit?usp=sharing&ouid=107670084851037351031&rtpof=true&sd=true",
+    "contentStatus": "APPROVED",
+    "liveLink": "⚡5W → 60W 🤯 ENERGY SAVING BEST TABLE FAN UNDER 3000 🌀 Airflow, Noise & Features Compared! 🏆 - YouTube",
+    "liveDate": "2026-10-10T18:30:00.000Z"
+   },
+   {
+    "type": "YT_SHORTS",
+    "platform": "YOUTUBE_SHORTS",
+    "title": "YT Shorts",
+    "status": "LIVE",
+    "productStatus": "DELIVERED",
+    "scriptStatus": "APPROVED",
+    "scriptDocUrl": "https://docs.google.com/document/d/1F2u-2Cfdj22iUKVILr7r9cOpzWM9nNqu/edit?usp=sharing&ouid=107670084851037351031&rtpof=true&sd=true",
+    "contentStatus": "APPROVED",
+    "liveLink": "⚡5W → 60W 🤯 SMART FAN→ORDINARY PRICE! 💸 ENERGY-SAVING BEST TABLE FAN UNDER 3000 🌀 - YouTube",
+    "liveDate": "2026-10-12T18:30:00.000Z"
+   }
+  ]
+ },
+ {
+  "kind": "createCreator",
+  "label": "Creator C019 Invention Destroy",
+  "data": {
+   "campaignId": "cmwow5mqv0001w250zq7uticy",
+   "name": "Invention Destroy",
+   "channelHandle": "Invention Destroy",
+   "profileUrl": null,
+   "youtubeUrl": "https://www.youtube.com/@InventionDestroy",
+   "platformPrimary": "YOUTUBE_LONG",
+   "status": "ONBOARDED",
+   "quotedCostPublished": true,
+   "commercialsLocked": true,
+   "onboardedAt": "2026-11-20T11:24:03.556Z",
+   "pricingQueueEnteredAt": "2026-11-20T11:24:03.556Z",
+   "category": "Tech",
+   "language": "Hindi",
+   "internalCost": 230000,
+   "quotedCost": 230000,
+   "clientIntent": "ONBOARD",
+   "finalQuotedCost": 250000,
+   "clientFinalIntent": "ONBOARD",
+   "pocUserId": "332ca282-8db1-4988-a547-3fbb34f37195",
+   "rightsOfUsage": false,
+   "payoutInvoiceRaised": true,
+   "payoutInvoiceReceived": true,
+   "payoutPaymentStatus": "PAID"
+  },
+  "types": [
+   "YT_DEDICATED"
+  ],
+  "deliverables": [
+   {
+    "type": "YT_DEDICATED",
+    "platform": "YOUTUBE_LONG",
+    "title": "YT Dedicated",
+    "status": "LIVE",
+    "productStatus": "DELIVERED",
+    "scriptStatus": "APPROVED",
+    "contentStatus": "APPROVED",
+    "liveLink": "Most People Buy the WRONG RO Water Purifier! 😱 Atomberg Intellon vs Native M2 Pro - YouTube",
+    "liveDate": "2026-10-21T18:30:00.000Z"
+   }
+  ]
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwylrrud001m5te65gqgzi7t",
+  "data": {
+   "quotedCost": 120000,
+   "clientIntent": "ONBOARD",
+   "finalQuotedCost": 120000,
+   "pocUserId": "332ca282-8db1-4988-a547-3fbb34f37195",
+   "payoutInvoiceRaised": true,
+   "payoutInvoiceReceived": true,
+   "payoutPaymentStatus": "PAID"
+  },
+  "label": "Creator C001 Solar Claps"
+ },
+ {
+  "kind": "update",
+  "model": "deliverable",
+  "id": "cmwylrruw001o5te638mrmowb",
+  "data": {
+   "scriptDocUrl": "Best Mattress Script by SolarClap",
+   "liveLink": "Best Mattress 2026 in India | Best Mattress for Back Pain | Best Orthopedic Mattress for Back Pain"
+  },
+  "label": "Creator C001 Solar Claps YT Dedicated Best Mattress 2026 in India | Best Mattress for Back Pain | Best Orthopedic Mattress for Back Pain"
+ },
+ {
+  "kind": "update",
+  "model": "deliverable",
+  "id": "cmwylrrve001q5te698kclm1t",
+  "data": {
+   "scriptDocUrl": "Mattress Shorts Script by SolarClap",
+   "liveLink": "Best Orthopedic Mattress for Back Pain - YouTube"
+  },
+  "label": "Creator C001 Solar Claps YT Shorts Best Orthopedic Mattress for Back Pain - YouTube"
+ },
+ {
+  "kind": "update",
+  "model": "deliverable",
+  "id": "cmwylrrwm001s5te6zb9zsxkr",
+  "data": {
+   "scriptDocUrl": "Mattress Shorts Script by SolarClap",
+   "liveLink": "https://www.youtube.com/shorts/rCB2zH7Kvzc",
+   "liveDate": "2026-11-28T18:30:00.000Z"
+  },
+  "label": "Creator C001 Solar Claps YT Shorts https://www.youtube.com/shorts/rCB2zH7Kvzc"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwylrry1001y5te6gleuzdpy",
+  "data": {
+   "quotedCost": 110000,
+   "clientIntent": "ONBOARD",
+   "finalQuotedCost": 110000,
+   "pocUserId": "332ca282-8db1-4988-a547-3fbb34f37195",
+   "payoutInvoiceRaised": true,
+   "payoutInvoiceReceived": true,
+   "payoutPaymentStatus": "PAID"
+  },
+  "label": "Creator C001 Breakless Unboxing"
+ },
+ {
+  "kind": "update",
+  "model": "deliverable",
+  "id": "cmwylrryk00205te6v4xqdksc",
+  "data": {
+   "liveLink": "Wakefit Xpertgrid Mattress Review Unboxing | Best Mattress In India 2026 | Adaptive Cooling Grid - YouTube"
+  },
+  "label": "Creator C001 Breakless Unboxing YT Dedicated Wakefit Xpertgrid Mattress Review Unboxing | Best Mattress In India 2026 | Adaptive Cooling Grid - YouTube"
+ },
+ {
+  "kind": "update",
+  "model": "deliverable",
+  "id": "cmwylrrzp00225te617kxiys1",
+  "data": {
+   "scriptDocUrl": "Breakless Unboxing Wakefit Yts 1",
+   "liveLink": "Wakefit Xpert Grid Mattress Unboxing #unboxing #unboxingvideo #wakefit #mattress #bedroom #shorts - YouTube"
+  },
+  "label": "Creator C001 Breakless Unboxing YT Shorts Wakefit Xpert Grid Mattress Unboxing #unboxing #unboxingvideo #wakefit #mattress #bedroom #shorts - YouTube"
+ },
+ {
+  "kind": "update",
+  "model": "deliverable",
+  "id": "cmwylrs0300245te6135i4ybe",
+  "data": {
+   "scriptDocUrl": "Breakless unboxing Yts 2 script"
+  },
+  "label": "Creator C001 Breakless Unboxing YT Shorts https://youtube.com/shorts/_u9mfBAmj5Y?si=6ZDRnjmqY47ENx2k"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwylrs1l002a5te6f6bnf73i",
+  "data": {
+   "quotedCost": 220000,
+   "clientIntent": "ONBOARD",
+   "finalQuotedCost": 220000,
+   "pocUserId": "332ca282-8db1-4988-a547-3fbb34f37195",
+   "payoutInvoiceRaised": true,
+   "payoutInvoiceReceived": true,
+   "payoutPaymentStatus": "PAID"
+  },
+  "label": "Creator C001 Ansh Nakwal"
+ },
+ {
+  "kind": "update",
+  "model": "deliverable",
+  "id": "cmwylrs26002c5te6ppn1vhaa",
+  "data": {
+   "scriptDocUrl": "Ansh Nakwal Ytd",
+   "liveLink": "I Tested Best Mattress in 2026 - Wakefit vs Emma - YouTube"
+  },
+  "label": "Creator C001 Ansh Nakwal YT Dedicated I Tested Best Mattress in 2026 - Wakefit vs Emma - YouTube"
+ },
+ {
+  "kind": "update",
+  "model": "deliverable",
+  "id": "cmwylrs3t002e5te6clvl9d1f",
+  "data": {
+   "scriptDocUrl": "Wake Fit Shorts"
+  },
+  "label": "Creator C001 Ansh Nakwal YT Shorts https://youtube.com/shorts/Zio1LI4R8CM?si=QiHUcRDZkEAVz-jE"
+ },
+ {
+  "kind": "update",
+  "model": "deliverable",
+  "id": "cmwylrs4b002g5te6yyfxni7g",
+  "data": {
+   "scriptDocUrl": "Wake Fit Shorts"
+  },
+  "label": "Creator C001 Ansh Nakwal YT Shorts https://youtube.com/shorts/EEf3bdK71Jo?si=pU9cfg0lCGUAK4ct"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwyls00e00eq5te6e2x8siha",
+  "data": {
+   "quotedCost": 55000,
+   "clientIntent": "ONBOARD",
+   "finalQuotedCost": 80000,
+   "payoutInvoiceRaised": true,
+   "payoutInvoiceReceived": true,
+   "payoutPaymentStatus": "PAID"
+  },
+  "label": "Creator C011 Khyati Khetia"
+ },
+ {
+  "kind": "update",
+  "model": "deliverable",
+  "id": "cmwyls00y00es5te6fyk2tqjf",
+  "data": {
+   "scriptDocUrl": "Atomberg UGC Khyati Khetia.docx"
+  },
+  "label": "Creator C011 Khyati Khetia Reel"
+ },
+ {
+  "kind": "createCreator",
+  "label": "Creator C021 @varshaminnu_08",
+  "data": {
+   "campaignId": "cmwyls2x000kz5te6ytgnn8bn",
+   "name": "varshaminnu_08",
+   "channelHandle": "varshaminnu_08",
+   "profileUrl": "https://www.instagram.com/varshaminnu_08/",
+   "youtubeUrl": null,
+   "platformPrimary": "INSTAGRAM_REEL",
+   "status": "ONBOARDED",
+   "quotedCostPublished": true,
+   "commercialsLocked": true,
+   "onboardedAt": "2026-07-19T18:30:00.000Z",
+   "pricingQueueEnteredAt": "2026-07-19T18:30:00.000Z",
+   "category": "Lifestyle",
+   "language": "Telugu",
+   "location": "Hyderabad",
+   "internalCost": 7000,
+   "quotedCost": 9000,
+   "clientIntent": "ONBOARD",
+   "clientCounterCost": 9000,
+   "finalQuotedCost": 9000,
+   "clientFinalIntent": "ONBOARD",
+   "pocUserId": "57a19233-305d-439b-8f8c-c884bf13b589",
+   "rightsOfUsage": false,
+   "payoutInvoiceRaised": true,
+   "payoutInvoiceReceived": true,
+   "payoutPaymentStatus": "PAID"
+  },
+  "types": [
+   "REEL"
+  ],
+  "deliverables": [
+   {
+    "type": "REEL",
+    "platform": "INSTAGRAM_REEL",
+    "title": "Reel",
+    "status": "LIVE",
+    "productStatus": "DELIVERED",
+    "scriptStatus": "APPROVED",
+    "contentStatus": "APPROVED",
+    "liveLink": "https://www.instagram.com/reel/Db-uxxmvkqd/?igsh=MWVmcGpiaWxsMnRndA==",
+    "liveDate": "2026-08-12T18:30:00.000Z"
+   }
+  ]
+ },
+ {
+  "kind": "createCreator",
+  "label": "Creator C021 @vamshika_aa",
+  "data": {
+   "campaignId": "cmwyls2x000kz5te6ytgnn8bn",
+   "name": "vamshika_aa",
+   "channelHandle": "vamshika_aa",
+   "profileUrl": "https://www.instagram.com/vamshika_aa/",
+   "youtubeUrl": null,
+   "platformPrimary": "INSTAGRAM_REEL",
+   "status": "ONBOARDED",
+   "quotedCostPublished": true,
+   "commercialsLocked": true,
+   "onboardedAt": "2026-07-19T18:30:00.000Z",
+   "pricingQueueEnteredAt": "2026-07-19T18:30:00.000Z",
+   "category": "Lifestyle",
+   "language": "Telugu",
+   "location": "Hyderabad",
+   "internalCost": 4500,
+   "quotedCost": 7000,
+   "clientIntent": "ONBOARD",
+   "clientCounterCost": 7000,
+   "finalQuotedCost": 7000,
+   "clientFinalIntent": "ONBOARD",
+   "pocUserId": "57a19233-305d-439b-8f8c-c884bf13b589",
+   "rightsOfUsage": false,
+   "payoutInvoiceRaised": true,
+   "payoutInvoiceReceived": true,
+   "payoutPaymentStatus": "PAID"
+  },
+  "types": [
+   "REEL"
+  ],
+  "deliverables": [
+   {
+    "type": "REEL",
+    "platform": "INSTAGRAM_REEL",
+    "title": "Reel",
+    "status": "LIVE",
+    "productStatus": "DELIVERED",
+    "scriptStatus": "APPROVED",
+    "contentStatus": "APPROVED",
+    "liveLink": "https://www.instagram.com/reel/Db8A3lhTJ2L/?igsh=eGdqNmR2MnBhbWsx",
+    "liveDate": "2026-08-11T18:30:00.000Z"
+   }
+  ]
+ },
+ {
+  "kind": "createCreator",
+  "label": "Creator C021 @deekshakodiganti",
+  "data": {
+   "campaignId": "cmwyls2x000kz5te6ytgnn8bn",
+   "name": "deekshakodiganti",
+   "channelHandle": "deekshakodiganti",
+   "profileUrl": "https://www.instagram.com/deekshakodiganti/?hl=en",
+   "youtubeUrl": null,
+   "platformPrimary": "INSTAGRAM_REEL",
+   "status": "ONBOARDED",
+   "quotedCostPublished": true,
+   "commercialsLocked": true,
+   "onboardedAt": "2026-07-19T18:30:00.000Z",
+   "pricingQueueEnteredAt": "2026-07-19T18:30:00.000Z",
+   "category": "Lifestyle",
+   "language": "Telugu",
+   "location": "Hyderabad",
+   "internalCost": 20000,
+   "quotedCost": 26000,
+   "clientIntent": "ONBOARD",
+   "clientCounterCost": 26000,
+   "finalQuotedCost": 26000,
+   "clientFinalIntent": "ONBOARD",
+   "pocUserId": "57a19233-305d-439b-8f8c-c884bf13b589",
+   "rightsOfUsage": false,
+   "payoutInvoiceRaised": true,
+   "payoutInvoiceReceived": true,
+   "payoutPaymentStatus": "PAID"
+  },
+  "types": [
+   "REEL"
+  ],
+  "deliverables": [
+   {
+    "type": "REEL",
+    "platform": "INSTAGRAM_REEL",
+    "title": "Reel",
+    "status": "LIVE",
+    "productStatus": "DELIVERED",
+    "scriptStatus": "APPROVED",
+    "contentStatus": "APPROVED",
+    "liveLink": "https://www.instagram.com/reel/Db-qJjHz8l9/?igsh=MTU5YmxrNHZvcGx5dw==",
+    "liveDate": "2026-08-12T18:30:00.000Z"
+   }
+  ]
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwyls7ow00s25te613ep43xb",
+  "data": {
+   "quotedCost": 27000,
+   "clientIntent": "ONBOARD",
+   "clientCounterCost": 27000,
+   "finalQuotedCost": 27000,
+   "pocUserId": "57a19233-305d-439b-8f8c-c884bf13b589",
+   "payoutInvoiceRaised": true,
+   "payoutInvoiceReceived": true,
+   "payoutPaymentStatus": "PAID"
+  },
+  "label": "Creator C026 @ siriyo06"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwyls0zk00gq5te6zob2e6kb",
+  "data": {
+   "quotedCost": 190000,
+   "clientIntent": "ONBOARD",
+   "clientCounterCost": 190000,
+   "finalQuotedCost": 190000,
+   "pocUserId": "57a19233-305d-439b-8f8c-c884bf13b589",
+   "payoutInvoiceRaised": true,
+   "payoutInvoiceReceived": true,
+   "payoutPaymentStatus": "PAID"
+  },
+  "label": "Creator C016 ashtrixx"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwylrvtc008z5te66lmjkmtl",
+  "data": {
+   "location": "Kurnool",
+   "quotedCost": 220000,
+   "clientIntent": "ONBOARD",
+   "clientCounterCost": 220000,
+   "finalQuotedCost": 220000,
+   "pocUserId": "57a19233-305d-439b-8f8c-c884bf13b589",
+   "payoutInvoiceRaised": true,
+   "payoutInvoiceReceived": true,
+   "payoutPaymentStatus": "PAID"
+  },
+  "label": "Creator C004 Telugu TechWorld"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwylrw0200995te64aubbrpq",
+  "data": {
+   "quotedCost": 235000,
+   "clientIntent": "ONBOARD",
+   "clientCounterCost": 235000,
+   "finalQuotedCost": 235000,
+   "pocUserId": "57a19233-305d-439b-8f8c-c884bf13b589",
+   "payoutInvoiceRaised": true,
+   "payoutInvoiceReceived": true,
+   "payoutPaymentStatus": "PAID"
+  },
+  "label": "Creator C004 TeluguTech Tuts"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwylrw4w009j5te6yw8o6v33",
+  "data": {
+   "quotedCost": 180000,
+   "clientIntent": "ONBOARD",
+   "clientCounterCost": 180000,
+   "finalQuotedCost": 180000,
+   "pocUserId": "57a19233-305d-439b-8f8c-c884bf13b589",
+   "payoutInvoiceRaised": true,
+   "payoutInvoiceReceived": true,
+   "payoutPaymentStatus": "PAID"
+  },
+  "label": "Creator C004 ezighar"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwylrwgm009t5te6laleakxq",
+  "data": {
+   "quotedCost": 388000,
+   "clientIntent": "ONBOARD",
+   "clientCounterCost": 388000,
+   "finalQuotedCost": 388000,
+   "pocUserId": "57a19233-305d-439b-8f8c-c884bf13b589",
+   "payoutInvoiceRaised": true,
+   "payoutInvoiceReceived": true,
+   "payoutPaymentStatus": "PAID"
+  },
+  "label": "Creator C004 VaasuTechVlogs"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwylrwnd00a35te6hctlgi55",
+  "data": {
+   "quotedCost": 170000,
+   "clientIntent": "ONBOARD",
+   "clientCounterCost": 170000,
+   "finalQuotedCost": 170000,
+   "pocUserId": "57a19233-305d-439b-8f8c-c884bf13b589",
+   "payoutInvoiceRaised": true,
+   "payoutInvoiceReceived": true,
+   "payoutPaymentStatus": "PAID"
+  },
+  "label": "Creator C004 TharunTeluguTech"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwyls1ee00hj5te6aw4jcepd",
+  "data": {
+   "quotedCost": 320000,
+   "clientIntent": "ONBOARD",
+   "clientCounterCost": 320000,
+   "finalQuotedCost": 320000,
+   "pocUserId": "57a19233-305d-439b-8f8c-c884bf13b589",
+   "payoutInvoiceRaised": true,
+   "payoutInvoiceReceived": true,
+   "payoutPaymentStatus": "PAID"
+  },
+  "label": "Creator C017 Naatu Tech"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwyls1ho00ht5te6aea10l48",
+  "data": {
+   "quotedCost": 10000,
+   "clientIntent": "ONBOARD",
+   "clientCounterCost": 10000,
+   "finalQuotedCost": 10000,
+   "pocUserId": "57a19233-305d-439b-8f8c-c884bf13b589",
+   "payoutInvoiceRaised": true,
+   "payoutInvoiceReceived": true,
+   "payoutPaymentStatus": "PAID"
+  },
+  "label": "Creator C017 Satya Tech Telugu"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwyls1j200hz5te6wuxv1qh5",
+  "data": {
+   "quotedCost": 22000,
+   "clientIntent": "ONBOARD",
+   "clientCounterCost": 22000,
+   "finalQuotedCost": 22000,
+   "pocUserId": "57a19233-305d-439b-8f8c-c884bf13b589",
+   "payoutInvoiceRaised": true,
+   "payoutInvoiceReceived": true,
+   "payoutPaymentStatus": "PAID"
+  },
+  "label": "Creator C017 Tech 24"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwylrs71002m5te6vh0vu4hw",
+  "data": {
+   "quotedCost": 280000,
+   "clientIntent": "ONBOARD",
+   "clientCounterCost": 280000,
+   "finalQuotedCost": 280000,
+   "pocUserId": "57a19233-305d-439b-8f8c-c884bf13b589",
+   "payoutInvoiceRaised": true,
+   "payoutInvoiceReceived": true,
+   "payoutPaymentStatus": "PAID"
+  },
+  "label": "Creator C001 TechRJ"
+ },
+ {
+  "kind": "createCreator",
+  "label": "Creator C019 TeluguTech Tuts",
+  "data": {
+   "campaignId": "cmwow5mqv0001w250zq7uticy",
+   "name": "TeluguTech Tuts",
+   "channelHandle": "TeluguTech Tuts",
+   "profileUrl": null,
+   "youtubeUrl": "https://www.youtube.com/c/hafiztime/videos",
+   "platformPrimary": "YOUTUBE_LONG",
+   "status": "ONBOARDED",
+   "quotedCostPublished": true,
+   "commercialsLocked": true,
+   "onboardedAt": "2026-11-20T11:24:03.556Z",
+   "pricingQueueEnteredAt": "2026-11-20T11:24:03.556Z",
+   "category": "Tech",
+   "language": "Telugu",
+   "internalCost": 125000,
+   "quotedCost": 140000,
+   "clientIntent": "ONBOARD",
+   "clientCounterCost": 140000,
+   "finalQuotedCost": 140000,
+   "clientFinalIntent": "ONBOARD",
+   "pocUserId": "57a19233-305d-439b-8f8c-c884bf13b589",
+   "rightsOfUsage": false,
+   "payoutInvoiceRaised": true,
+   "payoutInvoiceReceived": true,
+   "payoutPaymentStatus": "PAID"
+  },
+  "types": [
+   "YT_DEDICATED"
+  ],
+  "deliverables": []
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwylrxu800bp5te6lj8ifiqt",
+  "data": {
+   "quotedCost": 125000,
+   "clientIntent": "ONBOARD",
+   "clientCounterCost": 125000,
+   "finalQuotedCost": 125000,
+   "pocUserId": "57a19233-305d-439b-8f8c-c884bf13b589",
+   "payoutInvoiceRaised": true,
+   "payoutInvoiceReceived": true,
+   "payoutPaymentStatus": "PAID"
+  },
+  "label": "Creator C007 kaccha.limboo"
+ },
+ {
+  "kind": "createCreator",
+  "label": "Creator C019 itlumilikhita",
+  "data": {
+   "campaignId": "cmwow5mqv0001w250zq7uticy",
+   "name": "itlumilikhita",
+   "channelHandle": "itlumilikhita",
+   "profileUrl": null,
+   "youtubeUrl": "https://youtube.com/@itlumilikhita?si=Py7jwvDJvXrR7vNZ",
+   "platformPrimary": "YOUTUBE_LONG",
+   "status": "ONBOARDED",
+   "quotedCostPublished": true,
+   "commercialsLocked": true,
+   "onboardedAt": "2026-11-20T11:24:03.556Z",
+   "pricingQueueEnteredAt": "2026-11-20T11:24:03.556Z",
+   "category": "Tech",
+   "language": "Telugu",
+   "internalCost": 15000,
+   "quotedCost": 2500,
+   "clientIntent": "ONBOARD",
+   "clientCounterCost": 2500,
+   "finalQuotedCost": 2500,
+   "clientFinalIntent": "ONBOARD",
+   "pocUserId": "57a19233-305d-439b-8f8c-c884bf13b589",
+   "rightsOfUsage": false,
+   "payoutInvoiceRaised": true,
+   "payoutInvoiceReceived": true,
+   "payoutPaymentStatus": "PAID"
+  },
+  "types": [
+   "YT_DEDICATED",
+   "YT_SHORTS"
+  ],
+  "deliverables": [
+   {
+    "type": "YT_DEDICATED",
+    "platform": "YOUTUBE_LONG",
+    "title": "YT Dedicated",
+    "status": "LIVE",
+    "productStatus": "DELIVERED",
+    "scriptStatus": "APPROVED",
+    "contentStatus": "APPROVED",
+    "liveLink": "https://www.youtube.com/watch?v=Qz4xV6PDT8o",
+    "liveDate": "2026-10-06T18:30:00.000Z"
+   },
+   {
+    "type": "YT_SHORTS",
+    "platform": "YOUTUBE_SHORTS",
+    "title": "YT Shorts",
+    "status": "LIVE",
+    "productStatus": "DELIVERED",
+    "scriptStatus": "APPROVED",
+    "contentStatus": "APPROVED",
+    "liveLink": "https://youtube.com/shorts/VABoilw_uA4?feature=share",
+    "liveDate": "2026-10-07T18:30:00.000Z"
+   }
+  ]
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwyls7tv00sd5te6iapvdcem",
+  "data": {
+   "location": "Hyderbad",
+   "clientCounterCost": 2500,
+   "clientFinalIntent": "ONBOARD",
+   "pocUserId": "57a19233-305d-439b-8f8c-c884bf13b589"
+  },
+  "label": "Creator C027 siriyo06/"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwyls7ww00sj5te6uh4vur94",
+  "data": {
+   "category": "Lifestyle",
+   "language": "English",
+   "location": "Mumbai",
+   "clientCounterCost": 2500,
+   "clientFinalIntent": "ONBOARD",
+   "pocUserId": "57a19233-305d-439b-8f8c-c884bf13b589"
+  },
+  "label": "Creator C027 varsha_balani_"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwyls7zk00sp5te6pg08xso2",
+  "data": {
+   "category": "Lifestyle",
+   "language": "English",
+   "location": "Hyderbad",
+   "clientCounterCost": 2500,
+   "clientFinalIntent": "ONBOARD",
+   "pocUserId": "57a19233-305d-439b-8f8c-c884bf13b589"
+  },
+  "label": "Creator C027 taleszoya__"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwyls81600sv5te6wbresxja",
+  "data": {
+   "category": "Tech",
+   "language": "Telugu",
+   "location": "Hyderbad",
+   "clientCounterCost": 2500,
+   "clientFinalIntent": "ONBOARD",
+   "pocUserId": "57a19233-305d-439b-8f8c-c884bf13b589"
+  },
+  "label": "Creator C027 telugutechworld"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwyls85100t15te60ktlcs4u",
+  "data": {
+   "category": "Home decor",
+   "language": "English",
+   "location": "Hyderbad",
+   "clientCounterCost": 2500,
+   "clientFinalIntent": "ONBOARD",
+   "pocUserId": "57a19233-305d-439b-8f8c-c884bf13b589"
+  },
+  "label": "Creator C027 chaukhat__"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwyls88700t75te6vf208zwc",
+  "data": {
+   "category": "Lifestyle",
+   "language": "English",
+   "location": "Pune",
+   "clientCounterCost": 2500,
+   "clientFinalIntent": "ONBOARD",
+   "pocUserId": "57a19233-305d-439b-8f8c-c884bf13b589"
+  },
+  "label": "Creator C027 natasha_shrotri"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwyls8a900td5te6b43i7jjg",
+  "data": {
+   "category": "Home decor",
+   "language": "Hinglish",
+   "location": "Mumbai",
+   "clientCounterCost": 2500,
+   "clientFinalIntent": "ONBOARD",
+   "pocUserId": "57a19233-305d-439b-8f8c-c884bf13b589"
+  },
+  "label": "Creator C027 nilaksheesarma"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwyls8bh00tj5te6yst3i4qy",
+  "data": {
+   "category": "Lifestyle",
+   "language": "English",
+   "location": "Hyderbad",
+   "clientCounterCost": 2500,
+   "clientFinalIntent": "ONBOARD",
+   "pocUserId": "57a19233-305d-439b-8f8c-c884bf13b589"
+  },
+  "label": "Creator C027 _akankshaa_rai"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwyls8ff00tp5te6oe9g17sc",
+  "data": {
+   "category": "Lifestyle",
+   "language": "Telugu",
+   "location": "Hyderbad",
+   "clientCounterCost": 2500,
+   "clientFinalIntent": "ONBOARD",
+   "pocUserId": "57a19233-305d-439b-8f8c-c884bf13b589"
+  },
+  "label": "Creator C027 sunshine_smyles"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwyls8jp00tv5te6p7znzlwv",
+  "data": {
+   "category": "Lifestyle",
+   "language": "English",
+   "location": "Pune",
+   "clientCounterCost": 2500,
+   "clientFinalIntent": "ONBOARD",
+   "pocUserId": "57a19233-305d-439b-8f8c-c884bf13b589"
+  },
+  "label": "Creator C027 thegulabigirl"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwyls8ok00u15te6qbgrtmx2",
+  "data": {
+   "category": "Lifestyle",
+   "language": "English",
+   "location": "Pune",
+   "clientCounterCost": 2500,
+   "clientFinalIntent": "ONBOARD",
+   "pocUserId": "57a19233-305d-439b-8f8c-c884bf13b589"
+  },
+  "label": "Creator C027 vaidehi.sarda"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwyls8s800u75te6bi9suq01",
+  "data": {
+   "category": "Infotainment",
+   "language": "Telugu",
+   "location": "Hyderbad",
+   "clientCounterCost": 2500,
+   "clientFinalIntent": "ONBOARD",
+   "pocUserId": "57a19233-305d-439b-8f8c-c884bf13b589"
+  },
+  "label": "Creator C027 _thezeroo"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwyls8uz00ud5te64t62p5gt",
+  "data": {
+   "category": "Lifestyle",
+   "language": "English",
+   "location": "Mumbai",
+   "clientCounterCost": 2500,
+   "clientFinalIntent": "ONBOARD",
+   "pocUserId": "57a19233-305d-439b-8f8c-c884bf13b589"
+  },
+  "label": "Creator C027 aayush_guptaa"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwyls8xg00uj5te6477wfyzp",
+  "data": {
+   "category": "Tech",
+   "language": "Telugu",
+   "location": "Hyderbad",
+   "clientCounterCost": 2500,
+   "clientFinalIntent": "ONBOARD",
+   "pocUserId": "57a19233-305d-439b-8f8c-c884bf13b589"
+  },
+  "label": "Creator C027 techsravan"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwyls8yu00up5te6nxuk9ec5",
+  "data": {
+   "category": "Lifestyle",
+   "language": "Marathi",
+   "location": "Pune",
+   "clientCounterCost": 2500,
+   "clientFinalIntent": "ONBOARD",
+   "pocUserId": "57a19233-305d-439b-8f8c-c884bf13b589"
+  },
+  "label": "Creator C027 prakashmahajan"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwyls90k00uv5te6xz21n450",
+  "data": {
+   "category": "Lifestyle",
+   "language": "Hinglish",
+   "location": "Mumbai",
+   "clientCounterCost": 2500,
+   "clientFinalIntent": "ONBOARD",
+   "pocUserId": "57a19233-305d-439b-8f8c-c884bf13b589"
+  },
+  "label": "Creator C027 rushabh.yt"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwyls92d00v15te6zhou9gfp",
+  "data": {
+   "category": "Tech",
+   "language": "Telugu",
+   "location": "Hyderbad",
+   "clientCounterCost": 2500,
+   "clientFinalIntent": "ONBOARD",
+   "pocUserId": "57a19233-305d-439b-8f8c-c884bf13b589"
+  },
+  "label": "Creator C027 techwithmahi07"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwyls95v00v75te6g88pwr1p",
+  "data": {
+   "category": "Tech",
+   "language": "Telugu",
+   "location": "Hyderbad",
+   "clientCounterCost": 2500,
+   "clientFinalIntent": "ONBOARD",
+   "pocUserId": "57a19233-305d-439b-8f8c-c884bf13b589"
+  },
+  "label": "Creator C027 mrvamshitech"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwyls98w00vd5te63nndtn3j",
+  "data": {
+   "category": "Lifestyle",
+   "language": "English",
+   "clientCounterCost": 2500,
+   "clientFinalIntent": "ONBOARD",
+   "pocUserId": "57a19233-305d-439b-8f8c-c884bf13b589"
+  },
+  "label": "Creator C027 himansh_1019"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwyls9gl00vj5te6twy89v1j",
+  "data": {
+   "category": "Tech",
+   "language": "Hinglish",
+   "clientCounterCost": 2500,
+   "clientFinalIntent": "ONBOARD",
+   "pocUserId": "57a19233-305d-439b-8f8c-c884bf13b589"
+  },
+  "label": "Creator C027 tasvra_tech"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwyls9if00vp5te6jwzia2zw",
+  "data": {
+   "category": "Infotainment",
+   "language": "English",
+   "clientCounterCost": 2500,
+   "clientFinalIntent": "ONBOARD",
+   "pocUserId": "57a19233-305d-439b-8f8c-c884bf13b589"
+  },
+  "label": "Creator C027 rajive.dhavn"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwyls9q200vv5te6d3imf8il",
+  "data": {
+   "category": "Infotainment",
+   "language": "Hindi",
+   "clientCounterCost": 2500,
+   "clientFinalIntent": "ONBOARD",
+   "pocUserId": "57a19233-305d-439b-8f8c-c884bf13b589"
+  },
+  "label": "Creator C027 kartikkkk.verma"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwyls9rh00w15te6t66kibu9",
+  "data": {
+   "category": "Infotainment",
+   "language": "English",
+   "clientCounterCost": 2500,
+   "clientFinalIntent": "ONBOARD",
+   "pocUserId": "57a19233-305d-439b-8f8c-c884bf13b589"
+  },
+  "label": "Creator C027 the_akv_verse"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwyls9y200w75te6cdzla2db",
+  "data": {
+   "category": "Infotainment",
+   "language": "English",
+   "clientCounterCost": 2500,
+   "clientFinalIntent": "ONBOARD",
+   "pocUserId": "57a19233-305d-439b-8f8c-c884bf13b589"
+  },
+  "label": "Creator C027 kshitijexplains"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwylsa1d00wd5te672mrehrw",
+  "data": {
+   "category": "Lifestyle",
+   "language": "Hinglish",
+   "location": "Pune",
+   "clientCounterCost": 2500,
+   "clientFinalIntent": "ONBOARD",
+   "pocUserId": "57a19233-305d-439b-8f8c-c884bf13b589"
+  },
+  "label": "Creator C027 simpleadornment"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwylsa4400wj5te6sint9ddn",
+  "data": {
+   "category": "Lifestyle",
+   "language": "English",
+   "location": "Mumbai",
+   "clientCounterCost": 2500,
+   "clientFinalIntent": "ONBOARD",
+   "pocUserId": "57a19233-305d-439b-8f8c-c884bf13b589"
+  },
+  "label": "Creator C027 khushisanghavi_28"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwylsa6x00wp5te6yi7blc0f",
+  "data": {
+   "category": "Lifestyle",
+   "language": "English",
+   "location": "Hyderabad",
+   "clientCounterCost": 2500,
+   "clientFinalIntent": "ONBOARD",
+   "pocUserId": "57a19233-305d-439b-8f8c-c884bf13b589"
+  },
+  "label": "Creator C027 kusumapenumudi"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwylsa8n00wv5te6h6yd6w9d",
+  "data": {
+   "category": "Infotainment",
+   "language": "English",
+   "clientCounterCost": 2500,
+   "clientFinalIntent": "ONBOARD",
+   "pocUserId": "57a19233-305d-439b-8f8c-c884bf13b589"
+  },
+  "label": "Creator C027 karthikeyan_selvaraj_official"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwylsaae00x15te6u1w78ljy",
+  "data": {
+   "category": "Infotainment",
+   "language": "Hindi",
+   "clientCounterCost": 2500,
+   "clientFinalIntent": "ONBOARD",
+   "pocUserId": "57a19233-305d-439b-8f8c-c884bf13b589"
+  },
+  "label": "Creator C027 anurag_jakhad"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwylsad400x75te64uhmxrv2",
+  "data": {
+   "category": "Lifestyle",
+   "language": "Hinglish",
+   "location": "Mumbai",
+   "clientCounterCost": 2500,
+   "clientFinalIntent": "ONBOARD",
+   "pocUserId": "57a19233-305d-439b-8f8c-c884bf13b589"
+  },
+  "label": "Creator C027 datbonggal"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwylsafk00xd5te6brrs0y1x",
+  "data": {
+   "category": "Tech",
+   "language": "Hindi",
+   "location": "Hyderabad",
+   "clientCounterCost": 2500,
+   "clientFinalIntent": "ONBOARD",
+   "pocUserId": "57a19233-305d-439b-8f8c-c884bf13b589"
+  },
+  "label": "Creator C027 Anupam Dev"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwylsb2p00xj5te6ck228rro",
+  "data": {
+   "category": "Tech",
+   "language": "Telugu",
+   "location": "Hyderabad",
+   "clientCounterCost": 2500,
+   "clientFinalIntent": "ONBOARD",
+   "pocUserId": "57a19233-305d-439b-8f8c-c884bf13b589"
+  },
+  "label": "Creator C027 VishwaKethan"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwylsb6q00xp5te675vuudoz",
+  "data": {
+   "category": "Comic",
+   "language": "Telugu",
+   "location": "Hyderabad",
+   "clientCounterCost": 2500,
+   "clientFinalIntent": "ONBOARD",
+   "pocUserId": "57a19233-305d-439b-8f8c-c884bf13b589"
+  },
+  "label": "Creator C027 SumasriMadira"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwylsba200xv5te66nbs49io",
+  "data": {
+   "category": "Lifestyle",
+   "language": "Marathi",
+   "location": "Mumbai",
+   "clientCounterCost": 2500,
+   "clientFinalIntent": "ONBOARD",
+   "pocUserId": "57a19233-305d-439b-8f8c-c884bf13b589"
+  },
+  "label": "Creator C027 PriyankaPrakashh"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwylsbbp00y15te63anj3ozy",
+  "data": {
+   "category": "Comic",
+   "language": "Marathi",
+   "location": "Mumbai",
+   "clientCounterCost": 2500,
+   "clientFinalIntent": "ONBOARD",
+   "pocUserId": "57a19233-305d-439b-8f8c-c884bf13b589"
+  },
+  "label": "Creator C027 VaishnaviKedar8817"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwylsbdt00y75te6lpq96o1c",
+  "data": {
+   "category": "Tech",
+   "language": "Telugu",
+   "location": "Hyderabad",
+   "clientCounterCost": 2500,
+   "clientFinalIntent": "ONBOARD",
+   "pocUserId": "57a19233-305d-439b-8f8c-c884bf13b589"
+  },
+  "label": "Creator C027 Satya Tech Telugu"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwylsbfk00yd5te6prewbvze",
+  "data": {
+   "category": "Lifestyle",
+   "language": "Telugu",
+   "location": "Hyderabad",
+   "clientCounterCost": 2500,
+   "clientFinalIntent": "ONBOARD",
+   "pocUserId": "57a19233-305d-439b-8f8c-c884bf13b589"
+  },
+  "label": "Creator C027 Shruthi Bavisetti"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwylsbjn00yj5te6kb4wr5gt",
+  "data": {
+   "category": "Tech",
+   "language": "Hindi",
+   "clientCounterCost": 2500,
+   "clientFinalIntent": "ONBOARD",
+   "pocUserId": "57a19233-305d-439b-8f8c-c884bf13b589"
+  },
+  "label": "Creator C027 CyberStructor"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwylsboz00yp5te69404mh5t",
+  "data": {
+   "category": "Tech",
+   "language": "Hindi",
+   "clientCounterCost": 2500,
+   "clientFinalIntent": "ONBOARD",
+   "pocUserId": "57a19233-305d-439b-8f8c-c884bf13b589"
+  },
+  "label": "Creator C027 technoteen2.0"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwylsbr400yv5te69kl6tgwt",
+  "data": {
+   "category": "Tech",
+   "language": "Hindi",
+   "clientCounterCost": 2500,
+   "clientFinalIntent": "ONBOARD",
+   "pocUserId": "57a19233-305d-439b-8f8c-c884bf13b589"
+  },
+  "label": "Creator C027 GadgetBhaiOfficial"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwylsbty00z15te6j189ibep",
+  "data": {
+   "category": "Tech",
+   "language": "Hindi",
+   "clientCounterCost": 2500,
+   "clientFinalIntent": "ONBOARD",
+   "pocUserId": "57a19233-305d-439b-8f8c-c884bf13b589"
+  },
+  "label": "Creator C027 techdot5"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwylsby400z75te6ka14at63",
+  "data": {
+   "category": "Lifestyle",
+   "language": "Marathi",
+   "location": "Pune",
+   "clientCounterCost": 2500,
+   "clientFinalIntent": "ONBOARD",
+   "pocUserId": "57a19233-305d-439b-8f8c-c884bf13b589"
+  },
+  "label": "Creator C027 DipakMahajan10"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwylsc2y00zd5te6mg9ve0vz",
+  "data": {
+   "category": "Lifestyle",
+   "language": "Telugu",
+   "location": "Hyderabad",
+   "clientCounterCost": 2500,
+   "clientFinalIntent": "ONBOARD",
+   "pocUserId": "57a19233-305d-439b-8f8c-c884bf13b589"
+  },
+  "label": "Creator C027 Shobha Shetty"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwylsc4d00zj5te6dke0h7sg",
+  "data": {
+   "category": "Tech",
+   "language": "Hindi",
+   "clientCounterCost": 2500,
+   "clientFinalIntent": "ONBOARD",
+   "pocUserId": "57a19233-305d-439b-8f8c-c884bf13b589"
+  },
+  "label": "Creator C027 techswami"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwylsc9200zp5te6h70tbqfu",
+  "data": {
+   "category": "Tech",
+   "language": "Telugu",
+   "clientCounterCost": 2500,
+   "clientFinalIntent": "ONBOARD",
+   "pocUserId": "57a19233-305d-439b-8f8c-c884bf13b589"
+  },
+  "label": "Creator C027 Walloftech"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwylscaw00zv5te69x25e6p4",
+  "data": {
+   "category": "Tech",
+   "language": "Hindi",
+   "clientCounterCost": 2500,
+   "clientFinalIntent": "ONBOARD",
+   "pocUserId": "57a19233-305d-439b-8f8c-c884bf13b589"
+  },
+  "label": "Creator C027 techstreetoriginal"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwylsccx01015te6hoz83eeb",
+  "data": {
+   "category": "Tech",
+   "language": "Hindi",
+   "clientCounterCost": 2500,
+   "clientFinalIntent": "ONBOARD",
+   "pocUserId": "57a19233-305d-439b-8f8c-c884bf13b589"
+  },
+  "label": "Creator C027 Shaikhafraaz"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwylscea01075te6woz4bqp2",
+  "data": {
+   "category": "Tech",
+   "language": "Hindi",
+   "clientCounterCost": 2500,
+   "clientFinalIntent": "ONBOARD",
+   "pocUserId": "57a19233-305d-439b-8f8c-c884bf13b589"
+  },
+  "label": "Creator C027 CPSAINIOFFICIAL"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwylscfo010d5te6jelj827c",
+  "data": {
+   "category": "Tech",
+   "language": "Hindi",
+   "clientCounterCost": 2500,
+   "clientFinalIntent": "ONBOARD",
+   "pocUserId": "57a19233-305d-439b-8f8c-c884bf13b589"
+  },
+  "label": "Creator C027 Justcreativerush"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwylsch6010j5te6suqn5hlx",
+  "data": {
+   "category": "Tech",
+   "language": "Hindi",
+   "location": "Noida",
+   "clientCounterCost": 2500,
+   "clientFinalIntent": "ONBOARD",
+   "pocUserId": "57a19233-305d-439b-8f8c-c884bf13b589"
+  },
+  "label": "Creator C027 TechRadiattor"
+ },
+ {
+  "kind": "createCreator",
+  "label": "Creator C017 mrtechpedia",
+  "data": {
+   "campaignId": "cmwyls1cd00hb5te6vi1u4il2",
+   "name": "mrtechpedia",
+   "channelHandle": "mrtechpedia",
+   "profileUrl": null,
+   "youtubeUrl": "https://www.youtube.com/@mrtechpedia/videos",
+   "platformPrimary": "YOUTUBE_LONG",
+   "status": "ONBOARDED",
+   "quotedCostPublished": true,
+   "commercialsLocked": true,
+   "onboardedAt": "2026-09-07T18:30:00.000Z",
+   "pricingQueueEnteredAt": "2026-09-07T18:30:00.000Z",
+   "internalCost": 450000,
+   "quotedCost": 450000,
+   "clientIntent": "ONBOARD",
+   "clientCounterCost": 450000,
+   "finalQuotedCost": 450000,
+   "clientFinalIntent": "ONBOARD",
+   "rightsOfUsage": false,
+   "payoutInvoiceRaised": false,
+   "payoutInvoiceReceived": false
+  },
+  "types": [
+   "YT_DEDICATED"
+  ],
+  "deliverables": [
+   {
+    "type": "YT_DEDICATED",
+    "platform": "YOUTUBE_LONG",
+    "title": "YT Dedicated",
+    "status": "LIVE",
+    "productStatus": "DELIVERED",
+    "scriptStatus": "APPROVED",
+    "contentStatus": "APPROVED",
+    "liveLink": "https://youtu.be/L2-ReA-VDQQ?si=mucBR8a1JE_IVgAD",
+    "liveDate": "2026-09-11T18:30:00.000Z"
+   }
+  ]
+ },
+ {
+  "kind": "createCreator",
+  "label": "Creator C017 techbites_co",
+  "data": {
+   "campaignId": "cmwyls1cd00hb5te6vi1u4il2",
+   "name": "techbites_co",
+   "channelHandle": "techbites_co",
+   "profileUrl": null,
+   "youtubeUrl": "https://www.youtube.com/@techbites_co",
+   "platformPrimary": "YOUTUBE_LONG",
+   "status": "ONBOARDED",
+   "quotedCostPublished": true,
+   "commercialsLocked": true,
+   "onboardedAt": "2026-09-07T18:30:00.000Z",
+   "pricingQueueEnteredAt": "2026-09-07T18:30:00.000Z",
+   "category": "Tech",
+   "language": "Hindi",
+   "internalCost": 90000,
+   "quotedCost": 110000,
+   "clientIntent": "ONBOARD",
+   "clientCounterCost": 110000,
+   "finalQuotedCost": 110000,
+   "clientFinalIntent": "ONBOARD",
+   "rightsOfUsage": false,
+   "payoutInvoiceRaised": false,
+   "payoutInvoiceReceived": false
+  },
+  "types": [
+   "YT_DEDICATED",
+   "YT_SHORTS"
+  ],
+  "deliverables": [
+   {
+    "type": "YT_DEDICATED",
+    "platform": "YOUTUBE_LONG",
+    "title": "YT Dedicated",
+    "status": "LIVE",
+    "productStatus": "DELIVERED",
+    "scriptStatus": "APPROVED",
+    "contentStatus": "APPROVED",
+    "liveLink": "https://www.youtube.com/watch?v=wX7LnG8pvx4",
+    "liveDate": "2026-09-03T18:30:00.000Z"
+   },
+   {
+    "type": "YT_SHORTS",
+    "platform": "YOUTUBE_SHORTS",
+    "title": "YT Shorts",
+    "status": "LIVE",
+    "productStatus": "DELIVERED",
+    "scriptStatus": "APPROVED",
+    "contentStatus": "APPROVED",
+    "liveLink": "https://youtube.com/shorts/Lc03d_BaV4I",
+    "liveDate": "2026-09-08T18:30:00.000Z"
+   }
+  ]
+ },
+ {
+  "kind": "createCreator",
+  "label": "Creator C018 Beebom",
+  "data": {
+   "campaignId": "cmwyls20n00j85te605vqq11m",
+   "name": "Beebom",
+   "channelHandle": "Beebom",
+   "profileUrl": null,
+   "youtubeUrl": "https://www.youtube.com/@beebomco",
+   "platformPrimary": "YOUTUBE_LONG",
+   "status": "ONBOARDED",
+   "quotedCostPublished": true,
+   "commercialsLocked": true,
+   "onboardedAt": "2026-10-05T18:30:00.000Z",
+   "pricingQueueEnteredAt": "2026-10-05T18:30:00.000Z",
+   "category": "Tech",
+   "language": "Hindi",
+   "internalCost": 1350000,
+   "quotedCost": 1350000,
+   "clientIntent": "ONBOARD",
+   "clientCounterCost": 1350000,
+   "finalQuotedCost": 1350000,
+   "clientFinalIntent": "ONBOARD",
+   "pocUserId": "b917827e-dbb0-4e4d-9646-e26f08733e43",
+   "rightsOfUsage": false,
+   "payoutInvoiceRaised": false,
+   "payoutInvoiceReceived": false
+  },
+  "types": [
+   "YT_DEDICATED",
+   "YT_SHORTS"
+  ],
+  "deliverables": [
+   {
+    "type": "YT_DEDICATED",
+    "platform": "YOUTUBE_LONG",
+    "title": "YT Dedicated",
+    "status": "LIVE",
+    "productStatus": "DELIVERED",
+    "scriptStatus": "APPROVED",
+    "contentStatus": "APPROVED",
+    "liveLink": "Atomberg Intellon Water Purifier Solves A Real Problem! - YouTube",
+    "liveDate": "2026-10-07T18:30:00.000Z"
+   },
+   {
+    "type": "YT_SHORTS",
+    "platform": "YOUTUBE_SHORTS",
+    "title": "YT Shorts",
+    "status": "LIVE",
+    "productStatus": "DELIVERED",
+    "scriptStatus": "APPROVED",
+    "contentStatus": "APPROVED",
+    "liveLink": "https://youtube.com/shorts/R_0V10Oekkg?si=9CCcltepeKU3t8Od",
+    "liveDate": "2026-10-13T18:30:00.000Z"
+   }
+  ]
+ },
+ {
+  "kind": "createCreator",
+  "label": "Creator C020 swaysserenespace",
+  "data": {
+   "campaignId": "cmwyls2l000kk5te639crmh8j",
+   "name": "swaysserenespace",
+   "channelHandle": "swaysserenespace",
+   "profileUrl": null,
+   "youtubeUrl": "https://youtube.com/@swaysserenespace?si=zJ89h-OBHQJW9IOJ",
+   "platformPrimary": "YOUTUBE_SHORTS",
+   "status": "ONBOARDED",
+   "quotedCostPublished": true,
+   "commercialsLocked": true,
+   "onboardedAt": "2026-07-25T18:30:00.000Z",
+   "pricingQueueEnteredAt": "2026-07-25T18:30:00.000Z",
+   "category": "Vlogger",
+   "language": "Telugu",
+   "location": "Hyderabad",
+   "internalCost": 25000,
+   "quotedCost": 28000,
+   "clientIntent": "ONBOARD",
+   "clientCounterCost": 28000,
+   "finalQuotedCost": 28000,
+   "clientFinalIntent": "ONBOARD",
+   "pocUserId": "57a19233-305d-439b-8f8c-c884bf13b589",
+   "rightsOfUsage": false,
+   "payoutInvoiceRaised": true,
+   "payoutInvoiceReceived": true,
+   "payoutPaymentStatus": "PAID"
+  },
+  "types": [
+   "YT_SHORTS"
+  ],
+  "deliverables": [
+   {
+    "type": "YT_SHORTS",
+    "platform": "YOUTUBE_SHORTS",
+    "title": "YT Shorts",
+    "status": "LIVE",
+    "productStatus": "DELIVERED",
+    "scriptStatus": "APPROVED",
+    "contentStatus": "APPROVED",
+    "liveLink": "https://youtube.com/shorts/meH7qKA0GLs?si=3T5BAabEXa8QnwPG",
+    "liveDate": "2026-07-26T18:30:00.000Z"
+   }
+  ]
+ },
+ {
+  "kind": "createCreator",
+  "label": "Creator C020 TeluguTech Tuts",
+  "data": {
+   "campaignId": "cmwyls2l000kk5te639crmh8j",
+   "name": "TeluguTech Tuts",
+   "channelHandle": "TeluguTech Tuts",
+   "profileUrl": null,
+   "youtubeUrl": "https://www.youtube.com/c/hafiztime/videos",
+   "platformPrimary": "YOUTUBE_SHORTS",
+   "status": "ONBOARDED",
+   "quotedCostPublished": true,
+   "commercialsLocked": true,
+   "onboardedAt": "2026-07-25T18:30:00.000Z",
+   "pricingQueueEnteredAt": "2026-07-25T18:30:00.000Z",
+   "category": "Tech",
+   "language": "Telugu",
+   "internalCost": 45000,
+   "quotedCost": 53000,
+   "clientIntent": "ONBOARD",
+   "clientCounterCost": 53000,
+   "finalQuotedCost": 53000,
+   "clientFinalIntent": "ONBOARD",
+   "pocUserId": "57a19233-305d-439b-8f8c-c884bf13b589",
+   "rightsOfUsage": false,
+   "payoutInvoiceRaised": true,
+   "payoutInvoiceReceived": true,
+   "payoutPaymentStatus": "PAID"
+  },
+  "types": [
+   "YT_SHORTS"
+  ],
+  "deliverables": [
+   {
+    "type": "YT_SHORTS",
+    "platform": "YOUTUBE_SHORTS",
+    "title": "YT Shorts",
+    "status": "LIVE",
+    "productStatus": "DELIVERED",
+    "scriptStatus": "APPROVED",
+    "contentStatus": "APPROVED",
+    "liveLink": "https://www.youtube.com/shorts/_I6q6rnsSlc",
+    "liveDate": "2026-08-02T18:30:00.000Z"
+   }
+  ]
+ },
+ {
+  "kind": "createCreator",
+  "label": "Creator C020 Tech Report Telugu",
+  "data": {
+   "campaignId": "cmwyls2l000kk5te639crmh8j",
+   "name": "Tech Report Telugu",
+   "channelHandle": "Tech Report Telugu",
+   "profileUrl": null,
+   "youtubeUrl": "https://www.youtube.com/@TechReportTelugu",
+   "platformPrimary": "YOUTUBE_SHORTS",
+   "status": "ONBOARDED",
+   "quotedCostPublished": true,
+   "commercialsLocked": true,
+   "onboardedAt": "2026-07-25T18:30:00.000Z",
+   "pricingQueueEnteredAt": "2026-07-25T18:30:00.000Z",
+   "category": "Tech",
+   "language": "Telugu",
+   "internalCost": 45000,
+   "quotedCost": 48000,
+   "clientIntent": "ONBOARD",
+   "clientCounterCost": 48000,
+   "finalQuotedCost": 48000,
+   "clientFinalIntent": "ONBOARD",
+   "pocUserId": "57a19233-305d-439b-8f8c-c884bf13b589",
+   "rightsOfUsage": false,
+   "payoutInvoiceRaised": true,
+   "payoutInvoiceReceived": true,
+   "payoutPaymentStatus": "PAID"
+  },
+  "types": [
+   "YT_SHORTS"
+  ],
+  "deliverables": [
+   {
+    "type": "YT_SHORTS",
+    "platform": "YOUTUBE_SHORTS",
+    "title": "YT Shorts",
+    "status": "LIVE",
+    "productStatus": "DELIVERED",
+    "scriptStatus": "APPROVED",
+    "contentStatus": "APPROVED",
+    "liveLink": "https://youtube.com/shorts/xghq1l0Yov8?feature=share",
+    "liveDate": "2026-07-25T18:30:00.000Z"
+   }
+  ]
+ },
+ {
+  "kind": "createCreator",
+  "label": "Creator C014 Akhildstech",
+  "data": {
+   "campaignId": "cmww5e41c000131qpyjpgcn9d",
+   "name": "Akhildstech",
+   "channelHandle": "Akhildstech",
+   "profileUrl": null,
+   "youtubeUrl": "https://www.youtube.com/@Akhildstech",
+   "platformPrimary": "YOUTUBE_LONG",
+   "status": "ONBOARDED",
+   "quotedCostPublished": true,
+   "commercialsLocked": true,
+   "onboardedAt": "2026-11-25T13:16:58.991Z",
+   "pricingQueueEnteredAt": "2026-11-25T13:16:58.991Z",
+   "category": "Tech",
+   "language": "Telugu",
+   "location": "Hyderabad",
+   "internalCost": 45000,
+   "quotedCost": 55000,
+   "clientIntent": "ONBOARD",
+   "clientCounterCost": 55000,
+   "finalQuotedCost": 55000,
+   "clientFinalIntent": "ONBOARD",
+   "pocUserId": "57a19233-305d-439b-8f8c-c884bf13b589",
+   "rightsOfUsage": false,
+   "payoutInvoiceRaised": true,
+   "payoutInvoiceReceived": true,
+   "payoutPaymentStatus": "PAID"
+  },
+  "types": [
+   "YT_DEDICATED",
+   "YT_SHORTS"
+  ],
+  "deliverables": [
+   {
+    "type": "YT_DEDICATED",
+    "platform": "YOUTUBE_LONG",
+    "title": "YT Dedicated",
+    "status": "LIVE",
+    "productStatus": "DELIVERED",
+    "scriptStatus": "APPROVED",
+    "contentStatus": "APPROVED",
+    "liveLink": "https://www.youtube.com/watch?v=NvZy2PfH2bk",
+    "liveDate": "2026-08-24T18:30:00.000Z"
+   },
+   {
+    "type": "YT_SHORTS",
+    "platform": "YOUTUBE_SHORTS",
+    "title": "YT Shorts",
+    "status": "LIVE",
+    "productStatus": "DELIVERED",
+    "scriptStatus": "APPROVED",
+    "contentStatus": "APPROVED",
+    "liveLink": "https://youtube.com/shorts/LhwbUxBJMRY?si=BTtyoRbZP0iwGDj9",
+    "liveDate": "2026-08-25T18:30:00.000Z"
+   }
+  ]
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwyls11700gw5te6yom13tpy",
+  "data": {
+   "contactPhone": "93196 85131",
+   "contactEmail": "nikhita@museww.com"
+  },
+  "label": "Creator C016 LoudOliTech"
+ },
+ {
+  "kind": "update",
+  "model": "deliverable",
+  "id": "cmwyls11m00gy5te6ec0kf2v2",
+  "data": {
+   "scriptDocUrl": "Loud Oli Tech YTD Video Flow"
+  },
+  "label": "Creator C016 LoudOliTech YT Dedicated https://youtu.be/sdflHPEvM8I?si=m9ssuZG-gwd5XSXH"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwyls14e00h25te6aan4r6nn",
+  "data": {
+   "contactPhone": "8076 066 837",
+   "contactEmail": "vaibhav.s@creatorsmela.com"
+  },
+  "label": "Creator C016 tooharshdhaka"
+ },
+ {
+  "kind": "update",
+  "model": "deliverable",
+  "id": "cmwyls15600h45te694rh5n9i",
+  "data": {
+   "productStatus": "DELIVERED",
+   "scriptStatus": "APPROVED",
+   "scriptDocUrl": "Too Harsh WP",
+   "contentStatus": "APPROVED",
+   "liveLink": "https://youtu.be/7BJL5Kwhi4s",
+   "liveDate": "2026-08-15T18:30:00.000Z"
+  },
+  "label": "Creator C016 tooharshdhaka YT Integrated https://youtu.be/7BJL5Kwhi4s"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwyls1kz00i55te6j9zgnllr",
+  "data": {
+   "contactPhone": "870 008 5481",
+   "contactEmail": "borncreator@hotmail.com"
+  },
+  "label": "Creator C017 BornCreator"
+ },
+ {
+  "kind": "update",
+  "model": "deliverable",
+  "id": "cmwyls1me00i75te6kviqdsu7",
+  "data": {
+   "scriptDocUrl": "Born Creator ( Dedicated ) YTD Script"
+  },
+  "label": "Creator C017 BornCreator YT Dedicated https://youtu.be/455O2zgHheo?si=998IJt5f4a1QGpSM"
+ },
+ {
+  "kind": "update",
+  "model": "deliverable",
+  "id": "cmwyls1n800i95te6qv6dm9vd",
+  "data": {
+   "scriptDocUrl": "Born Creator YTS"
+  },
+  "label": "Creator C017 BornCreator YT Shorts https://www.youtube.com/shorts/qa3ocWZKlXI"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwyls2ff00kb5te6r9vgimls",
+  "data": {
+   "contactPhone": "91761 25652",
+   "contactEmail": "directrixreviews@gmail.com"
+  },
+  "label": "Creator C018 geekytamizha"
+ },
+ {
+  "kind": "update",
+  "model": "deliverable",
+  "id": "cmwyls2gg00kd5te6wx6jtbrf",
+  "data": {
+   "scriptDocUrl": "Atomberg Intellon vs Urban Company M2 Pro"
+  },
+  "label": "Creator C018 geekytamizha YT Dedicated https://youtu.be/_lwofmVMIK0"
+ },
+ {
+  "kind": "createCreator",
+  "label": "Creator C019 clearbuy1",
+  "data": {
+   "campaignId": "cmwow5mqv0001w250zq7uticy",
+   "name": "clearbuy1",
+   "channelHandle": "clearbuy1",
+   "profileUrl": null,
+   "youtubeUrl": "https://www.youtube.com/@clearbuy1",
+   "platformPrimary": "YOUTUBE_LONG",
+   "status": "ONBOARDED",
+   "quotedCostPublished": true,
+   "commercialsLocked": true,
+   "onboardedAt": "2026-11-20T11:24:03.556Z",
+   "pricingQueueEnteredAt": "2026-11-20T11:24:03.556Z",
+   "category": "Tech",
+   "language": "English",
+   "contactPhone": "76709 75025",
+   "contactEmail": "clearbuy26@gmail.com",
+   "internalCost": 35000,
+   "quotedCost": 45000,
+   "clientIntent": "ONBOARD",
+   "finalQuotedCost": 45000,
+   "clientFinalIntent": "ONBOARD",
+   "pocUserId": "40f79f63-1dfa-4da4-8239-697e4c9a71fb",
+   "rightsOfUsage": false,
+   "payoutInvoiceRaised": true,
+   "payoutInvoiceReceived": true,
+   "payoutPaymentStatus": "PAID"
+  },
+  "types": [
+   "YT_DEDICATED"
+  ],
+  "deliverables": [
+   {
+    "type": "YT_DEDICATED",
+    "platform": "YOUTUBE_LONG",
+    "title": "YT Dedicated",
+    "status": "LIVE",
+    "productStatus": "DELIVERED",
+    "scriptStatus": "APPROVED",
+    "contentStatus": "APPROVED",
+    "liveLink": "https://youtu.be/AE2fxAhgaXI",
+    "liveDate": "2026-10-05T18:30:00.000Z"
+   }
+  ]
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwyls2sx00kq5te69ulkidw0",
+  "data": {
+   "contactPhone": "870 008 5481",
+   "contactEmail": "borncreator@hotmail.com"
+  },
+  "label": "Creator C020 BornCreator"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwyls3qu00l65te6sdwoe0ud",
+  "data": {
+   "contactPhone": "99443 19216",
+   "contactEmail": "Sweathaswe761@gmail.com"
+  },
+  "label": "Creator C021 swe_subramani"
+ },
+ {
+  "kind": "update",
+  "model": "deliverable",
+  "id": "cmwyls3rm00l85te6ni0pw2p5",
+  "data": {
+   "scriptDocUrl": "Swe Embark Perfume"
+  },
+  "label": "Creator C021 swe_subramani Reel https://www.instagram.com/reel/Ddq49CVzJ3C/?stkn=NjV2bnRzeXA0aHZv"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwyls3t500lc5te6eed4ivkh",
+  "data": {
+   "contactPhone": "93614 96494",
+   "contactEmail": "khushichoudhary@blubox.media"
+  },
+  "label": "Creator C021 leemarose10"
+ },
+ {
+  "kind": "update",
+  "model": "deliverable",
+  "id": "cmwyls3y900le5te61iaqq8ij",
+  "data": {
+   "scriptDocUrl": "Leema Embark"
+  },
+  "label": "Creator C021 leemarose10 Reel https://www.instagram.com/reel/DcakljPpQOi/?igsi=eXc0ODJjdTI1b21q"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwyls4en00m85te6qmd4f13a",
+  "data": {
+   "contactPhone": "93818 42030",
+   "contactEmail": "Srideviashok09@gmail.com",
+   "payoutInvoiceRaised": true,
+   "payoutInvoiceReceived": true
+  },
+  "label": "Creator C022 srideviashok_official"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwyls4nt00mt5te6jfi1bmj7",
+  "data": {
+   "contactPhone": "99208 68015",
+   "contactEmail": "akankshatembe@gmail.com",
+   "payoutInvoiceRaised": true,
+   "payoutInvoiceReceived": true
+  },
+  "label": "Creator C023 akankshatembe"
+ },
+ {
+  "kind": "update",
+  "model": "deliverable",
+  "id": "cmwyls4ql00mv5te62h4gnswq",
+  "data": {
+   "scriptDocUrl": "Akankasha Tembe"
+  },
+  "label": "Creator C023 akankshatembe Reel https://www.instagram.com/reel/Dfmi9y7RUrR/?rpxt=MWp0ZG5wNzUycmoycQ=="
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwyls4tn00mz5te6yqz2dvsz",
+  "data": {
+   "contactPhone": "97672 43452",
+   "contactEmail": "Akankshadeshmukh2512@gmail.com",
+   "payoutInvoiceRaised": true,
+   "payoutInvoiceReceived": true
+  },
+  "label": "Creator C023 akankshahahahaha_"
+ },
+ {
+  "kind": "update",
+  "model": "deliverable",
+  "id": "cmwyls4u400n15te6ort6pcno",
+  "data": {
+   "scriptDocUrl": "akankshahahahaha_"
+  },
+  "label": "Creator C023 akankshahahahaha_ Reel https://www.instagram.com/reel/Df7G1VNMKzJ/?lqvp=MWJwemllbWh4eDNhOA=="
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwylrsgg00385te6buqniv07",
+  "data": {
+   "pocUserId": "cmuuyip4e0000d7zk3yd2x4bq"
+  },
+  "label": "Creator C001 UtsavTechie"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwylrslo003k5te6qffkbsbb",
+  "data": {
+   "pocUserId": "cmuuyip4e0000d7zk3yd2x4bq"
+  },
+  "label": "Creator C001 Prashant Rajput"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwylrxwc00bv5te6wmkf9lnt",
+  "data": {
+   "pocUserId": "cmuuyip4e0000d7zk3yd2x4bq"
+  },
+  "label": "Creator C007 varunthemohan"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwylrxyw00c15te6qucrxjao",
+  "data": {
+   "pocUserId": "cmuuyip4e0000d7zk3yd2x4bq"
+  },
+  "label": "Creator C007 realsandeepshetty"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwylry6h00c75te6f4cjdnwx",
+  "data": {
+   "pocUserId": "cmuuyip4e0000d7zk3yd2x4bq"
+  },
+  "label": "Creator C007 Ritik Dubey"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwylry9i00cd5te6wiu3flor",
+  "data": {
+   "pocUserId": "cmuuyip4e0000d7zk3yd2x4bq"
+  },
+  "label": "Creator C007 anshuffle"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwylryb200cj5te697iexiai",
+  "data": {
+   "pocUserId": "cmuuyip4e0000d7zk3yd2x4bq"
+  },
+  "label": "Creator C007 indoriexplorertech"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwylryf000cp5te6769waaqn",
+  "data": {
+   "pocUserId": "cmuuyip4e0000d7zk3yd2x4bq"
+  },
+  "label": "Creator C007 pranavdesigns"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwylryuv00di5te65nlui2k2",
+  "data": {
+   "pocUserId": "cmuuyip4e0000d7zk3yd2x4bq"
+  },
+  "label": "Creator C008 Ankur Gulati"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwylrz0u00ds5te6nsbxpmnd",
+  "data": {
+   "pocUserId": "cmuuyip4e0000d7zk3yd2x4bq"
+  },
+  "label": "Creator C008 Solar Claps"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwylrz3t00e25te6martzlrg",
+  "data": {
+   "pocUserId": "cmuuyip4e0000d7zk3yd2x4bq"
+  },
+  "label": "Creator C008 kyakharide94"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwyls0gm00fo5te6irlyasf2",
+  "data": {
+   "pocUserId": "cmuuyip4e0000d7zk3yd2x4bq"
+  },
+  "label": "Creator C015 thecuriouscobra"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwyls0ji00fu5te69rhwuhi0",
+  "data": {
+   "quotedCost": 75000,
+   "clientIntent": "ONBOARD",
+   "finalQuotedCost": 75000,
+   "pocUserId": "cmuuyip4e0000d7zk3yd2x4bq"
+  },
+  "label": "Creator C015 Thinketh"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwyls0mx00g45te6ty84nft6",
+  "data": {
+   "pocUserId": "cmuuyip4e0000d7zk3yd2x4bq"
+  },
+  "label": "Creator C015 ibhaveshmanglani"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwyls1p700if5te6y4sux1dy",
+  "data": {
+   "quotedCost": 175000,
+   "clientIntent": "ONBOARD",
+   "finalQuotedCost": 175000,
+   "pocUserId": "cmuuyip4e0000d7zk3yd2x4bq"
+  },
+  "label": "Creator C017 Buying Facts"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwyls1u100ip5te6697e2ueb",
+  "data": {
+   "quotedCost": 45000,
+   "clientIntent": "ONBOARD",
+   "finalQuotedCost": 45000,
+   "clientFinalIntent": "ONBOARD",
+   "pocUserId": "cmuuyip4e0000d7zk3yd2x4bq"
+  },
+  "label": "Creator C017 d4utamil"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwyls1uu00it5te6edhaswrd",
+  "data": {
+   "quotedCost": 250000,
+   "clientIntent": "ONBOARD",
+   "finalQuotedCost": 250000,
+   "pocUserId": "cmuuyip4e0000d7zk3yd2x4bq"
+  },
+  "label": "Creator C017 RohitRajGupta"
+ },
+ {
+  "kind": "update",
+  "model": "deliverable",
+  "id": "cmwyls1v800iv5te67j72fzq4",
+  "data": {
+   "contentStatus": "APPROVED"
+  },
+  "label": "Creator C017 RohitRajGupta YT Dedicated https://www.youtube.com/watch?v=__srt4z0qSQ"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwyls1wr00iz5te6ni6qj39n",
+  "data": {
+   "quotedCost": 200000,
+   "clientIntent": "ONBOARD",
+   "finalQuotedCost": 200000,
+   "pocUserId": "cmuuyip4e0000d7zk3yd2x4bq"
+  },
+  "label": "Creator C017 UtsavTechie"
+ },
+ {
+  "kind": "update",
+  "model": "deliverable",
+  "id": "cmwyls1xl00j15te6cv7nyfve",
+  "data": {
+   "contentStatus": "APPROVED"
+  },
+  "label": "Creator C017 UtsavTechie YT Dedicated https://www.youtube.com/watch?v=iCFHXV92m8A"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwubyenh000181aptgut6zv5",
+  "data": {
+   "location": "Delhi",
+   "contactPhone": "81303 99400"
+  },
+  "label": "Creator C019 Ankur Gulati"
+ },
+ {
+  "kind": "update",
+  "model": "deliverable",
+  "id": "cmwuc0p2s000681apfj0cbwes",
+  "data": {
+   "productStatus": "DELIVERED"
+  },
+  "label": "Creator C019 Ankur Gulati YT Dedicated https://www.youtube.com/watch?v=pLSnf_SI1Io"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmwukkdk70005ww1vb05dam89",
+  "data": {
+   "category": "Tech",
+   "language": "Hindi",
+   "location": "Rishhikesh",
+   "contactPhone": "88844 64278"
+  },
+  "label": "Creator C019 Bhavesh_Rai"
+ },
+ {
+  "kind": "update",
+  "model": "deliverable",
+  "id": "cmwukkx2t0002i7qud3773l7u",
+  "data": {
+   "productStatus": "DELIVERED",
+   "liveDate": "2026-11-29T18:30:00.000Z"
+  },
+  "label": "Creator C019 Bhavesh_Rai YT Dedicated"
+ },
+ {
+  "kind": "createCreator",
+  "label": "Creator C019 Techie Feed Tamil",
+  "data": {
+   "campaignId": "cmwow5mqv0001w250zq7uticy",
+   "name": "Techie Feed Tamil",
+   "channelHandle": "Techie Feed Tamil",
+   "profileUrl": null,
+   "youtubeUrl": "https://www.youtube.com/c/TechieFeedTamil",
+   "platformPrimary": "YOUTUBE_LONG",
+   "status": "SHORTLISTED",
+   "quotedCostPublished": false,
+   "commercialsLocked": false,
+   "onboardedAt": null,
+   "pricingQueueEnteredAt": "2026-11-20T11:24:03.556Z",
+   "category": "Tech",
+   "language": "Tamil",
+   "location": "Chennai",
+   "contactPhone": "98435 30829",
+   "internalCost": 45000,
+   "pocUserId": "cmuuyip4e0000d7zk3yd2x4bq",
+   "rightsOfUsage": false,
+   "payoutInvoiceRaised": false,
+   "payoutInvoiceReceived": false
+  },
+  "types": [
+   "YT_DEDICATED"
+  ],
+  "deliverables": [
+   {
+    "type": "YT_DEDICATED",
+    "platform": "YOUTUBE_LONG",
+    "title": "YT Dedicated",
+    "status": "PRODUCT_DELIVERED",
+    "productStatus": "DELIVERED",
+    "liveDate": "2026-11-26T18:30:00.000Z"
+   }
+  ]
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmww5fg6b0006hupw8jnb6vy7",
+  "data": {
+   "location": "Hyderabad",
+   "contactPhone": "76709 75025"
+  },
+  "label": "Creator C014 clearbuy1"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmww5lobf000e31qplzt705pj",
+  "data": {
+   "location": "Kolkatta",
+   "contactPhone": "99688 87730"
+  },
+  "label": "Creator C014 Solar Claps"
+ },
+ {
+  "kind": "update",
+  "model": "deliverable",
+  "id": "cmww5mhf4000fzqgwxw8rupce",
+  "data": {
+   "scriptDocUrl": "https://docs.google.com/document/d/1YAFgTYTljCakM23xbi9crU1CQYdrHMrrqGXKuRnS_G8/edit?usp=sharing"
+  },
+  "label": "Creator C014 Solar Claps YT Dedicated"
+ },
+ {
+  "kind": "update",
+  "model": "deliverable",
+  "id": "cmww5mhfx000hzqgwhaupeq50",
+  "data": {
+   "scriptDocUrl": "https://docs.google.com/document/d/1vj1EyIfhLwOmwPjYhZ3LraMZaoclkY71DadmaNxLhzE/edit?usp=sharing"
+  },
+  "label": "Creator C014 Solar Claps YT Shorts"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmww5n8vx000sqq0cu079g9ek",
+  "data": {
+   "location": "Lucknow",
+   "contactPhone": "77860 55047"
+  },
+  "label": "Creator C014 V4VIDEOS"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmww5oni9000p31qpj3i9nmza",
+  "data": {
+   "location": "Chennai",
+   "contactPhone": "98435 30829"
+  },
+  "label": "Creator C014 TechieFeedTamil"
+ },
+ {
+  "kind": "update",
+  "model": "deliverable",
+  "id": "cmww5ph7e0016qq0czrgl9wh9",
+  "data": {
+   "productStatus": "DELIVERED",
+   "scriptStatus": "SENT_FOR_APPROVAL",
+   "scriptDocUrl": "Atomberg Aris Contour vs Aris Gladius"
+  },
+  "label": "Creator C014 TechieFeedTamil YT Dedicated"
+ },
+ {
+  "kind": "update",
+  "model": "deliverable",
+  "id": "cmww5ph7z0018qq0cwc26kma5",
+  "data": {
+   "productStatus": "DELIVERED",
+   "scriptStatus": "SENT_FOR_APPROVAL"
+  },
+  "label": "Creator C014 TechieFeedTamil YT Shorts"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmww5q6k1001fqq0c4mjdxncc",
+  "data": {
+   "location": "Gurgaon",
+   "contactPhone": "85128 01543"
+  },
+  "label": "Creator C014 BeforePurchasing"
+ },
+ {
+  "kind": "update",
+  "model": "deliverable",
+  "id": "cmww5qsnw000eqj3zdtg104s8",
+  "data": {
+   "productStatus": "ORDERED"
+  },
+  "label": "Creator C014 BeforePurchasing YT Dedicated"
+ },
+ {
+  "kind": "update",
+  "model": "deliverable",
+  "id": "cmww5qso7000gqj3zbgnklyp6",
+  "data": {
+   "productStatus": "ORDERED"
+  },
+  "label": "Creator C014 BeforePurchasing YT Shorts"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmww5rk62000ghupwy8upwjv2",
+  "data": {
+   "location": "kottakkal",
+   "contactPhone": "751 035 7001"
+  },
+  "label": "Creator C014 Gadget One"
+ },
+ {
+  "kind": "update",
+  "model": "creator",
+  "id": "cmww5syys000nqj3z3p8icjyz",
+  "data": {
+   "location": "Hyderabad",
+   "contactPhone": "76709 75025"
+  },
+  "label": "Creator C014 telugutechtv"
+ },
+ {
+  "kind": "update",
+  "model": "deliverable",
+  "id": "cmww5tk5p000vzqgwt7bpbual",
+  "data": {
+   "productStatus": "ORDERED",
+   "scriptStatus": "SENT_FOR_APPROVAL"
+  },
+  "label": "Creator C014 telugutechtv YT Dedicated"
+ },
+ {
+  "kind": "update",
+  "model": "deliverable",
+  "id": "cmww5tk6e000xzqgwkhofub29",
+  "data": {
+   "productStatus": "ORDERED"
+  },
+  "label": "Creator C014 telugutechtv YT Shorts"
+ },
+ {
+  "kind": "createCreator",
+  "label": "Creator C025 vibewithshrushti",
+  "data": {
+   "campaignId": "cmwyls5lt00ov5te6kwte1bei",
+   "name": "vibewithshrushti",
+   "channelHandle": "vibewithshrushti",
+   "profileUrl": "https://www.instagram.com/vibewithshrushti/",
+   "youtubeUrl": null,
+   "platformPrimary": "INSTAGRAM_REEL",
+   "status": "SHORTLISTED",
+   "quotedCostPublished": false,
+   "commercialsLocked": false,
+   "onboardedAt": null,
+   "pricingQueueEnteredAt": "2026-08-23T18:30:00.000Z",
+   "category": "Lifestyle",
+   "language": "English",
+   "location": "Nagpur",
+   "contactPhone": "87678 48057",
+   "internalCost": 2500,
+   "pocUserId": "cmuuyip4e0000d7zk3yd2x4bq",
+   "rightsOfUsage": false,
+   "payoutInvoiceRaised": false,
+   "payoutInvoiceReceived": false
+  },
+  "types": [
+   "REEL"
+  ],
+  "deliverables": [
+   {
+    "type": "REEL",
+    "platform": "INSTAGRAM_REEL",
+    "title": "Reel",
+    "status": "LIVE",
+    "productStatus": "DELIVERED",
+    "contentStatus": "APPROVED",
+    "liveLink": "https://www.instagram.com/reels/DfUUUspNXgk/",
+    "liveDate": "2026-11-03T18:30:00.000Z"
+   }
+  ]
+ },
+ {
+  "kind": "createCreator",
+  "label": "Creator C025 saniaaaaa18_",
+  "data": {
+   "campaignId": "cmwyls5lt00ov5te6kwte1bei",
+   "name": "saniaaaaa18_",
+   "channelHandle": "saniaaaaa18_",
+   "profileUrl": "https://www.instagram.com/saniaaaaa18_/",
+   "youtubeUrl": null,
+   "platformPrimary": "INSTAGRAM_REEL",
+   "status": "SHORTLISTED",
+   "quotedCostPublished": false,
+   "commercialsLocked": false,
+   "onboardedAt": null,
+   "pricingQueueEnteredAt": "2026-08-23T18:30:00.000Z",
+   "category": "Lifestyle",
+   "language": "Marathi",
+   "location": "Mumbai",
+   "contactPhone": "96258 36055",
+   "internalCost": 20000,
+   "pocUserId": "cmuuyip4e0000d7zk3yd2x4bq",
+   "rightsOfUsage": false,
+   "payoutInvoiceRaised": false,
+   "payoutInvoiceReceived": false
+  },
+  "types": [
+   "REEL"
+  ],
+  "deliverables": [
+   {
+    "type": "REEL",
+    "platform": "INSTAGRAM_REEL",
+    "title": "Reel",
+    "status": "LIVE",
+    "productStatus": "DELIVERED",
+    "contentStatus": "APPROVED",
+    "liveLink": "https://www.instagram.com/reels/DgFcZdhIlCl/",
+    "liveDate": "2026-11-22T18:30:00.000Z"
+   }
+  ]
+ },
+ {
+  "kind": "createCreator",
+  "label": "Creator C025 sip_alchemy_",
+  "data": {
+   "campaignId": "cmwyls5lt00ov5te6kwte1bei",
+   "name": "sip_alchemy_",
+   "channelHandle": "sip_alchemy_",
+   "profileUrl": "https://www.instagram.com/sip_alchemy_?igsh=dGlzaWl4ZXNjNWxj",
+   "youtubeUrl": null,
+   "platformPrimary": "INSTAGRAM_REEL",
+   "status": "SHORTLISTED",
+   "quotedCostPublished": false,
+   "commercialsLocked": false,
+   "onboardedAt": null,
+   "pricingQueueEnteredAt": "2026-08-23T18:30:00.000Z",
+   "category": "Lifestyle",
+   "language": "English",
+   "location": "Mumbai",
+   "contactPhone": "98205 39083",
+   "internalCost": 6000,
+   "pocUserId": "cmuuyip4e0000d7zk3yd2x4bq",
+   "rightsOfUsage": false,
+   "payoutInvoiceRaised": false,
+   "payoutInvoiceReceived": false
+  },
+  "types": [
+   "REEL"
+  ],
+  "deliverables": [
+   {
+    "type": "REEL",
+    "platform": "INSTAGRAM_REEL",
+    "title": "Reel",
+    "status": "LIVE",
+    "productStatus": "DELIVERED",
+    "contentStatus": "APPROVED",
+    "liveLink": "https://www.instagram.com/reel/DdByo8aAfPn",
+    "liveDate": "2026-09-07T18:30:00.000Z"
+   }
+  ]
+ },
+ {
+  "kind": "createCreator",
+  "label": "Creator C021 sinchna",
+  "data": {
+   "campaignId": "cmwyls2x000kz5te6ytgnn8bn",
+   "name": "sinchna",
+   "channelHandle": "sinchna",
+   "profileUrl": "https://www.instagram.com/sinchna?igsh=MWk4bXc5bXo5M2JoMw==",
+   "youtubeUrl": null,
+   "platformPrimary": "INSTAGRAM_REEL",
+   "status": "SHORTLISTED",
+   "quotedCostPublished": false,
+   "commercialsLocked": false,
+   "onboardedAt": null,
+   "pricingQueueEnteredAt": null,
+   "category": "Lifestyle",
+   "language": "Kannada",
+   "location": "Banglore",
+   "pocUserId": "cmuuyip4e0000d7zk3yd2x4bq",
+   "rightsOfUsage": false,
+   "payoutInvoiceRaised": false,
+   "payoutInvoiceReceived": false
+  },
+  "types": [
+   "REEL"
+  ],
+  "deliverables": [
+   {
+    "type": "REEL",
+    "platform": "INSTAGRAM_REEL",
+    "title": "Reel",
+    "status": "LIVE",
+    "productStatus": "DELIVERED",
+    "contentStatus": "APPROVED",
+    "liveLink": "https://www.instagram.com/sinchna?igsh=MWk4bXc5bXo5M2JoMw==",
+    "liveDate": "2026-08-19T18:30:00.000Z"
+   }
+  ]
+ },
+ {
+  "kind": "createCreator",
+  "label": "Creator C020 V4 VIDEOS",
+  "data": {
+   "campaignId": "cmwyls2l000kk5te639crmh8j",
+   "name": "V4 VIDEOS",
+   "channelHandle": "V4 VIDEOS",
+   "profileUrl": null,
+   "youtubeUrl": "https://www.youtube.com/@V4VIDEOS",
+   "platformPrimary": "YOUTUBE_SHORTS",
+   "status": "SHORTLISTED",
+   "quotedCostPublished": false,
+   "commercialsLocked": false,
+   "onboardedAt": null,
+   "pricingQueueEnteredAt": null,
+   "category": "Home Appliances",
+   "language": "Hindi",
+   "location": "Lucknow",
+   "pocUserId": "cmuuyip4e0000d7zk3yd2x4bq",
+   "rightsOfUsage": false,
+   "payoutInvoiceRaised": false,
+   "payoutInvoiceReceived": false
+  },
+  "types": [
+   "YT_SHORTS"
+  ],
+  "deliverables": [
+   {
+    "type": "YT_SHORTS",
+    "platform": "YOUTUBE_SHORTS",
+    "title": "YT Shorts",
+    "status": "LIVE",
+    "productStatus": "DELIVERED",
+    "contentStatus": "APPROVED",
+    "liveLink": "https://www.youtube.com/@V4VIDEOS",
+    "liveDate": "2026-07-26T18:30:00.000Z"
+   }
+  ]
+ },
+ {
+  "kind": "createCreator",
+  "label": "Creator C015 BornCreator",
+  "data": {
+   "campaignId": "cmwyls06400f05te6hrzk4zco",
+   "name": "BornCreator",
+   "channelHandle": "BornCreator",
+   "profileUrl": null,
+   "youtubeUrl": "https://www.youtube.com/@BornCreator",
+   "platformPrimary": "YOUTUBE_LONG",
+   "status": "ONBOARDED",
+   "quotedCostPublished": true,
+   "commercialsLocked": true,
+   "onboardedAt": "2026-06-21T18:30:00.000Z",
+   "pricingQueueEnteredAt": "2026-06-21T18:30:00.000Z",
+   "category": "Tech",
+   "language": "Hindi",
+   "internalCost": 480000,
+   "quotedCost": 500000,
+   "clientIntent": "ONBOARD",
+   "finalQuotedCost": 500000,
+   "clientFinalIntent": "ONBOARD",
+   "rightsOfUsage": false,
+   "payoutInvoiceRaised": false,
+   "payoutInvoiceReceived": false
+  },
+  "types": [],
+  "deliverables": [
+   {
+    "type": "YT_DEDICATED",
+    "platform": "YOUTUBE_LONG",
+    "title": "YT Dedicated",
+    "status": "LIVE",
+    "productStatus": "DELIVERED",
+    "scriptStatus": "APPROVED",
+    "contentStatus": "APPROVED",
+    "liveLink": "https://youtu.be/1Iuc_wceFLE",
+    "liveDate": "2026-04-20T18:30:00.000Z"
+   },
+   {
+    "type": "YT_SHORTS",
+    "platform": "YOUTUBE_SHORTS",
+    "title": "YT Shorts",
+    "status": "LIVE",
+    "productStatus": "DELIVERED",
+    "scriptStatus": "APPROVED",
+    "contentStatus": "APPROVED",
+    "liveLink": "https://www.youtube.com/shorts/k_L7CizQc0M",
+    "liveDate": "2026-05-04T18:30:00.000Z"
+   },
+   {
+    "type": "YT_SHORTS",
+    "platform": "YOUTUBE_SHORTS",
+    "title": "YT Shorts",
+    "status": "LIVE",
+    "productStatus": "DELIVERED",
+    "scriptStatus": "APPROVED",
+    "contentStatus": "APPROVED",
+    "liveLink": "https://youtube.com/shorts/uxi2uI-mAjs?si=MYSLDROmIteoEQvO",
+    "liveDate": "2026-05-05T18:30:00.000Z"
+   },
+   {
+    "type": "YT_SHORTS",
+    "platform": "YOUTUBE_SHORTS",
+    "title": "YT Shorts",
+    "status": "LIVE",
+    "productStatus": "DELIVERED",
+    "scriptStatus": "APPROVED",
+    "contentStatus": "APPROVED",
+    "liveLink": "https://www.youtube.com/shorts/luRRj9hrlBQ?si=zT-vzn1d3ZupF12b",
+    "liveDate": "2026-05-12T18:30:00.000Z"
+   },
+   {
+    "type": "REEL",
+    "platform": "INSTAGRAM_REEL",
+    "title": "Reel",
+    "status": "LIVE",
+    "productStatus": "DELIVERED",
+    "scriptStatus": "APPROVED",
+    "contentStatus": "APPROVED",
+    "liveLink": "https://www.instagram.com/reel/DYCeQpovHTY/?igsh=MWJrdHBkeW5vcnQwdw==",
+    "liveDate": "2026-05-07T18:30:00.000Z"
+   },
+   {
+    "type": "REEL",
+    "platform": "INSTAGRAM_REEL",
+    "title": "Reel",
+    "status": "LIVE",
+    "productStatus": "DELIVERED",
+    "scriptStatus": "APPROVED",
+    "contentStatus": "APPROVED",
+    "liveLink": "https://www.instagram.com/reel/DYCh81jPfWL/?igsh=MTI2aDVuMWtjdmdvcg==",
+    "liveDate": "2026-05-08T18:30:00.000Z"
+   },
+   {
+    "type": "REEL",
+    "platform": "INSTAGRAM_REEL",
+    "title": "Reel",
+    "status": "LIVE",
+    "productStatus": "DELIVERED",
+    "scriptStatus": "APPROVED",
+    "contentStatus": "APPROVED",
+    "liveLink": "https://www.instagram.com/reel/DYZMsywOLSl/?igsh=bTE5cXBweGZlY2Vm",
+    "liveDate": "2026-05-15T18:30:00.000Z"
+   }
+  ]
+ },
+ {
+  "kind": "createCreator",
+  "label": "Creator C015 Jayant Mundhra",
+  "data": {
+   "campaignId": "cmwyls06400f05te6hrzk4zco",
+   "name": "Jayant Mundhra",
+   "channelHandle": "Jayant Mundhra",
+   "profileUrl": null,
+   "youtubeUrl": "https://youtube.com/@marketswithjayant?si=H2IwVjb6niIxfpsJ",
+   "platformPrimary": "YOUTUBE_LONG",
+   "status": "ONBOARDED",
+   "quotedCostPublished": true,
+   "commercialsLocked": true,
+   "onboardedAt": "2026-06-21T18:30:00.000Z",
+   "pricingQueueEnteredAt": "2026-06-21T18:30:00.000Z",
+   "category": "Infotainment",
+   "language": "Hindi",
+   "internalCost": 350000,
+   "quotedCost": 350000,
+   "clientIntent": "ONBOARD",
+   "finalQuotedCost": 350000,
+   "clientFinalIntent": "ONBOARD",
+   "rightsOfUsage": false,
+   "payoutInvoiceRaised": false,
+   "payoutInvoiceReceived": false
+  },
+  "types": [],
+  "deliverables": [
+   {
+    "type": "YT_SHORTS",
+    "platform": "YOUTUBE_SHORTS",
+    "title": "YT Shorts",
+    "status": "LIVE",
+    "productStatus": "DELIVERED",
+    "scriptStatus": "APPROVED",
+    "contentStatus": "APPROVED",
+    "liveLink": "https://youtube.com/shorts/vlIxz8bdry8",
+    "liveDate": "2026-03-20T18:30:00.000Z"
+   },
+   {
+    "type": "REEL",
+    "platform": "INSTAGRAM_REEL",
+    "title": "Reel",
+    "status": "LIVE",
+    "productStatus": "DELIVERED",
+    "scriptStatus": "APPROVED",
+    "contentStatus": "APPROVED",
+    "liveLink": "https://www.instagram.com/reel/DZ1TlTWzN5m/",
+    "liveDate": "2026-03-20T18:30:00.000Z"
+   }
+  ]
+ },
+ {
+  "kind": "createCreator",
+  "label": "Creator C015 Urban Rasoi",
+  "data": {
+   "campaignId": "cmwyls06400f05te6hrzk4zco",
+   "name": "Urban Rasoi",
+   "channelHandle": "Urban Rasoi",
+   "profileUrl": null,
+   "youtubeUrl": "https://www.youtube.com/@UrbanRasoi/featured",
+   "platformPrimary": "YOUTUBE_LONG",
+   "status": "ONBOARDED",
+   "quotedCostPublished": true,
+   "commercialsLocked": true,
+   "onboardedAt": "2026-06-21T18:30:00.000Z",
+   "pricingQueueEnteredAt": "2026-06-21T18:30:00.000Z",
+   "category": "Home Appliances",
+   "language": "Hindi",
+   "internalCost": 60000,
+   "quotedCost": 80000,
+   "clientIntent": "ONBOARD",
+   "finalQuotedCost": 80000,
+   "clientFinalIntent": "ONBOARD",
+   "rightsOfUsage": false,
+   "payoutInvoiceRaised": false,
+   "payoutInvoiceReceived": false
+  },
+  "types": [
+   "YT_DEDICATED"
+  ],
+  "deliverables": []
+ },
+ {
+  "kind": "createCreator",
+  "label": "Creator C015 ElectronicsVala",
+  "data": {
+   "campaignId": "cmwyls06400f05te6hrzk4zco",
+   "name": "ElectronicsVala",
+   "channelHandle": "ElectronicsVala",
+   "profileUrl": null,
+   "youtubeUrl": "https://www.youtube.com/@ElectronicsVala",
+   "platformPrimary": "YOUTUBE_LONG",
+   "status": "ONBOARDED",
+   "quotedCostPublished": true,
+   "commercialsLocked": true,
+   "onboardedAt": "2026-06-21T18:30:00.000Z",
+   "pricingQueueEnteredAt": "2026-06-21T18:30:00.000Z",
+   "category": "Home Appliances",
+   "language": "Hindi",
+   "internalCost": 30000,
+   "quotedCost": 50000,
+   "clientIntent": "ONBOARD",
+   "finalQuotedCost": 50000,
+   "clientFinalIntent": "ONBOARD",
+   "rightsOfUsage": false,
+   "payoutInvoiceRaised": false,
+   "payoutInvoiceReceived": false
+  },
+  "types": [
+   "YT_DEDICATED",
+   "YT_SHORTS"
+  ],
+  "deliverables": []
+ },
+ {
+  "kind": "createCreator",
+  "label": "Creator C001 SwankyAbhi",
+  "data": {
+   "campaignId": "cmwylrpfg00025te6ji9c1vqr",
+   "name": "SwankyAbhi",
+   "channelHandle": "SwankyAbhi",
+   "profileUrl": null,
+   "youtubeUrl": "https://www.youtube.com/@SwankyAbhi/featured",
+   "platformPrimary": "YOUTUBE_LONG",
+   "status": "ONBOARDED",
+   "quotedCostPublished": true,
+   "commercialsLocked": true,
+   "onboardedAt": "2026-08-08T18:30:00.000Z",
+   "pricingQueueEnteredAt": "2026-08-08T18:30:00.000Z",
+   "category": "Tech",
+   "language": "Hindi",
+   "location": "New Delhi",
+   "contactPhone": "73034 75993",
+   "internalCost": 100000,
+   "quotedCost": 120000,
+   "clientIntent": "ONBOARD",
+   "finalQuotedCost": 120000,
+   "clientFinalIntent": "ONBOARD",
+   "pocUserId": "af1af18d-a46b-44f6-8597-bc1d5b48f8b9",
+   "rightsOfUsage": false,
+   "payoutInvoiceRaised": false,
+   "payoutInvoiceReceived": false
+  },
+  "types": [],
+  "deliverables": [
+   {
+    "type": "YT_DEDICATED",
+    "platform": "YOUTUBE_LONG",
+    "title": "YT Dedicated",
+    "status": "LIVE",
+    "productStatus": "DELIVERED",
+    "scriptStatus": "APPROVED",
+    "contentStatus": "APPROVED",
+    "liveLink": "https://www.youtube.com/watch?v=swkGbwkACtk&feature=youtu.be",
+    "liveDate": "2026-10-12T18:30:00.000Z"
+   },
+   {
+    "type": "YT_SHORTS",
+    "platform": "YOUTUBE_SHORTS",
+    "title": "YT Shorts",
+    "status": "LIVE",
+    "productStatus": "DELIVERED",
+    "scriptStatus": "APPROVED",
+    "contentStatus": "APPROVED",
+    "liveLink": "https://www.youtube.com/shorts/1zwOQPBfoD0",
+    "liveDate": "2026-10-19T18:30:00.000Z"
+   },
+   {
+    "type": "YT_SHORTS",
+    "platform": "YOUTUBE_SHORTS",
+    "title": "YT Shorts",
+    "status": "LIVE",
+    "productStatus": "DELIVERED",
+    "scriptStatus": "APPROVED",
+    "contentStatus": "APPROVED",
+    "liveLink": "https://www.youtube.com/shorts/KXFuzrLy-6s",
+    "liveDate": "2026-10-24T18:30:00.000Z"
+   }
+  ]
+ },
+ {
+  "kind": "createCreator",
+  "label": "Creator C002 jigisha_j",
+  "data": {
+   "campaignId": "cmwylrt90003x5te6gw2943b7",
+   "name": "jigisha_j",
+   "channelHandle": "jigisha_j",
+   "profileUrl": "https://www.instagram.com/jigisha_j/",
+   "youtubeUrl": null,
+   "platformPrimary": "INSTAGRAM_REEL",
+   "status": "ONBOARDED",
+   "quotedCostPublished": true,
+   "commercialsLocked": true,
+   "onboardedAt": "2026-07-07T18:30:00.000Z",
+   "pricingQueueEnteredAt": "2026-07-07T18:30:00.000Z",
+   "category": "Comic",
+   "language": "Hindi",
+   "location": "New Delhi",
+   "contactPhone": "91098 33975",
+   "internalCost": 240000,
+   "quotedCost": 240000,
+   "clientIntent": "ONBOARD",
+   "finalQuotedCost": 240000,
+   "clientFinalIntent": "ONBOARD",
+   "pocUserId": "af1af18d-a46b-44f6-8597-bc1d5b48f8b9",
+   "rightsOfUsage": false,
+   "payoutInvoiceRaised": false,
+   "payoutInvoiceReceived": false
+  },
+  "types": [
+   "REEL"
+  ],
+  "deliverables": [
+   {
+    "type": "COLLAB_REEL",
+    "platform": "INSTAGRAM_REEL",
+    "title": "Collab Reel",
+    "status": "LIVE",
+    "productStatus": "DELIVERED",
+    "scriptStatus": "APPROVED",
+    "contentStatus": "APPROVED",
+    "liveLink": "https://www.instagram.com/reel/DcgTLoqT8CA/?igsi=cDRjaHN1eXY3aGhn",
+    "liveDate": "2026-08-25T18:30:00.000Z"
+   }
+  ]
+ },
+ {
+  "kind": "createCreator",
+  "label": "Creator C002 anshikakaurs",
+  "data": {
+   "campaignId": "cmwylrt90003x5te6gw2943b7",
+   "name": "anshikakaurs",
+   "channelHandle": "anshikakaurs",
+   "profileUrl": "https://www.instagram.com/anshikakaurs/reels/",
+   "youtubeUrl": null,
+   "platformPrimary": "INSTAGRAM_REEL",
+   "status": "ONBOARDED",
+   "quotedCostPublished": true,
+   "commercialsLocked": true,
+   "onboardedAt": "2026-07-07T18:30:00.000Z",
+   "pricingQueueEnteredAt": "2026-07-07T18:30:00.000Z",
+   "category": "Lifestyle",
+   "language": "Hindi",
+   "location": "New Delhi",
+   "contactPhone": "91098 33975",
+   "internalCost": 90000,
+   "quotedCost": 90000,
+   "clientIntent": "ONBOARD",
+   "finalQuotedCost": 90000,
+   "clientFinalIntent": "ONBOARD",
+   "pocUserId": "af1af18d-a46b-44f6-8597-bc1d5b48f8b9",
+   "rightsOfUsage": false,
+   "payoutInvoiceRaised": false,
+   "payoutInvoiceReceived": false
+  },
+  "types": [
+   "REEL"
+  ],
+  "deliverables": [
+   {
+    "type": "COLLAB_REEL",
+    "platform": "INSTAGRAM_REEL",
+    "title": "Collab Reel",
+    "status": "LIVE",
+    "productStatus": "DELIVERED",
+    "scriptStatus": "APPROVED",
+    "contentStatus": "APPROVED",
+    "liveLink": "https://www.instagram.com/reels/DbDwL98BaQT/",
+    "liveDate": "2026-07-20T18:30:00.000Z"
+   }
+  ]
+ },
+ {
+  "kind": "createCreator",
+  "label": "Creator C002 rizaaali_",
+  "data": {
+   "campaignId": "cmwylrt90003x5te6gw2943b7",
+   "name": "rizaaali_",
+   "channelHandle": "rizaaali_",
+   "profileUrl": "https://www.instagram.com/rizaaali_/reels/",
+   "youtubeUrl": null,
+   "platformPrimary": "INSTAGRAM_REEL",
+   "status": "ONBOARDED",
+   "quotedCostPublished": true,
+   "commercialsLocked": true,
+   "onboardedAt": "2026-07-07T18:30:00.000Z",
+   "pricingQueueEnteredAt": "2026-07-07T18:30:00.000Z",
+   "category": "Lifestyle",
+   "language": "Hindi",
+   "location": "New Delhi",
+   "contactPhone": "81263 93039",
+   "internalCost": 50000,
+   "quotedCost": 70000,
+   "clientIntent": "ONBOARD",
+   "finalQuotedCost": 70000,
+   "clientFinalIntent": "ONBOARD",
+   "pocUserId": "af1af18d-a46b-44f6-8597-bc1d5b48f8b9",
+   "rightsOfUsage": false,
+   "payoutInvoiceRaised": false,
+   "payoutInvoiceReceived": false
+  },
+  "types": [
+   "REEL"
+  ],
+  "deliverables": [
+   {
+    "type": "COLLAB_REEL",
+    "platform": "INSTAGRAM_REEL",
+    "title": "Collab Reel",
+    "status": "LIVE",
+    "productStatus": "DELIVERED",
+    "scriptStatus": "APPROVED",
+    "contentStatus": "APPROVED",
+    "liveLink": "https://www.instagram.com/reel/DeCN9ZPIy9I/?stkn=b3hyd3ppb2F4NXA=",
+    "liveDate": "2026-10-02T18:30:00.000Z"
+   }
+  ]
+ },
+ {
+  "kind": "createCreator",
+  "label": "Creator C003 mohitbalani",
+  "data": {
+   "campaignId": "cmwylrtjl004e5te6wxrwcg5g",
+   "name": "mohitbalani",
+   "channelHandle": "mohitbalani",
+   "profileUrl": null,
+   "youtubeUrl": "https://youtube.com/@mohitbalani?si=d7ObC7DGTGAOTYPk",
+   "platformPrimary": "INSTAGRAM_REEL",
+   "status": "ONBOARDED",
+   "quotedCostPublished": true,
+   "commercialsLocked": true,
+   "onboardedAt": "2026-07-25T18:30:00.000Z",
+   "pricingQueueEnteredAt": "2026-07-25T18:30:00.000Z",
+   "category": "Tech",
+   "language": "Hindi",
+   "location": "New Delhi",
+   "contactPhone": "99811 37349",
+   "internalCost": 150000,
+   "quotedCost": 150000,
+   "clientIntent": "ONBOARD",
+   "finalQuotedCost": 150000,
+   "clientFinalIntent": "ONBOARD",
+   "pocUserId": "af1af18d-a46b-44f6-8597-bc1d5b48f8b9",
+   "rightsOfUsage": false,
+   "payoutInvoiceRaised": false,
+   "payoutInvoiceReceived": false
+  },
+  "types": [
+   "REEL"
+  ],
+  "deliverables": [
+   {
+    "type": "COLLAB_REEL",
+    "platform": "INSTAGRAM_REEL",
+    "title": "Collab Reel",
+    "status": "LIVE",
+    "productStatus": "DELIVERED",
+    "scriptStatus": "APPROVED",
+    "contentStatus": "APPROVED",
+    "liveLink": "https://www.youtube.com/watch?v=w_QFd_loM4Q",
+    "liveDate": "2026-10-15T18:30:00.000Z"
+   }
+  ]
+ },
+ {
+  "kind": "createCreator",
+  "label": "Creator C004 VimalChintapatla",
+  "data": {
+   "campaignId": "cmwylrue6005l5te6rof5yd6x",
+   "name": "VimalChintapatla",
+   "channelHandle": "VimalChintapatla",
+   "profileUrl": null,
+   "youtubeUrl": "https://www.youtube.com/@VimalChintapatlaTR",
+   "platformPrimary": "YOUTUBE_LONG",
+   "status": "ONBOARDED",
+   "quotedCostPublished": true,
+   "commercialsLocked": true,
+   "onboardedAt": "2026-08-07T18:30:00.000Z",
+   "pricingQueueEnteredAt": "2026-08-07T18:30:00.000Z",
+   "category": "Tech",
+   "language": "English",
+   "location": "Secunderabad",
+   "contactPhone": "9705919950",
+   "internalCost": 100000,
+   "quotedCost": 185000,
+   "clientIntent": "ONBOARD",
+   "finalQuotedCost": 185000,
+   "clientFinalIntent": "ONBOARD",
+   "pocUserId": "af1af18d-a46b-44f6-8597-bc1d5b48f8b9",
+   "rightsOfUsage": false,
+   "payoutInvoiceRaised": false,
+   "payoutInvoiceReceived": false
+  },
+  "types": [],
+  "deliverables": [
+   {
+    "type": "YT_DEDICATED",
+    "platform": "YOUTUBE_LONG",
+    "title": "YT Dedicated",
+    "status": "LIVE",
+    "productStatus": "DELIVERED",
+    "scriptStatus": "APPROVED",
+    "contentStatus": "APPROVED",
+    "liveLink": "https://www.youtube.com/watch?v=xhZONVfdpAs",
+    "liveDate": "2026-08-20T18:30:00.000Z"
+   },
+   {
+    "type": "YT_SHORTS",
+    "platform": "YOUTUBE_SHORTS",
+    "title": "YT Shorts",
+    "status": "LIVE",
+    "productStatus": "DELIVERED",
+    "scriptStatus": "APPROVED",
+    "contentStatus": "APPROVED",
+    "liveLink": "https://www.youtube.com/shorts/A0WdQ_2mktE",
+    "liveDate": "2026-08-29T18:30:00.000Z"
+   }
+  ]
+ },
+ {
+  "kind": "createCreator",
+  "label": "Creator C004 The Grapevine",
+  "data": {
+   "campaignId": "cmwylrue6005l5te6rof5yd6x",
+   "name": "The Grapevine",
+   "channelHandle": "The Grapevine",
+   "profileUrl": null,
+   "youtubeUrl": "https://www.youtube.com/@TheGrapevineIndia/videos",
+   "platformPrimary": "YOUTUBE_LONG",
+   "status": "ONBOARDED",
+   "quotedCostPublished": true,
+   "commercialsLocked": true,
+   "onboardedAt": "2026-08-07T18:30:00.000Z",
+   "pricingQueueEnteredAt": "2026-08-07T18:30:00.000Z",
+   "category": "Tech",
+   "language": "English",
+   "location": "Bangalore",
+   "contactPhone": "88616 52558",
+   "internalCost": 160000,
+   "quotedCost": 195000,
+   "clientIntent": "ONBOARD",
+   "finalQuotedCost": 195000,
+   "clientFinalIntent": "ONBOARD",
+   "pocUserId": "af1af18d-a46b-44f6-8597-bc1d5b48f8b9",
+   "rightsOfUsage": false,
+   "payoutInvoiceRaised": false,
+   "payoutInvoiceReceived": false
+  },
+  "types": [],
+  "deliverables": [
+   {
+    "type": "YT_DEDICATED",
+    "platform": "YOUTUBE_LONG",
+    "title": "YT Dedicated",
+    "status": "LIVE",
+    "productStatus": "DELIVERED",
+    "scriptStatus": "APPROVED",
+    "contentStatus": "APPROVED",
+    "liveLink": "https://www.youtube.com/watch?v=1ZVGm4RTfJA",
+    "liveDate": "2026-08-22T18:30:00.000Z"
+   },
+   {
+    "type": "YT_SHORTS",
+    "platform": "YOUTUBE_SHORTS",
+    "title": "YT Shorts",
+    "status": "LIVE",
+    "productStatus": "DELIVERED",
+    "scriptStatus": "APPROVED",
+    "contentStatus": "APPROVED",
+    "liveLink": "https://www.youtube.com/shorts/w3Bbuk_YBXw",
+    "liveDate": "2026-08-24T18:30:00.000Z"
+   }
+  ]
+ },
+ {
+  "kind": "createCreator",
+  "label": "Creator C004 Tech Singh",
+  "data": {
+   "campaignId": "cmwylrue6005l5te6rof5yd6x",
+   "name": "Tech Singh",
+   "channelHandle": "Tech Singh",
+   "profileUrl": null,
+   "youtubeUrl": "https://www.youtube.com/@TechSingh/videos",
+   "platformPrimary": "YOUTUBE_LONG",
+   "status": "ONBOARDED",
+   "quotedCostPublished": true,
+   "commercialsLocked": true,
+   "onboardedAt": "2026-08-07T18:30:00.000Z",
+   "pricingQueueEnteredAt": "2026-08-07T18:30:00.000Z",
+   "category": "Tech",
+   "language": "English",
+   "location": "Mumbai",
+   "contactPhone": "98203 58383",
+   "internalCost": 120000,
+   "quotedCost": 160000,
+   "clientIntent": "ONBOARD",
+   "finalQuotedCost": 160000,
+   "clientFinalIntent": "ONBOARD",
+   "pocUserId": "af1af18d-a46b-44f6-8597-bc1d5b48f8b9",
+   "rightsOfUsage": false,
+   "payoutInvoiceRaised": false,
+   "payoutInvoiceReceived": false
+  },
+  "types": [],
+  "deliverables": [
+   {
+    "type": "YT_DEDICATED",
+    "platform": "YOUTUBE_LONG",
+    "title": "YT Dedicated",
+    "status": "LIVE",
+    "productStatus": "DELIVERED",
+    "scriptStatus": "APPROVED",
+    "contentStatus": "APPROVED",
+    "liveLink": "https://youtu.be/314_9lIBtdQ",
+    "liveDate": "2026-08-24T18:30:00.000Z"
+   },
+   {
+    "type": "YT_SHORTS",
+    "platform": "YOUTUBE_SHORTS",
+    "title": "YT Shorts",
+    "status": "LIVE",
+    "productStatus": "DELIVERED",
+    "scriptStatus": "APPROVED",
+    "contentStatus": "APPROVED",
+    "liveLink": "https://www.youtube.com/shorts/yiWoOoU6ui4",
+    "liveDate": "2026-08-26T18:30:00.000Z"
+   }
+  ]
+ },
+ {
+  "kind": "createCreator",
+  "label": "Creator C004 Tech Dreams",
+  "data": {
+   "campaignId": "cmwylrue6005l5te6rof5yd6x",
+   "name": "Tech Dreams",
+   "channelHandle": "Tech Dreams",
+   "profileUrl": null,
+   "youtubeUrl": "https://www.youtube.com/techdreamsindia",
+   "platformPrimary": "YOUTUBE_LONG",
+   "status": "ONBOARDED",
+   "quotedCostPublished": true,
+   "commercialsLocked": true,
+   "onboardedAt": "2026-08-07T18:30:00.000Z",
+   "pricingQueueEnteredAt": "2026-08-07T18:30:00.000Z",
+   "category": "Tech",
+   "language": "Hindi",
+   "location": "Faridabad",
+   "contactPhone": "88603 75850",
+   "internalCost": 350000,
+   "quotedCost": 350000,
+   "clientIntent": "ONBOARD",
+   "finalQuotedCost": 350000,
+   "clientFinalIntent": "ONBOARD",
+   "pocUserId": "af1af18d-a46b-44f6-8597-bc1d5b48f8b9",
+   "rightsOfUsage": false,
+   "payoutInvoiceRaised": false,
+   "payoutInvoiceReceived": false
+  },
+  "types": [],
+  "deliverables": [
+   {
+    "type": "YT_DEDICATED",
+    "platform": "YOUTUBE_LONG",
+    "title": "YT Dedicated",
+    "status": "LIVE",
+    "productStatus": "DELIVERED",
+    "scriptStatus": "APPROVED",
+    "contentStatus": "APPROVED",
+    "liveLink": "https://youtu.be/txDzU5k8aAo?si=l5O3Idm627eakeSH",
+    "liveDate": "2026-08-26T18:30:00.000Z"
+   },
+   {
+    "type": "YT_SHORTS",
+    "platform": "YOUTUBE_SHORTS",
+    "title": "YT Shorts",
+    "status": "LIVE",
+    "productStatus": "DELIVERED",
+    "scriptStatus": "APPROVED",
+    "contentStatus": "APPROVED",
+    "liveLink": "https://youtube.com/shorts/VOZfSy4FLPg?si=vn5n91KLc7Nstf3b",
+    "liveDate": "2026-09-23T18:30:00.000Z"
+   }
+  ]
+ },
+ {
+  "kind": "createCreator",
+  "label": "Creator C016 Dealfixkaro",
+  "data": {
+   "campaignId": "cmwyls0rn00gd5te68t0kvnw7",
+   "name": "Dealfixkaro",
+   "channelHandle": "Dealfixkaro",
+   "profileUrl": null,
+   "youtubeUrl": "https://www.youtube.com/@Dealfixkaro",
+   "platformPrimary": "YOUTUBE_LONG",
+   "status": "ONBOARDED",
+   "quotedCostPublished": true,
+   "commercialsLocked": true,
+   "onboardedAt": "2026-07-24T18:30:00.000Z",
+   "pricingQueueEnteredAt": "2026-07-24T18:30:00.000Z",
+   "category": "Tech",
+   "language": "Hindi",
+   "location": "Jaipur",
+   "contactPhone": "96441 82555",
+   "internalCost": 28000,
+   "quotedCost": 30000,
+   "clientIntent": "ONBOARD",
+   "finalQuotedCost": 30000,
+   "clientFinalIntent": "ONBOARD",
+   "pocUserId": "af1af18d-a46b-44f6-8597-bc1d5b48f8b9",
+   "rightsOfUsage": false,
+   "payoutInvoiceRaised": false,
+   "payoutInvoiceReceived": false
+  },
+  "types": [],
+  "deliverables": [
+   {
+    "type": "YT_DEDICATED",
+    "platform": "YOUTUBE_LONG",
+    "title": "YT Dedicated",
+    "status": "LIVE",
+    "productStatus": "DELIVERED",
+    "scriptStatus": "APPROVED",
+    "contentStatus": "APPROVED",
+    "liveLink": "https://www.youtube.com/watch?v=veD0V2sljMM&t=3s",
+    "liveDate": "2026-09-24T18:30:00.000Z"
+   }
+  ]
+ },
+ {
+  "kind": "createCreator",
+  "label": "Creator C016 TechUnboxing007",
+  "data": {
+   "campaignId": "cmwyls0rn00gd5te68t0kvnw7",
+   "name": "TechUnboxing007",
+   "channelHandle": "TechUnboxing007",
+   "profileUrl": null,
+   "youtubeUrl": "https://www.youtube.com/@TechUnboxing007",
+   "platformPrimary": "YOUTUBE_LONG",
+   "status": "ONBOARDED",
+   "quotedCostPublished": true,
+   "commercialsLocked": true,
+   "onboardedAt": "2026-07-24T18:30:00.000Z",
+   "pricingQueueEnteredAt": "2026-07-24T18:30:00.000Z",
+   "category": "Tech",
+   "language": "Hindi",
+   "location": "Mumbai",
+   "contactPhone": "877 900 5009",
+   "internalCost": 150000,
+   "quotedCost": 150000,
+   "clientIntent": "ONBOARD",
+   "finalQuotedCost": 150000,
+   "clientFinalIntent": "ONBOARD",
+   "pocUserId": "af1af18d-a46b-44f6-8597-bc1d5b48f8b9",
+   "rightsOfUsage": false,
+   "payoutInvoiceRaised": false,
+   "payoutInvoiceReceived": false
+  },
+  "types": [],
+  "deliverables": [
+   {
+    "type": "YT_DEDICATED",
+    "platform": "YOUTUBE_LONG",
+    "title": "YT Dedicated",
+    "status": "LIVE",
+    "productStatus": "DELIVERED",
+    "scriptStatus": "APPROVED",
+    "contentStatus": "APPROVED",
+    "liveLink": "https://youtu.be/PyZBvDPQQqs?si=mupKp_g_cOzkdGVB",
+    "liveDate": "2026-08-06T18:30:00.000Z"
+   }
+  ]
+ },
+ {
+  "kind": "createCreator",
+  "label": "Creator C025 tannoob",
+  "data": {
+   "campaignId": "cmwyls5lt00ov5te6kwte1bei",
+   "name": "tannoob",
+   "channelHandle": "tannoob",
+   "profileUrl": "https://www.instagram.com/tannoob?igsh=MWllMW9rc3B2enZndg==",
+   "youtubeUrl": null,
+   "platformPrimary": "INSTAGRAM_REEL",
+   "status": "ONBOARDED",
+   "quotedCostPublished": true,
+   "commercialsLocked": true,
+   "onboardedAt": "2026-08-23T18:30:00.000Z",
+   "pricingQueueEnteredAt": "2026-08-23T18:30:00.000Z",
+   "category": "Comic",
+   "language": "Marathi",
+   "location": "Mumbai",
+   "contactPhone": "78208 17785",
+   "internalCost": 20000,
+   "quotedCost": 24000,
+   "clientIntent": "ONBOARD",
+   "finalQuotedCost": 24000,
+   "clientFinalIntent": "ONBOARD",
+   "pocUserId": "af1af18d-a46b-44f6-8597-bc1d5b48f8b9",
+   "rightsOfUsage": false,
+   "payoutInvoiceRaised": false,
+   "payoutInvoiceReceived": false
+  },
+  "types": [
+   "REEL"
+  ],
+  "deliverables": [
+   {
+    "type": "REEL",
+    "platform": "INSTAGRAM_REEL",
+    "title": "Reel",
+    "status": "LIVE",
+    "productStatus": "DELIVERED",
+    "scriptStatus": "APPROVED",
+    "contentStatus": "APPROVED",
+    "liveLink": "https://www.instagram.com/reel/DdJ5JiciHq5/?stkn=MXRudThucHN1ems2dw==",
+    "liveDate": "2026-09-10T18:30:00.000Z"
+   }
+  ]
+ },
+ {
+  "kind": "createCreator",
+  "label": "Creator C025 tanmay_chavan46",
+  "data": {
+   "campaignId": "cmwyls5lt00ov5te6kwte1bei",
+   "name": "tanmay_chavan46",
+   "channelHandle": "tanmay_chavan46",
+   "profileUrl": "https://www.instagram.com/tanmay_chavan46?utm_source=ig_web_button_share_sheet&igsi=ZDNlZDc0MzIxNw==",
+   "youtubeUrl": null,
+   "platformPrimary": "INSTAGRAM_REEL",
+   "status": "ONBOARDED",
+   "quotedCostPublished": true,
+   "commercialsLocked": true,
+   "onboardedAt": "2026-08-23T18:30:00.000Z",
+   "pricingQueueEnteredAt": "2026-08-23T18:30:00.000Z",
+   "category": "Comic",
+   "language": "Marathi",
+   "location": "Mumbai",
+   "contactPhone": "79 7757 3524",
+   "internalCost": 25000,
+   "quotedCost": 30000,
+   "clientIntent": "ONBOARD",
+   "finalQuotedCost": 30000,
+   "clientFinalIntent": "ONBOARD",
+   "pocUserId": "af1af18d-a46b-44f6-8597-bc1d5b48f8b9",
+   "rightsOfUsage": false,
+   "payoutInvoiceRaised": false,
+   "payoutInvoiceReceived": false
+  },
+  "types": [
+   "REEL"
+  ],
+  "deliverables": [
+   {
+    "type": "REEL",
+    "platform": "INSTAGRAM_REEL",
+    "title": "Reel",
+    "status": "LIVE",
+    "productStatus": "DELIVERED",
+    "scriptStatus": "APPROVED",
+    "contentStatus": "APPROVED",
+    "liveLink": "https://www.instagram.com/reel/DdHARyYoT9B/?stkn=cDBnc2l6ajlsamEx",
+    "liveDate": "2026-09-09T18:30:00.000Z"
+   }
+  ]
+ },
+ {
+  "kind": "createCreator",
+  "label": "Creator C025 maheshhhh_gite",
+  "data": {
+   "campaignId": "cmwyls5lt00ov5te6kwte1bei",
+   "name": "maheshhhh_gite",
+   "channelHandle": "maheshhhh_gite",
+   "profileUrl": "https://www.instagram.com/maheshhhh_gite?igsi=NmgwY2IwaHN5NnJ6",
+   "youtubeUrl": null,
+   "platformPrimary": "INSTAGRAM_REEL",
+   "status": "ONBOARDED",
+   "quotedCostPublished": true,
+   "commercialsLocked": true,
+   "onboardedAt": "2026-08-23T18:30:00.000Z",
+   "pricingQueueEnteredAt": "2026-08-23T18:30:00.000Z",
+   "category": "Comic",
+   "language": "Marathi",
+   "location": "Mumbai",
+   "contactPhone": "79 7757 3524",
+   "internalCost": 20000,
+   "quotedCost": 30000,
+   "clientIntent": "ONBOARD",
+   "finalQuotedCost": 30000,
+   "clientFinalIntent": "ONBOARD",
+   "pocUserId": "af1af18d-a46b-44f6-8597-bc1d5b48f8b9",
+   "rightsOfUsage": false,
+   "payoutInvoiceRaised": false,
+   "payoutInvoiceReceived": false
+  },
+  "types": [
+   "REEL"
+  ],
+  "deliverables": [
+   {
+    "type": "REEL",
+    "platform": "INSTAGRAM_REEL",
+    "title": "Reel",
+    "status": "LIVE",
+    "productStatus": "DELIVERED",
+    "scriptStatus": "APPROVED",
+    "contentStatus": "APPROVED",
+    "liveLink": "https://www.instagram.com/reel/DdHCoExp79b/?stkn=MWsxMTFibzVtcWsweA==",
+    "liveDate": "2026-09-09T18:30:00.000Z"
+   }
+  ]
+ },
+ {
+  "kind": "createCreator",
+  "label": "Creator C026 smilewithvaibhav",
+  "data": {
+   "campaignId": "cmwyls7ce00r05te6mhdeoiei",
+   "name": "smilewithvaibhav",
+   "channelHandle": "smilewithvaibhav",
+   "profileUrl": "https://www.instagram.com/smilewithvaibhav?igsh=MXVuZXRocTA1bGNjMQ==",
+   "youtubeUrl": null,
+   "platformPrimary": "INSTAGRAM_REEL",
+   "status": "ONBOARDED",
+   "quotedCostPublished": true,
+   "commercialsLocked": true,
+   "onboardedAt": "2026-07-14T18:30:00.000Z",
+   "pricingQueueEnteredAt": "2026-07-14T18:30:00.000Z",
+   "category": "Comic",
+   "language": "Hindi",
+   "location": "Mumbai",
+   "contactPhone": "99109 11862",
+   "internalCost": 3000,
+   "quotedCost": 10000,
+   "clientIntent": "ONBOARD",
+   "finalQuotedCost": 10000,
+   "clientFinalIntent": "ONBOARD",
+   "pocUserId": "af1af18d-a46b-44f6-8597-bc1d5b48f8b9",
+   "rightsOfUsage": false,
+   "payoutInvoiceRaised": false,
+   "payoutInvoiceReceived": false
+  },
+  "types": [
+   "REEL"
+  ],
+  "deliverables": [
+   {
+    "type": "REEL",
+    "platform": "INSTAGRAM_REEL",
+    "title": "Reel",
+    "status": "LIVE",
+    "productStatus": "DELIVERED",
+    "scriptStatus": "APPROVED",
+    "contentStatus": "APPROVED",
+    "liveLink": "https://www.instagram.com/reels/DcI8MxNyfiy/",
+    "liveDate": "2026-08-16T18:30:00.000Z"
+   }
+  ]
+ },
+ {
+  "kind": "createCreator",
+  "label": "Creator C026 official.incredibleduo",
+  "data": {
+   "campaignId": "cmwyls7ce00r05te6mhdeoiei",
+   "name": "official.incredibleduo",
+   "channelHandle": "official.incredibleduo",
+   "profileUrl": "https://www.instagram.com/official.incredibleduo?igsh=c2F2YnJvYjE1bmY5",
+   "youtubeUrl": null,
+   "platformPrimary": "INSTAGRAM_REEL",
+   "status": "ONBOARDED",
+   "quotedCostPublished": true,
+   "commercialsLocked": true,
+   "onboardedAt": "2026-07-14T18:30:00.000Z",
+   "pricingQueueEnteredAt": "2026-07-14T18:30:00.000Z",
+   "category": "Comic",
+   "language": "Hindi",
+   "location": "Jaipur",
+   "contactPhone": "72299 55213",
+   "internalCost": 15000,
+   "quotedCost": 35000,
+   "clientIntent": "ONBOARD",
+   "finalQuotedCost": 35000,
+   "clientFinalIntent": "ONBOARD",
+   "pocUserId": "af1af18d-a46b-44f6-8597-bc1d5b48f8b9",
+   "rightsOfUsage": false,
+   "payoutInvoiceRaised": false,
+   "payoutInvoiceReceived": false
+  },
+  "types": [
+   "REEL"
+  ],
+  "deliverables": [
+   {
+    "type": "REEL",
+    "platform": "INSTAGRAM_REEL",
+    "title": "Reel",
+    "status": "LIVE",
+    "productStatus": "DELIVERED",
+    "scriptStatus": "APPROVED",
+    "contentStatus": "APPROVED",
+    "liveLink": "https://www.instagram.com/reel/DbxK8Avzk7F/?igsh=NjhzaTczdDBlMG5y",
+    "liveDate": "2026-08-07T18:30:00.000Z"
+   }
+  ]
+ },
+ {
+  "kind": "createCreator",
+  "label": "Creator C003 SimplifyYourSpace",
+  "data": {
+   "campaignId": "cmwylrtjl004e5te6wxrwcg5g",
+   "name": "SimplifyYourSpace",
+   "channelHandle": "SimplifyYourSpace",
+   "profileUrl": null,
+   "youtubeUrl": "https://www.youtube.com/@SimplifyYourSpace/featured",
+   "platformPrimary": "YOUTUBE_SHORTS",
+   "status": "ONBOARDED",
+   "quotedCostPublished": true,
+   "commercialsLocked": true,
+   "onboardedAt": "2026-07-25T18:30:00.000Z",
+   "pricingQueueEnteredAt": "2026-07-25T18:30:00.000Z",
+   "category": "Home Appliances",
+   "language": "Hindi",
+   "location": "Mumbai",
+   "contactPhone": "99622 86916",
+   "internalCost": 250000,
+   "quotedCost": 280000,
+   "clientIntent": "ONBOARD",
+   "finalQuotedCost": 280000,
+   "clientFinalIntent": "ONBOARD",
+   "pocUserId": "af1af18d-a46b-44f6-8597-bc1d5b48f8b9",
+   "rightsOfUsage": false,
+   "payoutInvoiceRaised": false,
+   "payoutInvoiceReceived": false
+  },
+  "types": [
+   "YT_SHORTS"
+  ],
+  "deliverables": [
+   {
+    "type": "YT_SHORTS",
+    "platform": "YOUTUBE_SHORTS",
+    "title": "YT Shorts",
+    "status": "LIVE",
+    "productStatus": "DELIVERED",
+    "scriptStatus": "APPROVED",
+    "contentStatus": "APPROVED",
+    "liveLink": "https://youtube.com/shorts/DCtc9aAZSAM?si=S2Z_ZH7Cj-l-CbKr",
+    "liveDate": "2026-10-10T18:30:00.000Z"
+   }
+  ]
+ },
+ {
+  "kind": "create",
+  "model": "campaignTeamMember",
+  "label": "Team C019 Rajdeep Deepak More (IR Executive)",
+  "data": {
+   "campaignId": "cmwow5mqv0001w250zq7uticy",
+   "userId": "af1af18d-a46b-44f6-8597-bc1d5b48f8b9",
+   "roleOnCampaign": "IR_EXECUTIVE"
+  }
+ }
+]

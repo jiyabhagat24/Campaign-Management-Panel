@@ -251,7 +251,7 @@ export default function ClientInvoicesPanel({
           <table className="w-full text-left text-sm">
             <thead className="border-t border-b border-slate-100 bg-slate-50 text-[11px] font-semibold uppercase tracking-wide text-slate-500 dark:border-slate-800 dark:bg-slate-800 dark:text-slate-400">
               <tr>
-                {["Invoice #", "Raised", "Amount", "Received", "Received On", "Terms", "Remark", ""].map((h) => (
+                {["Invoice #", "Raised", "Amount", "Received", "Balance", "Received On", "Terms", "Remark", ""].map((h) => (
                   <th key={h} className="whitespace-nowrap px-5 py-2.5">{h}</th>
                 ))}
               </tr>
@@ -263,6 +263,7 @@ export default function ClientInvoicesPanel({
                   <td className="whitespace-nowrap px-5 py-3">{dateStr(inv.invoiceRaisedAt)}</td>
                   <td className="whitespace-nowrap px-5 py-3">{money(inv.invoiceAmount)}</td>
                   <td className="whitespace-nowrap px-5 py-3">{money(inv.amountReceived)}</td>
+                  <td className={`whitespace-nowrap px-5 py-3 ${inv.invoiceAmount - inv.amountReceived > 0 ? "text-amber-600 dark:text-amber-400" : "text-emerald-600 dark:text-emerald-400"}`}>{money(inv.invoiceAmount - inv.amountReceived)}</td>
                   <td className="whitespace-nowrap px-5 py-3">{dateStr(inv.receivedAt)}</td>
                   <td className="whitespace-nowrap px-5 py-3">{inv.paymentTerms || "—"}</td>
                   <td className="px-5 py-3 text-slate-500 dark:text-slate-400">{inv.remark || "—"}</td>
@@ -282,7 +283,7 @@ export default function ClientInvoicesPanel({
               ))}
               {invoices.length === 0 && (
                 <tr>
-                  <td colSpan={8} className="px-5 py-8 text-center text-xs text-slate-400 dark:text-slate-500">No invoices logged yet.</td>
+                  <td colSpan={9} className="px-5 py-8 text-center text-xs text-slate-400 dark:text-slate-500">No invoices logged yet.</td>
                 </tr>
               )}
             </tbody>
