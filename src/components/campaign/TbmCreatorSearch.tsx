@@ -36,7 +36,7 @@ export function toShortlistFormData(c: TbmCreator) {
 
 function firstNumber(c: TbmCreator, keys: string[]): number | null {
   for (const k of keys) {
-    const v = c[k] ?? c.stats?.[k] ?? c.metrics?.[k];
+    const v = c[k] ?? c.instagramInsights?.[k] ?? c.stats?.[k] ?? c.metrics?.[k];
     const n = Number(v);
     if (v != null && v !== "" && Number.isFinite(n) && n > 0) return n;
   }
