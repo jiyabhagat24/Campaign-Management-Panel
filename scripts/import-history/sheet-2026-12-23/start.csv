@@ -1,0 +1,43 @@
+,,
+,Past Data for the Campaign Panel,
+,"Every campaign that ran any time from 1 July 2026 till today (24-11-2026). Each tab is a copy of a panel screen, with the same column names.",
+,,
+,Tabs = panel screens,
+,New Campaign,The New Campaign form. Campaign Manager.
+,Platform Briefs,The platform section of the same form (Instagram / YouTube brief). Campaign Manager.
+,Team,Who is assigned to the campaign. IR Manager.
+,Shortlist,"The Shortlist table. IR fills the green columns (creator details, internal cost). Campaign Manager fills the gold columns (POC, quoted cost, client's answers, final cost)."
+,Onboarding,"The Onboarding table: product, script, video, live link. One row per deliverable, so a creator with 3 deliverables has 3 rows, each with its own Live Link. IR team."
+,Creator Payouts,Finance → Creator Payouts table. IR team (only IR can edit this tab). One row per onboarded creator.
+,Client Invoices,Finance → Client Invoices. Filled by FINANCE. Same fields as the panel's Client Invoices panel. One row per invoice.
+,,
+,Colours,
+,Gold header,Campaign Manager fills it.
+,Green header,IR team fills it.
+,Blue header,Finance fills it.
+,Header with *,Required. Without it the row can't go into the panel.
+,Cream row 4,Example row. Codes starting with SAMPLE are ignored; overwrite or delete it.
+,,
+,Order,
+,1 · Campaign Manager,"New Campaign tab. Give each campaign a short Campaign Code (C001, C002...). This code is the only thing not in the panel; it just links the tabs."
+,2 · IR,"Team, then Shortlist (green columns), Onboarding and Creator Payouts."
+,3 · Campaign Manager,"Shortlist (gold columns), Platform Briefs."
+,4 · Finance,Client Invoices (blue columns).
+,5 · Send back,Share the filled file in the project chat. It is checked first and you get a problems list before anything goes into the panel.
+,,Keep it as one shared file (Drive / OneDrive) so both teams work on the same copy.
+,,
+,Rules,
+,Dates,Double-click any date cell to pick from the calendar. Typed text that isn't a real date is rejected. Shows as DD-MM-YYYY.
+,Money,"Rupees, numbers only (150000, not 1.5L)."
+,People,POC and Team use the person's panel login email.
+,Username,"Onboarding and Creator Payouts pick the Username from the Shortlist tab, so add creators on Shortlist first."
+,Auto-filled,"Time Remaining, Last Action, Flag, Content Status and YouTube views are worked out by the panel, so they are not in this file."
+,One value per cell,Every cell holds one value. Only Shortlist → Deliverables can list several types (comma separated).
+,Deliverables = rows,"On Onboarding, add one row per deliverable. Example: 1 YT Dedicated + 2 Reels = 3 rows for that creator, each with its own status, Live Link and Live Date. One Live Link per row."
+,Auto checks (grey headers),"Don't type in grey columns. Shortlist → 'Onboarding rows (auto)' shows ✓ when an onboarded creator has one Onboarding row per listed deliverable, or ⚠ with what's missing. Onboarding → 'Matches Shortlist?' flags a row whose deliverable isn't in that creator's Shortlist list. Creator Payouts → 'Deliverables (auto)' copies the creator's deliverables from Shortlist."
+,Per creator vs per deliverable,"Costs (internal, quoted, final) and payouts are per creator, exactly like the panel stores them. Only Onboarding is per deliverable."
+,,
+,,
+,Locked tabs,
+,Creator Payouts,"Only the IR team can edit: Vrushti, Bini, Pavani, Priyanka, Abhishek Malghe, Rajdeep."
+,Client Invoices,Only Finance can edit: Akash Pal.

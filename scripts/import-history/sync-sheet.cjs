@@ -60,6 +60,8 @@ const dtypes = (s) => {
 const unq = (v) => String(v).replace(/\?[^",\s]*/g, '').replace(/\/(?=[",]|$)/g, '');
 const sameVal = (a, b) => typeof a === 'string' && /https?:/.test(a) ? norm(unq(a)) === norm(unq(b)) : (a instanceof Date || b instanceof Date) ? +new Date(a) === +new Date(b) : typeof a === "number" || typeof b === "number" ? Number(a) === Number(b) : norm(String(a)) === norm(String(b));
 const url = (s) => { const t = String(s || "").trim().replace(/(%22|")+$/, ""); return /^https?:\/\/\S+$/i.test(t) ? t : null; };
+// Same video despite www/m., youtu.be vs shorts/watch, or ?si= share params (2026-12-23).
+const linkKey = (u) => { const t = String(u || "").trim(); const m = t.match(/(?:youtu\.be\/|shorts\/|[?&]v=|\/reels?\/|\/p\/)([\w-]{6,})/); return m ? m[1] : norm(unq(t)); };
 const show = (v) => v instanceof Date ? v.toISOString().slice(0, 10) : v;
 
 async function rollback() {
@@ -237,7 +239,8 @@ async function main() {
     const pool = [...x.deliverables];
     for (const f of rows) {
       if (!f.platform) { unplaced.push(`${label}: Onboarding deliverable "${f.title}" is not a known type`); continue; }
-      let d = f.liveLink && pool.find((d) => (d.liveLink || "").trim() === f.liveLink);
+      let d = f.liveLink && pool.find((d) => linkKey(d.liveLink) === linkKey(f.liveLink));
+      if (!d && f.liveLink && x.deliverables.some((d) => linkKey(d.liveLink) === linkKey(f.liveLink))) continue; // repeated Onboarding row for a video already matched
       if (!d) d = pool.find((d) => d.platform === f.platform && !d.liveLink) || (!f.liveLink && pool.find((d) => d.platform === f.platform));
       if (d) { pool.splice(pool.indexOf(d), 1); const { status, platform, title, ...rest } = delivData(f); fill("deliverable", d, rest, `${label} ${f.title}${f.liveLink ? " " + f.liveLink : ""}`); }
       else ops.push({ kind: "create", model: "deliverable", label: `${label} new ${f.title}${f.liveLink ? " " + f.liveLink : ""}`, data: { creatorId: x.id, ...delivData(f) } });
@@ -280,6 +283,11 @@ async function main() {
       ops.push({ kind: "create", model: "clientInvoice", label: `${label} (new)`, data });
     }
   }
+
+  // The same onboarding row typed twice (same creator + live link) makes one deliverable, not two.
+  { const seen = new Set(); for (const o of [...ops]) if (o.kind === "create" && o.model === "deliverable" && o.data.liveLink) { const k = o.data.creatorId + "|" + linkKey(o.data.liveLink); if (seen.has(k)) { ops.splice(ops.indexOf(o), 1); unplaced.push(`${o.label}: duplicate Onboarding row, added once`); } else seen.add(k); } }
+  // SYNC_HOLD=<regex on op labels>: leave those ops out (listed under Can't be placed) for a person to decide.
+  if (process.env.SYNC_HOLD) { const re = new RegExp(process.env.SYNC_HOLD); for (const o of ops.filter((o) => re.test(o.label))) { ops.splice(ops.indexOf(o), 1); unplaced.push(`${o.label}: held (creator is on a different campaign in the panel)`); } }
 
   // ---------- Report ----------
   const count = (k, m) => ops.filter((o) => o.kind === k && (!m || o.model === m)).length;

@@ -1,104 +1,18 @@
 {
- "at": "2026-12-21T10:55:04.959Z",
- "created": [],
- "updates": [
+ "at": "2026-12-23T06:24:12.882Z",
+ "created": [
   {
    "model": "deliverable",
-   "id": "cmwylrvj8008h5te6n41brf8h",
-   "before": {
-    "liveLink": null
-   }
+   "id": "cmxzqz51z0001ed21pbh85j8n"
   },
   {
    "model": "deliverable",
-   "id": "cmwylrvjy008j5te615y0p4ul",
-   "before": {
-    "liveLink": null
-   }
+   "id": "cmxzqz5390003ed219p1h0ibd"
   },
   {
    "model": "deliverable",
-   "id": "cmwylrvp8008r5te6yeersplz",
-   "before": {
-    "liveLink": null
-   }
-  },
-  {
-   "model": "deliverable",
-   "id": "cmwylrvpx008t5te61zyov541",
-   "before": {
-    "liveLink": null
-   }
-  },
-  {
-   "model": "deliverable",
-   "id": "cmwylru2900525te62xyij1vc",
-   "before": {
-    "liveLink": null
-   }
-  },
-  {
-   "model": "deliverable",
-   "id": "cmxx5kf40002z13575oovbzti",
-   "before": {
-    "liveLink": null
-   }
-  },
-  {
-   "model": "deliverable",
-   "id": "cmxx5kf5600311357d2jitix9",
-   "before": {
-    "liveLink": null
-   }
-  },
-  {
-   "model": "deliverable",
-   "id": "cmxx5kfcb003a13570358wp01",
-   "before": {
-    "liveLink": null
-   }
-  },
-  {
-   "model": "deliverable",
-   "id": "cmwylrruw001o5te638mrmowb",
-   "before": {
-    "liveLink": null
-   }
-  },
-  {
-   "model": "deliverable",
-   "id": "cmwylrrve001q5te698kclm1t",
-   "before": {
-    "liveLink": null
-   }
-  },
-  {
-   "model": "deliverable",
-   "id": "cmwylrryk00205te6v4xqdksc",
-   "before": {
-    "liveLink": null
-   }
-  },
-  {
-   "model": "deliverable",
-   "id": "cmwylrrzp00225te617kxiys1",
-   "before": {
-    "liveLink": null
-   }
-  },
-  {
-   "model": "deliverable",
-   "id": "cmwylrs26002c5te6ppn1vhaa",
-   "before": {
-    "liveLink": null
-   }
-  },
-  {
-   "model": "deliverable",
-   "id": "cmxx5kris00501357ewn9f7r1",
-   "before": {
-    "liveLink": null
-   }
+   "id": "cmxzqz54w0005ed21997fwy8j"
   }
- ]
+ ],
+ "updates": []
 }

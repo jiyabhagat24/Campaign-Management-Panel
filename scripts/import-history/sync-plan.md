@@ -1,4 +1,4 @@
-# Sheet → panel sync plan (2026-12-21 10:55 UTC)
+# Sheet → panel sync plan (2026-12-23 06:24 UTC)
 
 Only adds missing rows and fills blank panel fields. Panel values that differ are listed under Conflicts and left alone.
 
@@ -13,9 +13,9 @@ Only adds missing rows and fills blank panel fields. Panel values that differ ar
 | Briefs with blank fields filled | 0 |
 | Creators with blank fields filled | 0 |
 | Deliverables with blank fields filled | 0 |
-| Conflicts (not changed) | 26 |
+| Conflicts (not changed) | 28 |
 | New client invoices | 0 |
-| Sheet rows skipped (not filled in) | 7 |
+| Sheet rows skipped (not filled in) | 6 |
 | Sheet rows that can't be placed | 38 |
 
 ## Changes
@@ -43,8 +43,10 @@ Only adds missing rows and fills blank panel fields. Panel values that differ ar
 - Creator C005 natashaagandhi Collab Reel https://www.instagram.com/reels/DeEgM2XshqF/: liveDate panel "2026-11-24" vs sheet "2026-10-03"
 - Creator C023 abhinav_thul: POC panel "Abhishek Anant Bhat" vs sheet "Bini Aji"
 - Creator C005 Urban Rasoi: category panel "Home & Decor" vs sheet "Product Review"
-- Creator C005 Urban Rasoi YT Dedicated https://youtu.be/CcLDo7ZUv9Q?si=g2LaXnvOGAPAcWYu: liveDate panel "2026-10-27" vs sheet "2026-10-26"
-- Creator C005 Urban Rasoi YT Shorts https://www.youtube.com/shorts/9SEIb-ggz8M: liveDate panel "2026-10-30" vs sheet "2026-10-29"
+- Creator C005 Urban Rasoi YT Dedicated https://youtu.be/CcLDo7ZUv9Q?si=RqpOmZRyGw8E3P6G: liveDate panel "2026-10-27" vs sheet "2026-10-26"
+- Creator C005 Urban Rasoi YT Shorts https://youtube.com/shorts/9SEIb-ggz8M: liveLink panel "https://www.youtube.com/shorts/9SEIb-ggz8M" vs sheet "https://youtube.com/shorts/9SEIb-ggz8M"
+- Creator C005 Urban Rasoi YT Shorts https://youtube.com/shorts/9SEIb-ggz8M: liveDate panel "2026-10-30" vs sheet "2026-10-29"
+- Creator C016 Urban Rasoi: category panel "Home Appliances" vs sheet "Tech"
 - Creator C017 Buying Facts: internalCost panel "350000" vs sheet "175000"
 - Creator C013 aswinonfinance Reel https://www.instagram.com/reel/DgP15QhS3Bl/?jplx=MTBsYmx5YXhtZ2xtcw==: liveDate panel "2026-12-01" vs sheet "2026-11-26"
 - Creator C013 prettymuchbusiness Reel https://www.instagram.com/reel/DgFYZcJRUD8/?knvt=enE2cG50ZXNqaDJs: liveDate panel "2026-12-01" vs sheet "2026-11-22"
@@ -58,7 +60,6 @@ Only adds missing rows and fills blank panel fields. Panel values that differ ar
 - Creator Payouts C020 Tech Report Telugu: Payout Amount blank
 - Creator Payouts C014 Akhildstech: Payout Amount blank
 - Creator Payouts C006 aryanxpansion: Payout Amount blank
-- Creator Payouts C005 rajputprashant: Payout Amount blank
 - Shortlist C015 Thinketh: Deliverables blank; its 2 Onboarding row(s) skipped too
 
 ## Can't be placed
@@ -81,14 +82,11 @@ Only adds missing rows and fills blank panel fields. Panel values that differ ar
 - Shortlist C015 BornCreator: POC "Ritesh" has no panel login
 - Shortlist C015 Jayant Mundhra: POC "Ritesh" has no panel login
 - Shortlist C015 Urban Rasoi: POC "Samiksha" has no panel login
-- Shortlist C015 ElectronicsVala: POC "Samiksha" has no panel login
-- Onboarding C018 TeluguTech Tuts (1 rows): creator not on the Shortlist tab
+- Shortlist C016 ElectronicsVala: POC "Samiksha" has no panel login
 - Onboarding C005 Budget Gadget Tamil (2 rows): creator not on the Shortlist tab
 - Onboarding C006 Techie Feed Tamil (2 rows): creator not on the Shortlist tab
 - Onboarding C007 Tamil Today Tech (2 rows): creator not on the Shortlist tab
 - Onboarding C008 LoudOliTech (2 rows): creator not on the Shortlist tab
-- Onboarding C016 Urban Rasoi (1 rows): creator not on the Shortlist tab
-- Onboarding C016 ElectronicsVala (2 rows): creator not on the Shortlist tab
 - Onboarding C008 GTlab1 (1 rows): creator not on the Shortlist tab
 - Onboarding C019 Ankur Gulati (1 rows): creator not on the Shortlist tab
 - Onboarding C019 Bhavesh_Rai (1 rows): creator not on the Shortlist tab
@@ -101,3 +99,6 @@ Only adds missing rows and fills blank panel fields. Panel values that differ ar
 - Onboarding C014 GadgetOneMalyalam (2 rows): creator not on the Shortlist tab
 - Onboarding C014 telugutechtv (2 rows): creator not on the Shortlist tab
 - Creator Payouts C016 JayarajGNath ₹100,000: creator not on the Shortlist tab for that campaign
+- Creator Payouts C019 Invention Destroy ₹230,000: creator not on the Shortlist tab for that campaign
+- Client Invoice C012 PI # 158: no panel campaign
+- Creator C015 Urban Rasoi: held (creator is on a different campaign in the panel)

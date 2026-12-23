@@ -1,0 +1,79 @@
+Filled by IR MANAGER. Who worked on each campaign (the panel's team assignment). One row per person.,,,
+Campaign Code *,Person Email *,Person Name,Role on Campaign *
+Must match a code on the New Campaign tab,Their panel login email,,
+SAMPLE-1,priya@theboredmonkey.in,Priya,IR Executive
+C001,Khushi Dusa,Khushi,Campaign Manager
+C001,Pavani Dantala,Pavani,IR Executive
+C001,Abhishek Malghe,Abhishek,IR Executive
+C001,Priyanka Naidu,Priyanka,IR Executive
+C001,Vrushti Upadhyay,Vrushti,IR Executive
+C001,Bini Aji,Bini,IR Executive
+C001,Rajdeep More,Rajdeep,IR Executive
+C024,Khushi Dusa,Khushi,Campaign Manager
+C024,Bini Aji,Bini,IR Executive
+C024,Meenakshi Nair,Meenakashi,IR Executive
+C025,Khushi Dusa,Khushi,Campaign Manager
+C025,Rajdeep More,Rajdeep,IR Executive
+C025,Abhishek Malghe,Abhishek,IR Executive
+C025,Bini Aji,Bini,IR Executive
+C025,Meenakshi Nair,Meenakashi,IR Executive
+C026,Khushi Dusa,Khushi,Campaign Manager
+C026,Bini Aji,Bini,IR Executive
+C026,Pavani Dantala,Pavani,IR Executive
+C026,Rajdeep More,Rajdeep,IR Executive
+C026,Meenakshi Nair,Meenakashi,IR Executive
+C015," disha.dharod@theboredmonkey.com
+", Disha,Campaign Manager
+C015," priyanka.naidu@theboredmonkey.com
+", Priyanka,IR Executive
+C015, abhishek.malghe@theboredmonkey.com, Abhishek,IR Executive
+C016," disha.dharod@theboredmonkey.com
+", Disha,Campaign Manager
+C016," rajdeep.more@theboredmonkey.com
+", Rajdeep,IR Executive
+C016,"  priyanka.naidu@theboredmonkey.com
+", Priyanka,IR Executive
+C016," pavani.dantala@theboredmonkey.com
+", Pavani,IR Executive
+C017," priyanka.naidu@theboredmonkey.com
+", Priyanka,IR Executive
+C017,"  pavani.dantala@theboredmonkey.com
+", Pavani,IR Executive
+C017,  abhishek.malghe@theboredmonkey.com, Abhishek,IR Executive
+C017," disha.dharod@theboredmonkey.com
+", Disha,Campaign Manager
+C018," disha.dharod@theboredmonkey.com
+", Disha,Campaign Manager
+C018, vrushti.upadhyay@theboredmonkey.com, Vrushti ,IR Executive
+C018," priyanka.naidu@theboredmonkey.com
+", Priyanka,IR Executive
+C018, bini.aji@theboredmonkey.com, Bini,IR Executive
+C019," rajdeep.more@theboredmonkey.com
+", Rajdeep,IR Executive
+C019," priyanka.naidu@theboredmonkey.com
+", Priyanka,IR Executive
+C019,"  pavani.dantala@theboredmonkey.com
+", Pavani,IR Executive
+C019," disha.dharod@theboredmonkey.com
+", Disha,Campaign Manager
+C020," disha.dharod@theboredmonkey.com
+", Disha,Campaign Manager
+C020,  abhishek.malghe@theboredmonkey.com, Abhishek,IR Executive
+C020,"  pavani.dantala@theboredmonkey.com
+", Pavani,IR Executive
+C020," priyanka.naidu@theboredmonkey.com
+", Priyanka,IR Executive
+C021," disha.dharod@theboredmonkey.com
+", Disha,Campaign Manager
+C021," priyanka.naidu@theboredmonkey.com
+", Priyanka ,IR Executive
+C021,  abhishek.malghe@theboredmonkey.com,Abhishek,IR Executive
+C022," disha.dharod@theboredmonkey.com
+", Disha,Campaign Manager
+C022," priyanka.naidu@theboredmonkey.com
+", Priyanka,IR Executive
+C023," disha.dharod@theboredmonkey.com
+", Disha,Campaign Manager
+C023, bini.aji@theboredmonkey.com, Bini,IR Executive
+C023," priyanka.naidu@theboredmonkey.com
+", Priyanka,IR Executive

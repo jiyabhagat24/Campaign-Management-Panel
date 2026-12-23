@@ -1,0 +1,17 @@
+Filled by CAMPAIGN MANAGER. Same as the Platform section of the New Campaign form. One row per platform per campaign.,,,,,,
+Campaign Code *,Platform *,Category,Deliverables,Budget per creator — min (₹),Budget per creator — max (₹),Language-wise requirement
+Must match a code on the New Campaign tab,Instagram / YouTube,e.g. Lifestyle / Comic,e.g. 1 Collab Reel + 1 Month Usage Rights,,,"Language:Count, comma separated"
+SAMPLE-1,Instagram,Lifestyle / Comic,1 Collab Reel + 1 Month Usage Rights,"60,000","70,000","Hindi:4, Tamil:3"
+C001,YouTube,Tech,1 YTD + 2 YTS,"35,000","430,000",Hindi:11
+C024,Instagram,Skincare/ Sibling Duo,1 Collab Reel,,,Hindi- 9
+C015,Instagram, Comic / Infotainment,1 Collab Reel + 1 Month Usage Rights,"150,000","500,000", Hindi:5 
+C015,YouTube, Infotainment/ Tech,1 YTD + 3 YTS,"50,000","500,000", Hindi:2
+C016,YouTube, Infotainment/ Tech,"1 YTD, 1 YTI, 1YTS","20,000","400,000"," Hindi:5, Tamil:1, Telugu:1"
+C017,YouTube, Tech,"1 YTD , 1YTS","20,000","400,000"," Hindi:5, Tamil:2, Telugu:3, Malyalam:1"
+C018,YouTube, Tech,"1 YTD , 1YTS","20,000","400,000"," Hindi:2, Tamil:1, English:1"
+C019,YouTube, Tech,1 YTD,"15,000","200,000"," Hindi:4, English:1, Telugu:2"
+C020,YouTube, Tech,1 YTS,"20,000","95,000"," Hindi:2, Telugu:3"
+C021,Instagram, Lifestyle/ Fashion/ Comic,1 Non-Collab Reel,"7,000","30,000"," Tamil:2, Telugu:3, Kannada:2"
+C022,Instagram, Mom/ Comic,1 Collab Reel + 15 Days Usage Rights,"100,000","150,000", Tamil:1
+C025,Instagram,Comic,1 Non- Collab Reel,"2,500","95,000","Hindi:13, English:2, Marathi:4"
+C026,Instagram,"Comic, Sibling duo",1 Collab Reel,"3,000","50,000","Hindi:6, Telugu:1, Bengali:1, English:1"

@@ -1,0 +1,10 @@
+CampaignStatus,BusinessType,CampaignType,AssociationType,Platform,TeamRole,Deliverable,YesNo,ClientIntent,ProductStatus,ScriptStatus,VideoStatus,PayoutStatus,InvoiceStatus
+Draft,New,Pitching Stage,Project Basis,Instagram,Campaign Manager,Reel,Yes,Pending,Ordered,Sent for Approval,In Shoot,Not started,Not Invoiced
+Assigned,Existing,Onboarded Stage,Retainer Basis,YouTube,IR Manager,Collab Reel,No,Interested,In Transit,Feedback,Internal Approval,Advance paid,Invoiced
+Active,,,,,IR Executive,YT Dedicated,,Negotiating,Delivered,Revised,External Approval,In process,Paid
+On Hold,,,,,IR Intern,YT Integrated,,Onboard,,Approved,Changes,Paid,
+Closed,,,,,Brand Solutions,YT Conceptual,,Rejected,,,Approved,,
+Cancelled,,,,,Finance,YT Shorts,,,,,,,
+,,,,,CXO,,,,,,,,
+,,,,,AI,,,,,,,,
+,,,,,Business Development,,,,,,,,

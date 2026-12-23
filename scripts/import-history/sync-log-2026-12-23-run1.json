@@ -1,0 +1,37 @@
+{
+ "at": "2026-12-23T06:21:16.933Z",
+ "created": [
+  {
+   "model": "deliverable",
+   "id": "cmxzqvdak00019xg9vw69oozj"
+  },
+  {
+   "model": "deliverable",
+   "id": "cmxzqvdm500039xg9sobcsb9k"
+  }
+ ],
+ "updates": [
+  {
+   "model": "deliverable",
+   "id": "cmwyls1pu00ih5te6acf8o3zu",
+   "before": {
+    "contentStatus": null
+   }
+  },
+  {
+   "model": "deliverable",
+   "id": "cmwyls1rg00ij5te6egti6jd1",
+   "before": {
+    "contentStatus": null
+   }
+  },
+  {
+   "model": "creator",
+   "id": "cmwvtc6sj000211l3d0olmswv",
+   "before": {
+    "payoutInvoiceRaised": false,
+    "payoutInvoiceReceived": false
+   }
+  }
+ ]
+}
