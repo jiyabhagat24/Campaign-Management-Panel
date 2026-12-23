@@ -200,7 +200,7 @@ export async function createCampaign(formData: FormData) {
   const financeFeeTypeRaw = String(formData.get("financeFeeType") ?? "").trim();
   const financeFeeType = (FEE_TYPES as readonly string[]).includes(financeFeeTypeRaw) ? financeFeeTypeRaw : null;
   const financeAgencyFeePercent =
-    financeFeeType === "PERCENTAGE" ? Number(formData.get("financeAgencyFeePercent") ?? 0) || null : null;
+    Number(formData.get("financeAgencyFeePercent") ?? 0) || null; // always a %, Project or Retainer basis
   const financeRetainerFee = financeFeeType === "RETAINER" ? Number(formData.get("financeRetainerFee") ?? 0) || null : null;
 
   const productCategory = String(formData.get("productCategory") ?? "").trim() || null;

@@ -38,7 +38,7 @@ export default async function ClientInvoicesPage() {
     const invoiced = c.clientInvoices.reduce((s, i) => s + i.invoiceAmount, 0);
     const paid = c.clientInvoices.reduce((s, i) => s + (i.amountReceived ?? 0), 0);
     const fee =
-      c.financeFeeType === "RETAINER"
+      c.financeFeeType === "RETAINER" && c.financeAgencyFeePercent == null
         ? c.financeRetainerFee != null ? `Retainer ${inr(c.financeRetainerFee)}` : "Retainer"
         : c.financeAgencyFeePercent != null || c.financeAgencyFee != null
         ? `Agency fee ${c.financeAgencyFeePercent != null ? `${c.financeAgencyFeePercent}%` : ""}${c.financeAgencyFee != null ? ` · ${inr(c.financeAgencyFee)}` : ""}`

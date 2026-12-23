@@ -46,7 +46,7 @@ export default function FinanceRow({ campaignId, canEdit, initial }: Props) {
         <span className="inline-flex items-center gap-1.5 rounded-full border border-slate-200 bg-white px-3 py-1 text-xs dark:border-slate-700 dark:bg-slate-900">
           <span className="text-slate-400 dark:text-slate-500">{FEE_TYPE_LABELS[feeType]}:</span>
           <span className="font-medium text-ink dark:text-white">
-            {feeType === "RETAINER" ? money(values.financeRetainerFee) : pct(values.financeAgencyFeePercent)}
+            {feeType === "RETAINER" && values.financeAgencyFeePercent == null ? money(values.financeRetainerFee) : pct(values.financeAgencyFeePercent)}
           </span>
         </span>
         <span className="inline-flex items-center gap-1.5 rounded-full border border-slate-200 bg-white px-3 py-1 text-xs dark:border-slate-700 dark:bg-slate-900">
@@ -94,22 +94,8 @@ export default function FinanceRow({ campaignId, canEdit, initial }: Props) {
         </select>
       </label>
 
-      {feeType === "RETAINER" ? (
-        <label className="flex flex-col gap-1">
-          <span className="text-[11px] font-semibold uppercase tracking-wide text-slate-500 dark:text-slate-400">Retainer Fee</span>
-          <input
-            type="number"
-            step="0.01"
-            value={values.financeRetainerFee ?? ""}
-            onChange={(e) =>
-              setValues((v) => ({ ...v, financeRetainerFee: e.target.value === "" ? null : Number(e.target.value) }))
-            }
-            className="w-36 rounded-lg border border-slate-300 px-2 py-1.5 text-xs dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200"
-            placeholder="₹0"
-          />
-        </label>
-      ) : (
-        <label className="flex flex-col gap-1">
+      {/* Agency fee is always a % (Project or Retainer basis), as in the sheet. */}
+      <label className="flex flex-col gap-1">
           <span className="text-[11px] font-semibold uppercase tracking-wide text-slate-500 dark:text-slate-400">Agency Fee %</span>
           <input
             type="number"
@@ -122,7 +108,6 @@ export default function FinanceRow({ campaignId, canEdit, initial }: Props) {
             placeholder="0%"
           />
         </label>
-      )}
 
       <label className="flex flex-col gap-1">
         <span className="text-[11px] font-semibold uppercase tracking-wide text-slate-500 dark:text-slate-400">Client Invoice status</span>

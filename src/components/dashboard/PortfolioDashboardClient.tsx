@@ -435,7 +435,7 @@ export default function PortfolioDashboardClient({
               const breached = isGoLiveBreached(deadline);
               const atRiskStatus = isGoLiveAtRisk(deadline);
               const fee =
-                c.financeFeeType === "RETAINER"
+                c.financeFeeType === "RETAINER" && c.financeAgencyFeePercent === null
                   ? c.financeRetainerFee
                     ? `₹${c.financeRetainerFee.toLocaleString("en-IN")} retainer`
                     : null

@@ -137,7 +137,7 @@ export default function FinanceTableClient({ campaigns }: { campaigns: FinanceCa
                   ? ASSOCIATION_TYPE_LABELS[c.financeFeeType as FeeType]
                   : "—";
               const feeValue =
-                c.financeFeeType === "RETAINER"
+                c.financeFeeType === "RETAINER" && c.financeAgencyFeePercent === null
                   ? money(c.financeRetainerFee)
                   : c.financeAgencyFeePercent !== null
                   ? `${c.financeAgencyFeePercent}%`

@@ -134,7 +134,7 @@ export default function ClientInvoicesPanel({
         <div>
           <p className="text-[11px] font-semibold uppercase tracking-wide text-slate-500 dark:text-slate-400">{FEE_TYPE_LABELS[feeType]}</p>
           <p className="mt-1 text-lg font-bold text-slate-900 dark:text-white">
-            {feeType === "RETAINER" ? (financeRetainerFee != null ? money(financeRetainerFee) : "—") : financeAgencyFeePercent != null ? `${financeAgencyFeePercent}%` : "—"}
+            {feeType === "RETAINER" && financeAgencyFeePercent == null ? (financeRetainerFee != null ? money(financeRetainerFee) : "—") : financeAgencyFeePercent != null ? `${financeAgencyFeePercent}%` : "—"}
           </p>
         </div>
         <div>
