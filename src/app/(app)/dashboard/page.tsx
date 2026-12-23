@@ -89,8 +89,8 @@ export default async function DashboardPage() {
     // invoiced and received from the client.
     (prisma as any).clientInvoice.findMany({
       where: { campaign: visibleCampaign },
-      select: { campaignId: true, invoiceAmount: true, amountReceived: true },
-    }) as Promise<{ campaignId: string; invoiceAmount: number; amountReceived: number | null }[]>,
+      select: { campaignId: true, invoiceNumber: true, invoiceAmount: true, amountReceived: true },
+    }) as Promise<{ campaignId: string; invoiceNumber: string | null; invoiceAmount: number; amountReceived: number | null }[]>,
     // "Open Flags" below only needs the latest logged action per creator/
     // deliverable. This used to load every ActivityLog row for every visible
     // campaign (the whole table for org-wide roles) and reduce it in JS; the
@@ -113,6 +113,25 @@ export default async function DashboardPage() {
     const list = invoicesByCampaign.get(inv.campaignId) ?? [];
     list.push(inv);
     invoicesByCampaign.set(inv.campaignId, list);
+  }
+  // One invoice billed for two campaigns (e.g. PI # 115 = Atomberg JAS IG + JAS YT) sits on one
+  // campaign with a ₹0 reference row on the other. Campaigns sharing an invoice number are
+  // pooled for "Yet to be Invoiced", so one's over-invoicing covers the other.
+  const invoiceGroup = new Map<string, string>(); // campaignId -> group's first campaignId
+  const firstByNumber = new Map<string, string>();
+  for (const inv of clientInvoiceRows) {
+    const key = (inv.invoiceNumber ?? "").toLowerCase().replace(/[^a-z0-9]/g, "");
+    if (!key) continue;
+    const first = firstByNumber.get(key);
+    if (!first) firstByNumber.set(key, invoiceGroup.get(inv.campaignId) ?? inv.campaignId);
+    else if (first !== inv.campaignId) invoiceGroup.set(inv.campaignId, invoiceGroup.get(first) ?? first);
+  }
+  const groupOf = (id: string) => invoiceGroup.get(id) ?? id;
+  const groupYetToInvoice = new Map<string, number>(); // group -> quoted minus invoiced
+  for (const c of campaigns) {
+    const quoted = c.creators.filter((cr) => cr.status === "ONBOARDED").reduce((s, cr) => s + (cr.finalQuotedCost ?? cr.quotedCost ?? 0), 0);
+    const invoiced = (invoicesByCampaign.get(c.id) ?? []).reduce((s, inv) => s + inv.invoiceAmount, 0);
+    groupYetToInvoice.set(groupOf(c.id), (groupYetToInvoice.get(groupOf(c.id)) ?? 0) + quoted - invoiced);
   }
 
   // Computed up front (was previously computed further down, after rows/
@@ -181,7 +200,9 @@ export default async function DashboardPage() {
         : onboardedAt
         ? new Date(onboardedAt.getTime() + DEFAULT_GO_LIVE_DAYS * 24 * 60 * 60 * 1000)
         : null;
-      return effectiveDeadline ? now > effectiveDeadline.getTime() : false;
+      // Every deliverable live = delivered, so not delayed whatever the deadline.
+      const allLive = cr.deliverables.length > 0 && cr.deliverables.every((d) => d.liveLink);
+      return effectiveDeadline && !allLive ? now > effectiveDeadline.getTime() : false;
     }).length;
     // "Quoted value" for Total Active Value / margin — each onboarded
     // creator's own Final Quoted Cost (falling back to Quoted Cost), same
@@ -237,7 +258,10 @@ export default async function DashboardPage() {
       // Not yet invoiced at all: quoted value minus whatever's already been
       // invoiced (clamped at 0 so an over-invoiced campaign, e.g. extra
       // charges, doesn't show a negative "yet to invoice").
-      financeYetToBeInvoiced: showFinance && !isIrDashboardRole ? Math.max(quotedValue - totalInvoiced, 0) : 0,
+      financeYetToBeInvoiced:
+        showFinance && !isIrDashboardRole
+          ? groupOf(c.id) === c.id ? Math.max(groupYetToInvoice.get(c.id) ?? 0, 0) : 0 // pooled; shown on the group's first campaign
+          : 0,
       // Invoiced but payment hasn't come in yet.
       financeYetToBeReceived: showFinance && !isIrDashboardRole ? Math.max(totalInvoiced - totalReceived, 0) : 0,
       // Actually invoiced AND received from the client — this is the real
